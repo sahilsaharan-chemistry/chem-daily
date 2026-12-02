@@ -8,6 +8,7 @@ import concurrent.futures as cf
 import datetime as dt
 import html
 import re
+import threading
 import time
 from urllib.parse import urljoin
 
@@ -159,11 +160,20 @@ def fetch_rss(s, j) -> list[dict]:
     return out
 
 
+_CROSSREF_LOCK = threading.Lock()   # Crossref's public API allows one request at a time per client
+
+
 def fetch_crossref(s, j) -> list[dict]:
     since = (today() - dt.timedelta(days=14)).isoformat()
-    r = s.get(f"https://api.crossref.org/journals/{j['issn']}/works", timeout=60, params={
-        "filter": f"from-created-date:{since}", "sort": "created", "order": "desc", "rows": 200,
-        "select": "DOI,title,author,created,abstract,URL,type"})
+    with _CROSSREF_LOCK:
+        for attempt in range(4):
+            r = s.get(f"https://api.crossref.org/journals/{j['issn']}/works", timeout=60, params={
+                "filter": f"from-created-date:{since}", "sort": "created", "order": "desc", "rows": 200,
+                "select": "DOI,title,author,created,abstract,URL,type"})
+            if r.status_code != 429:
+                break
+            time.sleep(min(30, int(r.headers.get("Retry-After") or 5) * (attempt + 1)))
+        time.sleep(1)
     r.raise_for_status()
     out = []
     for it in r.json().get("message", {}).get("items", []):

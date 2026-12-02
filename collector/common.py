@@ -32,6 +32,8 @@ def session() -> requests.Session:
                   allowed_methods=("GET", "POST"))
     s.mount("https://", HTTPAdapter(max_retries=retry, pool_connections=16, pool_maxsize=16))
     s.mount("https://pubchem.ncbi.nlm.nih.gov", HTTPAdapter(max_retries=0))  # we pace PubChem ourselves
+    s.mount("https://api.crossref.org", HTTPAdapter(max_retries=Retry(total=2, backoff_factor=1.5,
+            status_forcelist=(500, 502, 503, 504), allowed_methods=("GET",))))      # 429s handled in papers.py
     s.mount("http://", HTTPAdapter(max_retries=retry))
     s.headers.update({"User-Agent": UA, "Accept": "*/*", "Accept-Language": "en"})
     return s
