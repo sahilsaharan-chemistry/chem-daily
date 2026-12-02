@@ -98,7 +98,7 @@
       ${it.a ? `<div class="who">${esc(shortAuthors(it.a))}</div>` : ""}
       ${it.ab ? `<div class="ab" data-ab title="Click to expand">${esc(it.ab)}</div>` : ""}
       <div class="acts"><a href="${esc(link)}" target="_blank" rel="noopener">Read article ↗</a>${star(key)}</div>
-      ${img ? `<div class="side"><img class="thumb" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="${esc(img)}" alt="" onerror="this.parentNode.remove()"></div>` : ""}
+      ${img ? `<div class="side"><img class="thumb" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="${esc(img)}" alt="Graphical abstract" title="Click to enlarge" onerror="this.parentNode.remove()"></div>` : ""}
     </article>`;
   }
   const paperText = (it) => (it._t ||= `${plain(it.t)} ${it.a || ""} ${it.ab || ""} ${(P.jmap[it.j] || {}).name || ""} ${(P.jmap[it.j] || {}).abbr || ""} ${it.doi || ""}`.toLowerCase());
@@ -341,6 +341,14 @@
     const t = e.target;
     const st = t.closest("[data-star]");
     if (st) { toggleSave(st.dataset.star); return; }
+    if (t.classList.contains("thumb")) {
+      const z = document.createElement("div");
+      z.className = "zoom";
+      z.innerHTML = `<img src="${esc(t.currentSrc || t.src)}" alt="Graphical abstract" referrerpolicy="no-referrer">`;
+      z.addEventListener("click", () => z.remove());
+      document.body.appendChild(z);
+      return;
+    }
     const ab = t.closest("[data-ab]");
     if (ab) { ab.classList.toggle("open"); return; }
     const dm = t.closest("[data-daymore]");

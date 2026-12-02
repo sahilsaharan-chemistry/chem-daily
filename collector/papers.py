@@ -117,8 +117,49 @@ def _authors(entry) -> str:
     return truncate(s, 400)
 
 
+PII_RE = re.compile(r"/(?:pii|fulltext)/(S[0-9X()\-]{15,25})", re.I)
+RSC_RE = re.compile(r"^10\.1039/(d(\d)[a-z]{2}\d{5}[a-z])$", re.I)
+NATURE_RE = re.compile(r"^https://www\.nature\.com/articles/[\w.-]+$")
+OG_IMAGE_RE = re.compile(r'<meta[^>]+property="og:image"[^>]+content="(https://[^"]+)"', re.I)
+NATURE_IMAGES_PER_RUN = 300
+
+
+def _derived_image(link: str, doi: str | None) -> str | None:
+    """Graphical abstracts that live at predictable addresses even though the feed doesn't list them."""
+    m = PII_RE.search(link or "")
+    if m and ("sciencedirect.com" in link or "cell.com" in link):      # Elsevier and Cell Press
+        pii = re.sub(r"[()\-]", "", m.group(1)).upper()
+        return f"https://ars.els-cdn.com/content/image/1-s2.0-{pii}-ga1.jpg"
+    m = RSC_RE.match(doi or "")
+    if m:                                                                 # Royal Society of Chemistry
+        ms_id, year = m.group(1).upper(), 2020 + int(m.group(2))
+        return ("https://pubs.rsc.org/en/Image/Get?imageInfo.ImageType=GA&imageInfo.ImageIdentifier.ManuscriptID="
+                f"{ms_id}&imageInfo.ImageIdentifier.Year={year}")
+    return None
+
+
+def _add_nature_images(s, items: list[dict]) -> int:
+    """Nature feeds have no pictures; each article page names its key figure in og:image. Only new papers are looked up."""
+    todo = [x for x in items if not x.get("img") and NATURE_RE.match(x.get("l", ""))][:NATURE_IMAGES_PER_RUN]
+
+    def one(x):
+        try:   # the extra parameter skips Nature's cookie-check redirect
+            r = s.get(x["l"] + "?error=cookies_not_supported", timeout=30)
+            m = OG_IMAGE_RE.search(r.text) if r.ok else None
+            if m and safe_url(html.unescape(m.group(1))):
+                x["img"] = html.unescape(m.group(1))
+                return 1
+        except Exception as e:
+            log.debug("nature image %s: %s", x["l"], e)
+        return 0
+
+    with cf.ThreadPoolExecutor(max_workers=6) as ex:
+        return sum(ex.map(one, todo))
+
+
 def _record(journal_id, title_html, authors, when, link, doi, abstract, img):
     key = f"doi:{doi.lower()}" if doi else f"url:{link}"
+    img = img or _derived_image(link, doi)
     if when and when > now_utc() + dt.timedelta(hours=12):   # future issue dates (ScienceDirect) aren't real dates
         when = None
     rec = {"id": short_hash(key, 12), "j": journal_id, "t": title_html, "a": authors, "d": iso(when),
@@ -233,13 +274,13 @@ def run(s) -> dict:
             except Exception as e:  # one broken feed must not stop the others
                 log.warning("papers %s: %s", j["id"], e)
                 status.append({"id": j["id"], "ok": False, "count": 0, "error": str(e)[:200]})
-    added = _store(results, {x["id"] for x in status if x["ok"] and x["count"]})
+    added = _store(s, results, {x["id"] for x in status if x["ok"] and x["count"]})
     ok = sum(1 for x in status if x["ok"])
     log.info("papers: %d/%d sources ok, %d fetched, %d new", ok, len(journals), len(results), added)
     return {"sources": sorted(status, key=lambda x: x["id"]), "fetched": len(results), "new": added}
 
 
-def _store(results: list[dict], ok_sources: set[str]) -> int:
+def _store(s, results: list[dict], ok_sources: set[str]) -> int:
     st = load_json(STATE / "papers.json", {}) or {}
     seen: dict[str, str] = st.get("seen", {})
     known_sources = set(st.get("sources", []))
@@ -251,13 +292,20 @@ def _store(results: list[dict], ok_sources: set[str]) -> int:
             continue
         pub = (r.get("d") or ts)[:10]
         if r["j"] not in known_sources:
-            # first time this journal works: back-fill by publication date instead of dumping it all on today
-            day = min(pub, ts) if pub >= stale else None
+            # first time this journal works: back-fill by publication date instead of dumping it all on today;
+            # papers without a usable date go to the oldest day so they don't bury today's list
+            day = (min(pub, ts) if pub >= stale else None) if r.get("d") else stale
         else:
             day = ts if pub >= stale else None
         seen[r["id"]] = day or ts
         if day:
             by_day.setdefault(day, []).append(r)
+
+    try:
+        n = _add_nature_images(s, [x for items in by_day.values() for x in items])
+        log.info("papers: %d Nature figure images", n)
+    except Exception as e:
+        log.warning("nature images: %s", e)
 
     pdir = DATA / "papers"
     added = 0

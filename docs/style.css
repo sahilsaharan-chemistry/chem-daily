@@ -72,7 +72,7 @@ select { padding: 8px 10px; border: 1px solid var(--line); border-radius: 10px; 
 .list { display: flex; flex-direction: column; gap: 10px; }
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px 16px; box-shadow: var(--shadow); }
 .card > * { grid-column: 1; min-width: 0; }
-.card.has-img { grid-template-columns: minmax(0, 1fr) 168px; }
+.card.has-img { grid-template-columns: minmax(0, 1fr) 260px; }
 .card .meta { font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; }
 .card .jr { font-weight: 700; color: var(--jc, var(--accent)); }
 .card h3 { margin: 2px 0 2px; font-size: 16px; line-height: 1.35; font-weight: 600; }
@@ -89,7 +89,9 @@ select { padding: 8px 10px; border: 1px solid var(--line); border-radius: 10px; 
 .star { border: 0; background: none; cursor: pointer; color: var(--muted); font-size: 18px; line-height: 1; padding: 0 2px; }
 .star.on { color: var(--star); }
 .card > .side { grid-row: 1 / span 6; grid-column: 2; align-self: start; }
-.thumb { width: 168px; max-height: 130px; object-fit: contain; border-radius: 8px; background: #fff; border: 1px solid var(--line); display: block; }
+.thumb { width: 260px; max-height: 190px; object-fit: contain; border-radius: 8px; background: #fff; border: 1px solid var(--line); display: block; cursor: zoom-in; }
+.zoom { position: fixed; inset: 0; z-index: 50; background: rgba(0,0,0,.82); display: flex; align-items: center; justify-content: center; padding: 16px; cursor: zoom-out; }
+.zoom img { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
 .struct { width: 120px; height: 120px; object-fit: contain; border-radius: 8px; background: #fff; border: 1px solid var(--line); display: block; }
 .card.has-struct { grid-template-columns: minmax(0, 1fr) 120px; }
 .empty { text-align: center; color: var(--muted); padding: 40px 10px; }
@@ -109,6 +111,6 @@ table.st td, table.st th { padding: 6px 10px; border-bottom: 1px solid var(--lin
   .updated { width: 100%; margin: 0; order: 3; font-size: 12px; }
   .card, .card.has-img, .card.has-struct { grid-template-columns: minmax(0, 1fr); }
   .card > .side { grid-row: auto; grid-column: 1; }
-  .thumb { width: 100%; max-height: 180px; }
+  .thumb { width: 100%; max-height: 240px; }
   .struct { width: 100px; height: 100px; }
 }
