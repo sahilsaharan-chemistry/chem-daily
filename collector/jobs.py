@@ -194,58 +194,14 @@ def madgex_rss(s, f):
     return out
 
 
-WORKDAY_QUERIES = ("intern chemistry", "intern chemical", "intern materials", "intern electrochemistry", "chemist",
-                   "electrochemistry", "postdoctoral", "scientist")
-
-
-def _posted(text: str):
-    """Workday gives 'Posted Today', 'Posted Yesterday', 'Posted 3 Days Ago', 'Posted 30+ Days Ago'."""
-    t = (text or "").lower()
-    if "today" in t:
-        return now_utc()
-    if "yesterday" in t:
-        return now_utc() - dt.timedelta(days=1)
-    m = re.search(r"(\d+)\+?\s*day", t)
-    return now_utc() - dt.timedelta(days=int(m.group(1))) if m else None
-
-
-def workday(s, c):
-    """Workday's public job-search API: POST /wday/cxs/{tenant}/{site}/jobs."""
-    base = f"https://{c['host']}/wday/cxs/{c['tenant']}/{c['site']}"
-    found = {}
-    for q in WORKDAY_QUERIES:
-        for page in range(5):
-            r = s.post(f"{base}/jobs", json={"appliedFacets": {}, "limit": 20, "offset": page * 20, "searchText": q},
-                       headers={"Accept": "application/json", "Content-Type": "application/json"}, timeout=40)
-            r.raise_for_status()
-            posts = r.json().get("jobPostings") or []
-            for j in posts:
-                if j.get("externalPath") and _keep(j.get("title", "")):
-                    found.setdefault(j["externalPath"], j)
-            if len(posts) < 20:
-                break
-    out = []
-    for path, j in found.items():
-        desc = ""
-        if INTERN_RE.search(j.get("title", "")):        # read the full posting only for internships (visa / PhD wording)
-            try:
-                info = s.get(base + path, headers={"Accept": "application/json"}, timeout=30).json().get("jobPostingInfo") or {}
-                desc = _text(info.get("jobDescription"))
-            except Exception as e:
-                log.debug("workday detail %s: %s", path, e)
-        out.append(_job(f"wd:{c['tenant']}", path.rsplit("_", 1)[-1], j.get("title"), c["name"], j.get("locationsText"),
-                        _posted(j.get("postedOn")), f"https://{c['host']}/{c['site']}{path}", desc=desc))
-    return out
-
-
-ATS = {"greenhouse": greenhouse, "lever": lever, "ashby": ashby, "smartrecruiters": smartrecruiters, "workday": workday}
+ATS = {"greenhouse": greenhouse, "lever": lever, "ashby": ashby, "smartrecruiters": smartrecruiters}
 
 
 def run(s) -> dict:
     companies = load_json(SOURCES / "companies.json", [])
     feeds = load_json(SOURCES / "job_feeds.json", [])
     prev = {j["id"]: j for j in (load_json(DATA / "jobs.json", {}) or {}).get("items", [])}
-    tasks = [(f"{c['ats']}:{c.get('slug') or c.get('tenant')}", c["name"], ATS[c["ats"]], c) for c in companies if c["ats"] in ATS]
+    tasks = [(f"{c['ats']}:{c['slug']}", c["name"], ATS[c["ats"]], c) for c in companies if c["ats"] in ATS]
     tasks += [(f"rss:{f['id']}", f["name"], madgex_rss, f) for f in feeds]
     names = {f["id"]: f["name"] for f in feeds}
     for b in FIELD.get("postdoc_boards", []):        # extra searches on the academic boards for the user's field

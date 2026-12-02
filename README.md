@@ -4,7 +4,7 @@ A free website that refreshes itself every day with:
 
 - **Papers:** new articles from 136 chemistry journals (ACS, Wiley, Nature, RSC, Elsevier, Cell, Science, Thieme, ChemRxiv, bioRxiv and more), with abstracts, graphical abstracts, journal filters and search.
 - **New drugs:** FDA novel approvals (last 12 months) and newly posted industry drug trials from ClinicalTrials.gov, with code-named candidates highlighted.
-- **Jobs:** chemistry-related openings from company career boards (Greenhouse, Lever, Ashby, SmartRecruiters, Workday) plus Science Careers, Nature Careers, the Chronicle and Chemistry World job boards.
+- **Jobs:** chemistry-related openings from company career boards (Greenhouse, Lever, Ashby, SmartRecruiters) plus Science Careers, Nature Careers, the Chronicle and Chemistry World job boards.
 - **My field:** postdocs, industry jobs and faculty openings in electrochemistry & organometallics, matched on each posting's description (edit `sources/my_field.json` to change the field).
 - **Internships & fellowships:** chemistry industry internships, with postings that require US citizenship, a "US person" or a security clearance flagged for international (F-1) students; and a hand-checked list of US fellowships open to international PhD students (`sources/fellowships.json`).
 
@@ -29,11 +29,10 @@ A GitHub Action runs twice a day, collects the new items, commits them to `docs/
 ## Customizing
 
 - `sources/journals.json`: journals (RSS feed URL, or `"kind": "crossref"` with an ISSN). Add or remove entries freely.
-- `sources/companies.json`: company career boards (`greenhouse`, `lever`, `ashby`, `smartrecruiters` plus the board's slug, or `workday`).
+- `sources/companies.json`: company career boards (`greenhouse`, `lever`, `ashby`, `smartrecruiters` plus the board's slug).
 - `sources/job_feeds.json`: job-board RSS feeds.
 - `sources/my_field.json`: the terms that define "My field" and the extra academic-board searches.
 - `sources/fellowships.json`: the fellowship list (check eligibility and dates once a year).
-- Workday companies in `companies.json` need `host`, `tenant` and `site` (from the company's myworkdayjobs.com URL).
 - Job relevance rules are the `INCLUDE`/`EXCLUDE` patterns at the top of `collector/jobs.py`.
 
 ## Running it on your own computer
