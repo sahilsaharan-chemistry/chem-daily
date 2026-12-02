@@ -1,0 +1,577 @@
+[
+ {
+  "ats": "smartrecruiters",
+  "slug": "AbbVie",
+  "name": "AbbVie"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "abcellera",
+  "name": "AbCellera"
+ },
+ {
+  "ats": "ashby",
+  "slug": "achira",
+  "name": "Achira"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "akebiatherapeutics",
+  "name": "Akebia Therapeutics"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "alnylampharmaceuticals",
+  "name": "Alnylam Pharmaceuticals"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "altoslabs",
+  "name": "Altos Labs"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "alumis",
+  "name": "Alumis"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "anthropic",
+  "name": "Anthropic"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "antora",
+  "name": "Antora Energy"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "arcinstitute",
+  "name": "Arc Institute"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "arvinas",
+  "name": "Arvinas"
+ },
+ {
+  "ats": "ashby",
+  "slug": "atp",
+  "name": "AT Process Technologies"
+ },
+ {
+  "ats": "lever",
+  "slug": "atrium-therapeutics",
+  "name": "Atrium Therapeutics"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "avalotherapeutics",
+  "name": "Avalo Therapeutics"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "axsometherapeutics",
+  "name": "Axsome Therapeutics"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "azuritypharmaceuticalsindia",
+  "name": "Azurity Pharmaceuticals"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "beamtherapeutics",
+  "name": "Beam Therapeutics"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "beelinemedicines",
+  "name": "Beeline Medicines"
+ },
+ {
+  "ats": "ashby",
+  "slug": "boltz",
+  "name": "Boltz"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "bridgebio",
+  "name": "BridgeBio"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "calicolabs",
+  "name": "Calico"
+ },
+ {
+  "ats": "ashby",
+  "slug": "chaidiscovery",
+  "name": "Chai Discovery"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "cogentbiosciences",
+  "name": "Cogent Biosciences"
+ },
+ {
+  "ats": "lever",
+  "slug": "convergentresearch",
+  "name": "Convergent Research"
+ },
+ {
+  "ats": "ashby",
+  "slug": "cradlebio",
+  "name": "Cradle"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "debutbiotech25",
+  "name": "Debut Biotechnology"
+ },
+ {
+  "ats": "smartrecruiters",
+  "slug": "Delpharm",
+  "name": "Delpharm"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "discmedicine",
+  "name": "Disc Medicine"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "dispatchbio",
+  "name": "Dispatch Bio"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "dynetherapeutics",
+  "name": "Dyne Therapeutics"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "entradatherapeutics",
+  "name": "Entrada Therapeutics"
+ },
+ {
+  "ats": "lever",
+  "slug": "enveda",
+  "name": "Enveda"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "erasca",
+  "name": "Erasca"
+ },
+ {
+  "ats": "smartrecruiters",
+  "slug": "Eurofins",
+  "name": "Eurofins"
+ },
+ {
+  "ats": "lever",
+  "slug": "exowatt",
+  "name": "Exowatt"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "factorialenergy",
+  "name": "Factorial Energy"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "fervoenergy",
+  "name": "Fervo Energy"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "flagshippioneeringinc",
+  "name": "Flagship Pioneering"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "forgebiologics",
+  "name": "Forge Biologics"
+ },
+ {
+  "ats": "ashby",
+  "slug": "formenergy",
+  "name": "Form Energy"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "generatebiomedicines",
+  "name": "Generate:Biomedicines"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "genetixbiotherapeutics",
+  "name": "Genetix Biotherapeutics"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "ginkgobioworks",
+  "name": "Ginkgo Bioworks"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "glossier",
+  "name": "Glossier"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "goodwin",
+  "name": "Goodwin Procter"
+ },
+ {
+  "ats": "ashby",
+  "slug": "helion",
+  "name": "Helion Energy"
+ },
+ {
+  "ats": "ashby",
+  "slug": "hims-and-hers",
+  "name": "Hims & Hers"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "hydritechemicalco",
+  "name": "Hydrite Chemical"
+ },
+ {
+  "ats": "ashby",
+  "slug": "iambic-therapeutics",
+  "name": "Iambic Therapeutics"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "inceptive",
+  "name": "Inceptive"
+ },
+ {
+  "ats": "ashby",
+  "slug": "insitro",
+  "name": "insitro"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "integratedbiosciencesinc",
+  "name": "Integrated Biosciences"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "ionq",
+  "name": "IonQ"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "iovancebiotherapeutics",
+  "name": "Iovance Biotherapeutics"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "isomorphiclabs",
+  "name": "Isomorphic Labs"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "kymeratherapeutics",
+  "name": "Kymera Therapeutics"
+ },
+ {
+  "ats": "ashby",
+  "slug": "latentlabs",
+  "name": "Latent Labs"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "lightmatter",
+  "name": "Lightmatter"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "lilasciences",
+  "name": "Lila Sciences"
+ },
+ {
+  "ats": "smartrecruiters",
+  "slug": "Lonza",
+  "name": "Lonza"
+ },
+ {
+  "ats": "lever",
+  "slug": "lumafield",
+  "name": "Lumafield"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "magnetbiomedicine",
+  "name": "Magnet Biomedicine"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "maravailifesciences",
+  "name": "Maravai LifeSciences"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "mbxbiosciences",
+  "name": "MBX Biosciences"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "mineralystherapeutics",
+  "name": "Mineralys Therapeutics"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "mirumpharmaceuticals",
+  "name": "Mirum Pharmaceuticals"
+ },
+ {
+  "ats": "ashby",
+  "slug": "monarchcrops",
+  "name": "Monarch Crop"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "natera",
+  "name": "Natera"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "newlimit",
+  "name": "NewLimit"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "nimbustherapeutics",
+  "name": "Nimbus Therapeutics"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "nurix",
+  "name": "Nurix Therapeutics"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "obsidiantherapeutics",
+  "name": "Obsidian Therapeutics"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "oculartherapeutix",
+  "name": "Ocular Therapeutix"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "parabilismed",
+  "name": "Parabilis Medicines"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "praxisprecisionmedicines",
+  "name": "Praxis Precision Medicines"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "primemedicine",
+  "name": "Prime Medicine"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "psiquantum",
+  "name": "PsiQuantum"
+ },
+ {
+  "ats": "lever",
+  "slug": "psivant",
+  "name": "Psivant Therapeutics"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "pulsebiosciences",
+  "name": "Pulse Biosciences"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "recursionpharmaceuticals",
+  "name": "Recursion"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "redwoodmaterials",
+  "name": "Redwood Materials"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "relaytherapeutics",
+  "name": "Relay Therapeutics"
+ },
+ {
+  "ats": "ashby",
+  "slug": "replimune",
+  "name": "Replimune"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "revolutionmedicines",
+  "name": "Revolution Medicines"
+ },
+ {
+  "ats": "lever",
+  "slug": "rezotx",
+  "name": "Rezo Therapeutics"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "rocketlab",
+  "name": "Rocket Lab"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "rondoenergy",
+  "name": "Rondo Energy"
+ },
+ {
+  "ats": "lever",
+  "slug": "scholarrock",
+  "name": "Scholar Rock"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "schrdinger",
+  "name": "Schrödinger"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "seaporttherapeutics",
+  "name": "Seaport Therapeutics"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "sendabiosciences",
+  "name": "Senda Biosciences"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "septerna",
+  "name": "Septerna"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "sesai",
+  "name": "SES AI"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "shennonbiotechnologies",
+  "name": "Shennon Biotechnologies"
+ },
+ {
+  "ats": "lever",
+  "slug": "sila",
+  "name": "Sila"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "solidpower",
+  "name": "Solid Power"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "spacex",
+  "name": "SpaceX"
+ },
+ {
+  "ats": "ashby",
+  "slug": "starpath.space",
+  "name": "Starpath Robotics"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "stoketherapeutics",
+  "name": "Stoke Therapeutics"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "strandtherapeutics",
+  "name": "Strand Therapeutics"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "stylusmedicine",
+  "name": "Stylus Medicine"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "summittherapeutics",
+  "name": "Summit Therapeutics"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "syndaxpharmaceuticals",
+  "name": "Syndax Pharmaceuticals"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "tangotherapeutics",
+  "name": "Tango Therapeutics"
+ },
+ {
+  "ats": "ashby",
+  "slug": "terrestrialbio",
+  "name": "Terrestrial Bio"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "treelinebiosciences",
+  "name": "Treeline Biosciences"
+ },
+ {
+  "ats": "ashby",
+  "slug": "twelve",
+  "name": "Twelve"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "twistbioscience",
+  "name": "Twist Bioscience"
+ },
+ {
+  "ats": "lever",
+  "slug": "utilityglobal",
+  "name": "Utility Global"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "vardaspace",
+  "name": "Varda Space Industries"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "vaxcyte",
+  "name": "Vaxcyte"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "verve",
+  "name": "Verve Therapeutics"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "virbiotechnologyinc",
+  "name": "Vir Biotechnology"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "xairatherapeutics",
+  "name": "Xaira Therapeutics"
+ },
+ {
+  "ats": "ashby",
+  "slug": "xenon",
+  "name": "Xenon Pharmaceuticals"
+ }
+]

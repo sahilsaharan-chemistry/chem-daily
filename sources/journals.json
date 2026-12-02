@@ -1,0 +1,1225 @@
+[
+ {
+  "id": "jacs",
+  "name": "Journal of the American Chemical Society",
+  "abbr": "JACS",
+  "publisher": "ACS",
+  "discipline": "General",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/jacsat/asap.xml"
+ },
+ {
+  "id": "ol",
+  "name": "Organic Letters",
+  "abbr": "Org. Lett.",
+  "publisher": "ACS",
+  "discipline": "Organic",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/orlef7/asap.xml"
+ },
+ {
+  "id": "joc",
+  "name": "The Journal of Organic Chemistry",
+  "abbr": "JOC",
+  "publisher": "ACS",
+  "discipline": "Organic",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/joceah/asap.xml"
+ },
+ {
+  "id": "anie",
+  "name": "Angewandte Chemie International Edition",
+  "abbr": "Angew.",
+  "publisher": "Wiley-VCH",
+  "discipline": "General",
+  "kind": "rss",
+  "url": "https://onlinelibrary.wiley.com/feed/15213773/most-recent"
+ },
+ {
+  "id": "nchem",
+  "name": "Nature Chemistry",
+  "abbr": "Nat. Chem.",
+  "publisher": "Springer Nature",
+  "discipline": "General",
+  "kind": "rss",
+  "url": "https://www.nature.com/nchem.rss"
+ },
+ {
+  "id": "natcatal",
+  "name": "Nature Catalysis",
+  "abbr": "Nat. Catal.",
+  "publisher": "Springer Nature",
+  "discipline": "Inorganic & Catalysis",
+  "kind": "rss",
+  "url": "https://www.nature.com/natcatal.rss"
+ },
+ {
+  "id": "natsynth",
+  "name": "Nature Synthesis",
+  "abbr": "Nat. Synth.",
+  "publisher": "Springer Nature",
+  "discipline": "Organic",
+  "kind": "rss",
+  "url": "https://www.nature.com/natsynth.rss"
+ },
+ {
+  "id": "chem",
+  "name": "Chem (Cell Press)",
+  "abbr": "Chem",
+  "publisher": "Cell Press",
+  "discipline": "General",
+  "kind": "rss",
+  "url": "https://www.cell.com/chem/inpress.rss"
+ },
+ {
+  "id": "oprd",
+  "name": "Organic Process Research & Development",
+  "abbr": "OPRD",
+  "publisher": "ACS",
+  "discipline": "Organic",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/oprdfk/asap.xml"
+ },
+ {
+  "id": "organomet",
+  "name": "Organometallics",
+  "abbr": "Organometallics",
+  "publisher": "ACS",
+  "discipline": "Inorganic & Catalysis",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/orgnd7/asap.xml"
+ },
+ {
+  "id": "jnp",
+  "name": "Journal of Natural Products",
+  "abbr": "J. Nat. Prod.",
+  "publisher": "ACS",
+  "discipline": "Organic",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/jnprdf/asap.xml"
+ },
+ {
+  "id": "jmedchem",
+  "name": "Journal of Medicinal Chemistry",
+  "abbr": "J. Med. Chem.",
+  "publisher": "ACS",
+  "discipline": "Medicinal & Drug Discovery",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/jmcmar/asap.xml"
+ },
+ {
+  "id": "jacsau",
+  "name": "JACS Au",
+  "abbr": "JACS Au",
+  "publisher": "ACS",
+  "discipline": "General",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/jaaucr/asap.xml"
+ },
+ {
+  "id": "acscatal",
+  "name": "ACS Catalysis",
+  "abbr": "ACS Catal.",
+  "publisher": "ACS",
+  "discipline": "Inorganic & Catalysis",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/accacs/asap.xml"
+ },
+ {
+  "id": "acscentsci",
+  "name": "ACS Central Science",
+  "abbr": "ACS Cent. Sci.",
+  "publisher": "ACS",
+  "discipline": "General",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/acscii/asap.xml"
+ },
+ {
+  "id": "macromolecules",
+  "name": "Macromolecules",
+  "abbr": "Macromolecules",
+  "publisher": "ACS",
+  "discipline": "Materials & Polymers",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/mamobx/asap.xml"
+ },
+ {
+  "id": "bioconjugate",
+  "name": "Bioconjugate Chemistry",
+  "abbr": "Bioconjugate Chem.",
+  "publisher": "ACS",
+  "discipline": "Chemical Biology",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/bcches/asap.xml"
+ },
+ {
+  "id": "biomacromolecules",
+  "name": "Biomacromolecules",
+  "abbr": "Biomacromolecules",
+  "publisher": "ACS",
+  "discipline": "Materials & Polymers",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/bomaf6/asap.xml"
+ },
+ {
+  "id": "inorgchem",
+  "name": "Inorganic Chemistry",
+  "abbr": "Inorg. Chem.",
+  "publisher": "ACS",
+  "discipline": "Inorganic & Catalysis",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/inocaj/asap.xml"
+ },
+ {
+  "id": "analchem",
+  "name": "Analytical Chemistry",
+  "abbr": "Anal. Chem.",
+  "publisher": "ACS",
+  "discipline": "Physical & Analytical",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/ancham/asap.xml"
+ },
+ {
+  "id": "jpclett",
+  "name": "The Journal of Physical Chemistry Letters",
+  "abbr": "J. Phys. Chem. Lett.",
+  "publisher": "ACS",
+  "discipline": "Physical & Analytical",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/jpclcd/asap.xml"
+ },
+ {
+  "id": "precisionchem",
+  "name": "Precision Chemistry",
+  "abbr": "Precis. Chem.",
+  "publisher": "ACS",
+  "discipline": "General",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/pcrhej/asap.xml"
+ },
+ {
+  "id": "acsmedchemlett",
+  "name": "ACS Medicinal Chemistry Letters",
+  "abbr": "ACS Med. Chem. Lett.",
+  "publisher": "ACS",
+  "discipline": "Medicinal & Drug Discovery",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/amclct/asap.xml"
+ },
+ {
+  "id": "acschembio",
+  "name": "ACS Chemical Biology",
+  "abbr": "ACS Chem. Biol.",
+  "publisher": "ACS",
+  "discipline": "Chemical Biology",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/acbcct/asap.xml"
+ },
+ {
+  "id": "chemeurj",
+  "name": "Chemistry – A European Journal",
+  "abbr": "Chem. Eur. J.",
+  "publisher": "Wiley-VCH",
+  "discipline": "General",
+  "kind": "rss",
+  "url": "https://chemistry-europe.onlinelibrary.wiley.com/feed/15213765/most-recent"
+ },
+ {
+  "id": "eurjoc",
+  "name": "European Journal of Organic Chemistry",
+  "abbr": "Eur. J. Org. Chem.",
+  "publisher": "Wiley-VCH",
+  "discipline": "Organic",
+  "kind": "rss",
+  "url": "https://chemistry-europe.onlinelibrary.wiley.com/feed/10990690/most-recent"
+ },
+ {
+  "id": "advsynthcatal",
+  "name": "Advanced Synthesis & Catalysis",
+  "abbr": "Adv. Synth. Catal.",
+  "publisher": "Wiley-VCH",
+  "discipline": "Organic",
+  "kind": "rss",
+  "url": "https://advanced.onlinelibrary.wiley.com/feed/16154169/most-recent"
+ },
+ {
+  "id": "ejmedchem",
+  "name": "European Journal of Medicinal Chemistry",
+  "abbr": "Eur. J. Med. Chem.",
+  "publisher": "Elsevier",
+  "discipline": "Medicinal & Drug Discovery",
+  "kind": "rss",
+  "url": "https://rss.sciencedirect.com/publication/science/02235234"
+ },
+ {
+  "id": "ddt",
+  "name": "Drug Discovery Today",
+  "abbr": "Drug Discov. Today",
+  "publisher": "Elsevier",
+  "discipline": "Medicinal & Drug Discovery",
+  "kind": "rss",
+  "url": "https://rss.sciencedirect.com/publication/science/13596446"
+ },
+ {
+  "id": "cellchembio",
+  "name": "Cell Chemical Biology",
+  "abbr": "Cell Chem. Biol.",
+  "publisher": "Cell Press",
+  "discipline": "Chemical Biology",
+  "kind": "rss",
+  "url": "https://www.cell.com/cell-chemical-biology/inpress.rss"
+ },
+ {
+  "id": "synthesis",
+  "name": "Synthesis",
+  "abbr": "Synthesis",
+  "publisher": "Thieme",
+  "discipline": "Organic",
+  "kind": "rss",
+  "url": "https://www.thieme-connect.de/rss/thieme/en/10.1055-s-00000084.xml"
+ },
+ {
+  "id": "synlett",
+  "name": "Synlett",
+  "abbr": "Synlett",
+  "publisher": "Thieme",
+  "discipline": "Organic",
+  "kind": "rss",
+  "url": "https://www.thieme-connect.de/rss/thieme/en/10.1055-s-00000083.xml"
+ },
+ {
+  "id": "synopen",
+  "name": "SynOpen",
+  "abbr": "SynOpen",
+  "publisher": "Thieme",
+  "discipline": "Organic",
+  "kind": "rss",
+  "url": "https://www.thieme-connect.de/rss/thieme/en/10.1055-s-00032269.xml"
+ },
+ {
+  "id": "casianj",
+  "name": "Chemistry – An Asian Journal",
+  "abbr": "Chem. Asian J.",
+  "publisher": "Wiley-VCH",
+  "discipline": "General",
+  "kind": "rss",
+  "url": "https://aces.onlinelibrary.wiley.com/feed/1861471x/most-recent"
+ },
+ {
+  "id": "eurjic",
+  "name": "European Journal of Inorganic Chemistry",
+  "abbr": "EurJIC",
+  "publisher": "Wiley-VCH",
+  "discipline": "Inorganic & Catalysis",
+  "kind": "rss",
+  "url": "https://chemistry-europe.onlinelibrary.wiley.com/feed/10990682c/most-recent"
+ },
+ {
+  "id": "acssensors",
+  "name": "ACS Sensors",
+  "abbr": "ACS Sens.",
+  "publisher": "ACS",
+  "discipline": "Physical & Analytical",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/ascefj/asap.xml"
+ },
+ {
+  "id": "jcontrolrel",
+  "name": "Journal of Controlled Release",
+  "abbr": "J. Control. Release",
+  "publisher": "Elsevier",
+  "discipline": "Medicinal & Drug Discovery",
+  "kind": "rss",
+  "url": "https://rss.sciencedirect.com/publication/science/01683659"
+ },
+ {
+  "id": "chemistryeurope",
+  "name": "ChemistryEurope",
+  "abbr": "ChemistryEurope",
+  "publisher": "Wiley-VCH",
+  "discipline": "General",
+  "kind": "rss",
+  "url": "https://chemistry-europe.onlinelibrary.wiley.com/feed/27514765/most-recent"
+ },
+ {
+  "id": "chembiochem",
+  "name": "ChemBioChem",
+  "abbr": "ChemBioChem",
+  "publisher": "Wiley-VCH",
+  "discipline": "Chemical Biology",
+  "kind": "rss",
+  "url": "https://chemistry-europe.onlinelibrary.wiley.com/feed/14397633/most-recent"
+ },
+ {
+  "id": "chemcatchem",
+  "name": "ChemCatChem",
+  "abbr": "ChemCatChem",
+  "publisher": "Wiley-VCH",
+  "discipline": "Inorganic & Catalysis",
+  "kind": "rss",
+  "url": "https://chemistry-europe.onlinelibrary.wiley.com/feed/18673899/most-recent"
+ },
+ {
+  "id": "chemmedchem",
+  "name": "ChemMedChem",
+  "abbr": "ChemMedChem",
+  "publisher": "Wiley-VCH",
+  "discipline": "Medicinal & Drug Discovery",
+  "kind": "rss",
+  "url": "https://chemistry-europe.onlinelibrary.wiley.com/feed/18607187/most-recent"
+ },
+ {
+  "id": "chemsuschem",
+  "name": "ChemSusChem",
+  "abbr": "ChemSusChem",
+  "publisher": "Wiley-VCH",
+  "discipline": "General",
+  "kind": "rss",
+  "url": "https://chemistry-europe.onlinelibrary.wiley.com/feed/1864564X/most-recent"
+ },
+ {
+  "id": "chemphotochem",
+  "name": "ChemPhotoChem",
+  "abbr": "ChemPhotoChem",
+  "publisher": "Wiley-VCH",
+  "discipline": "Physical & Analytical",
+  "kind": "rss",
+  "url": "https://chemistry-europe.onlinelibrary.wiley.com/feed/23670932/most-recent"
+ },
+ {
+  "id": "chemelectrochem",
+  "name": "ChemElectroChem",
+  "abbr": "ChemElectroChem",
+  "publisher": "Wiley-VCH",
+  "discipline": "Physical & Analytical",
+  "kind": "rss",
+  "url": "https://chemistry-europe.onlinelibrary.wiley.com/feed/21960216/most-recent"
+ },
+ {
+  "id": "chempluschem",
+  "name": "ChemPlusChem",
+  "abbr": "ChemPlusChem",
+  "publisher": "Wiley-VCH",
+  "discipline": "General",
+  "kind": "rss",
+  "url": "https://chemistry-europe.onlinelibrary.wiley.com/feed/21926506/most-recent"
+ },
+ {
+  "id": "chemistryselect",
+  "name": "ChemistrySelect",
+  "abbr": "ChemistrySelect",
+  "publisher": "Wiley-VCH",
+  "discipline": "General",
+  "kind": "rss",
+  "url": "https://chemistry-europe.onlinelibrary.wiley.com/feed/23656549/most-recent"
+ },
+ {
+  "id": "chemistrymethods",
+  "name": "Chemistry – Methods",
+  "abbr": "ChemistryMethods",
+  "publisher": "Wiley-VCH",
+  "discipline": "General",
+  "kind": "rss",
+  "url": "https://chemistry-europe.onlinelibrary.wiley.com/feed/26289725/most-recent"
+ },
+ {
+  "id": "batteries-supercaps",
+  "name": "Batteries & Supercaps",
+  "abbr": "Batt. & Supercaps",
+  "publisher": "Wiley-VCH",
+  "discipline": "Materials & Polymers",
+  "kind": "rss",
+  "url": "https://chemistry-europe.onlinelibrary.wiley.com/feed/25666223/most-recent"
+ },
+ {
+  "id": "chemphyschem",
+  "name": "ChemPhysChem",
+  "abbr": "ChemPhysChem",
+  "publisher": "Wiley-VCH",
+  "discipline": "Physical & Analytical",
+  "kind": "rss",
+  "url": "https://chemistry-europe.onlinelibrary.wiley.com/feed/14397641/most-recent"
+ },
+ {
+  "id": "chemsystemschem",
+  "name": "ChemSystemsChem",
+  "abbr": "ChemSystemsChem",
+  "publisher": "Wiley-VCH",
+  "discipline": "General",
+  "kind": "rss",
+  "url": "https://chemistry-europe.onlinelibrary.wiley.com/feed/25704206/most-recent"
+ },
+ {
+  "id": "acsagtech",
+  "name": "ACS Agricultural Science & Technology",
+  "abbr": "ACS Ag. Sci. Technol.",
+  "publisher": "ACS",
+  "discipline": "General",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/aastgj/asap.xml"
+ },
+ {
+  "id": "jpcafh",
+  "name": "The Journal of Physical Chemistry A",
+  "abbr": "J. Phys. Chem. A",
+  "publisher": "ACS",
+  "discipline": "Physical & Analytical",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/jpcafh/asap.xml"
+ },
+ {
+  "id": "jpcbfk",
+  "name": "The Journal of Physical Chemistry B",
+  "abbr": "J. Phys. Chem. B",
+  "publisher": "ACS",
+  "discipline": "Physical & Analytical",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/jpcbfk/asap.xml"
+ },
+ {
+  "id": "jpccck",
+  "name": "The Journal of Physical Chemistry C",
+  "abbr": "J. Phys. Chem. C",
+  "publisher": "ACS",
+  "discipline": "Physical & Analytical",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/jpccck/asap.xml"
+ },
+ {
+  "id": "jctcce",
+  "name": "Journal of Chemical Theory and Computation",
+  "abbr": "J. Chem. Theory Comput.",
+  "publisher": "ACS",
+  "discipline": "Physical & Analytical",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/jctcce/asap.xml"
+ },
+ {
+  "id": "helvchimacta",
+  "name": "Helvetica Chimica Acta",
+  "abbr": "Helv. Chim. Acta",
+  "publisher": "Wiley-VCH",
+  "discipline": "General",
+  "kind": "rss",
+  "url": "https://onlinelibrary.wiley.com/feed/15222675/most-recent"
+ },
+ {
+  "id": "tetrahedron",
+  "name": "Tetrahedron",
+  "abbr": "Tetrahedron",
+  "publisher": "Elsevier",
+  "discipline": "Organic",
+  "kind": "rss",
+  "url": "https://rss.sciencedirect.com/publication/science/00404020"
+ },
+ {
+  "id": "tetlett",
+  "name": "Tetrahedron Letters",
+  "abbr": "Tetrahedron Lett.",
+  "publisher": "Elsevier",
+  "discipline": "Organic",
+  "kind": "rss",
+  "url": "https://rss.sciencedirect.com/publication/science/00404039"
+ },
+ {
+  "id": "ccschem",
+  "name": "CCS Chemistry",
+  "abbr": "CCS Chem.",
+  "publisher": "Chinese Chemical Society",
+  "discipline": "General",
+  "kind": "rss",
+  "url": "https://www.chinesechemsoc.org/action/showFeed?type=etoc&feed=rss&jc=ccschem"
+ },
+ {
+  "id": "nchembio",
+  "name": "Nature Chemical Biology",
+  "abbr": "Nat. Chem. Biol.",
+  "publisher": "Springer Nature",
+  "discipline": "Chemical Biology",
+  "kind": "rss",
+  "url": "https://www.nature.com/nchembio.rss"
+ },
+ {
+  "id": "rsc-cb",
+  "name": "RSC Chemical Biology",
+  "abbr": "RSC Chem. Biol.",
+  "publisher": "RSC",
+  "discipline": "Chemical Biology",
+  "kind": "crossref",
+  "issn": "2633-0679"
+ },
+ {
+  "id": "rsc-dd",
+  "name": "Digital Discovery",
+  "abbr": "Digital Discovery",
+  "publisher": "RSC",
+  "discipline": "General",
+  "kind": "crossref",
+  "issn": "2635-098X"
+ },
+ {
+  "id": "rsc-sc",
+  "name": "Chemical Science",
+  "abbr": "Chem. Sci.",
+  "publisher": "RSC",
+  "discipline": "General",
+  "kind": "crossref",
+  "issn": "2041-6520"
+ },
+ {
+  "id": "rsc-cc",
+  "name": "Chemical Communications",
+  "abbr": "Chem. Commun.",
+  "publisher": "RSC",
+  "discipline": "General",
+  "kind": "crossref",
+  "issn": "1359-7345"
+ },
+ {
+  "id": "rsc-ob",
+  "name": "Organic & Biomolecular Chemistry",
+  "abbr": "Org. Biomol. Chem.",
+  "publisher": "RSC",
+  "discipline": "Organic",
+  "kind": "crossref",
+  "issn": "1477-0520"
+ },
+ {
+  "id": "rsc-qo",
+  "name": "Organic Chemistry Frontiers",
+  "abbr": "Org. Chem. Front.",
+  "publisher": "RSC",
+  "discipline": "Organic",
+  "kind": "crossref",
+  "issn": "2052-4129"
+ },
+ {
+  "id": "rsc-md",
+  "name": "RSC Medicinal Chemistry",
+  "abbr": "RSC Med. Chem.",
+  "publisher": "RSC",
+  "discipline": "Medicinal & Drug Discovery",
+  "kind": "crossref",
+  "issn": "2632-8682"
+ },
+ {
+  "id": "rsc-gc",
+  "name": "Green Chemistry",
+  "abbr": "Green Chem.",
+  "publisher": "RSC",
+  "discipline": "General",
+  "kind": "crossref",
+  "issn": "1463-9262"
+ },
+ {
+  "id": "rsc-np",
+  "name": "Natural Product Reports",
+  "abbr": "Nat. Prod. Rep.",
+  "publisher": "RSC",
+  "discipline": "Organic",
+  "kind": "crossref",
+  "issn": "0265-0568"
+ },
+ {
+  "id": "rsc-dt",
+  "name": "Dalton Transactions",
+  "abbr": "Dalton Trans.",
+  "publisher": "RSC",
+  "discipline": "Inorganic & Catalysis",
+  "kind": "crossref",
+  "issn": "1477-9226"
+ },
+ {
+  "id": "rsc-cy",
+  "name": "Catalysis Science & Technology",
+  "abbr": "Catal. Sci. Technol.",
+  "publisher": "RSC",
+  "discipline": "Inorganic & Catalysis",
+  "kind": "crossref",
+  "issn": "2044-4753"
+ },
+ {
+  "id": "rsc-mr",
+  "name": "RSC Mechanochemistry",
+  "abbr": "RSC Mech. Chem.",
+  "publisher": "RSC",
+  "discipline": "General",
+  "kind": "crossref",
+  "issn": "2976-8683"
+ },
+ {
+  "id": "metallomics",
+  "name": "Metallomics",
+  "abbr": "Metallomics",
+  "publisher": "Oxford Academic",
+  "discipline": "Chemical Biology",
+  "kind": "crossref",
+  "issn": "1756-591X"
+ },
+ {
+  "id": "jcim",
+  "name": "Journal of Chemical Information and Modeling",
+  "abbr": "J. Chem. Inf. Model.",
+  "publisher": "ACS",
+  "discipline": "Physical & Analytical",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/jcisd8/asap.xml"
+ },
+ {
+  "id": "acsorginorgau",
+  "name": "ACS Organic & Inorganic Au",
+  "abbr": "ACS Org. Inorg. Au",
+  "publisher": "ACS",
+  "discipline": "Organic",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/aoiab5/asap.xml"
+ },
+ {
+  "id": "est",
+  "name": "Environmental Science & Technology",
+  "abbr": "Environ. Sci. Technol.",
+  "publisher": "ACS",
+  "discipline": "General",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/esthag/asap.xml"
+ },
+ {
+  "id": "biochemistry",
+  "name": "Biochemistry",
+  "abbr": "Biochemistry",
+  "publisher": "ACS",
+  "discipline": "Chemical Biology",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/bichaw/asap.xml"
+ },
+ {
+  "id": "acsinfecdis",
+  "name": "ACS Infectious Diseases",
+  "abbr": "ACS Infect. Dis.",
+  "publisher": "ACS",
+  "discipline": "Medicinal & Drug Discovery",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/aidcbc/asap.xml"
+ },
+ {
+  "id": "chemcatalysis",
+  "name": "Chem Catalysis",
+  "abbr": "Chem Catal.",
+  "publisher": "Cell Press",
+  "discipline": "Inorganic & Catalysis",
+  "kind": "rss",
+  "url": "https://www.cell.com/chem-catalysis/inpress.rss"
+ },
+ {
+  "id": "commschem",
+  "name": "Communications Chemistry",
+  "abbr": "Commun. Chem.",
+  "publisher": "Springer Nature",
+  "discipline": "General",
+  "kind": "rss",
+  "url": "https://www.nature.com/commschem.rss"
+ },
+ {
+  "id": "nature",
+  "name": "Nature — chemistry articles",
+  "abbr": "Nature",
+  "publisher": "Springer Nature",
+  "discipline": "General",
+  "kind": "rss",
+  "url": "https://www.nature.com/subjects/chemistry/nature.rss"
+ },
+ {
+  "id": "science",
+  "name": "Science",
+  "abbr": "Science",
+  "publisher": "AAAS",
+  "discipline": "General",
+  "kind": "rss",
+  "url": "https://www.science.org/action/showFeed?type=axatoc&feed=rss&jc=science"
+ },
+ {
+  "id": "ncomms",
+  "name": "Nature Communications — chemistry",
+  "abbr": "Nat. Commun.",
+  "publisher": "Springer Nature",
+  "discipline": "General",
+  "kind": "rss",
+  "url": "https://www.nature.com/subjects/chemistry/ncomms.rss"
+ },
+ {
+  "id": "sciadv",
+  "name": "Science Advances",
+  "abbr": "Sci. Adv.",
+  "publisher": "AAAS",
+  "discipline": "General",
+  "kind": "rss",
+  "url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+ },
+ {
+  "id": "pnas",
+  "name": "Proceedings of the National Academy of Sciences",
+  "abbr": "PNAS",
+  "publisher": "PNAS",
+  "discipline": "General",
+  "kind": "rss",
+  "url": "https://www.pnas.org/action/showFeed?type=etoc&feed=rss&jc=pnas"
+ },
+ {
+  "id": "ncb",
+  "name": "Nature Cell Biology",
+  "abbr": "Nat. Cell Biol.",
+  "publisher": "Springer Nature",
+  "discipline": "Chemical Biology",
+  "kind": "rss",
+  "url": "https://www.nature.com/ncb.rss"
+ },
+ {
+  "id": "natbiomedeng",
+  "name": "Nature Biomedical Engineering",
+  "abbr": "Nat. Biomed. Eng.",
+  "publisher": "Springer Nature",
+  "discipline": "Chemical Biology",
+  "kind": "rss",
+  "url": "https://www.nature.com/natbiomedeng.rss"
+ },
+ {
+  "id": "advsci",
+  "name": "Advanced Science",
+  "abbr": "Adv. Sci.",
+  "publisher": "Wiley-VCH",
+  "discipline": "General",
+  "kind": "rss",
+  "url": "https://advanced.onlinelibrary.wiley.com/feed/21983844/most-recent"
+ },
+ {
+  "id": "chemrev",
+  "name": "Chemical Reviews",
+  "abbr": "Chem. Rev.",
+  "publisher": "ACS",
+  "discipline": "General",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/chreay/asap.xml"
+ },
+ {
+  "id": "natrevchem",
+  "name": "Nature Reviews Chemistry",
+  "abbr": "Nat. Rev. Chem.",
+  "publisher": "Springer Nature",
+  "discipline": "General",
+  "kind": "rss",
+  "url": "https://www.nature.com/natrevchem.rss"
+ },
+ {
+  "id": "acr",
+  "name": "Accounts of Chemical Research",
+  "abbr": "Acc. Chem. Res.",
+  "publisher": "ACS",
+  "discipline": "General",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/achre4/asap.xml"
+ },
+ {
+  "id": "ccr",
+  "name": "Coordination Chemistry Reviews",
+  "abbr": "Coord. Chem. Rev.",
+  "publisher": "Elsevier",
+  "discipline": "Inorganic & Catalysis",
+  "kind": "rss",
+  "url": "https://rss.sciencedirect.com/publication/science/00108545"
+ },
+ {
+  "id": "trechem",
+  "name": "Trends in Chemistry",
+  "abbr": "Trends Chem.",
+  "publisher": "Cell Press",
+  "discipline": "General",
+  "kind": "rss",
+  "url": "https://www.cell.com/trends/chemistry/inpress.rss"
+ },
+ {
+  "id": "nrmp",
+  "name": "Nature Reviews Methods Primers",
+  "abbr": "Methods Primers",
+  "publisher": "Springer Nature",
+  "discipline": "General",
+  "kind": "rss",
+  "url": "https://www.nature.com/nrmp.rss"
+ },
+ {
+  "id": "nrd",
+  "name": "Nature Reviews Drug Discovery",
+  "abbr": "Nat. Rev. Drug Discov.",
+  "publisher": "Springer Nature",
+  "discipline": "Medicinal & Drug Discovery",
+  "kind": "rss",
+  "url": "https://www.nature.com/nrd.rss"
+ },
+ {
+  "id": "rsc-cs",
+  "name": "Chemical Society Reviews",
+  "abbr": "Chem. Soc. Rev.",
+  "publisher": "RSC",
+  "discipline": "General",
+  "kind": "crossref",
+  "issn": "0306-0012"
+ },
+ {
+  "id": "advmat",
+  "name": "Advanced Materials",
+  "abbr": "Adv. Mater.",
+  "publisher": "Wiley-VCH",
+  "discipline": "Materials & Polymers",
+  "kind": "rss",
+  "url": "https://onlinelibrary.wiley.com/feed/15214095/most-recent"
+ },
+ {
+  "id": "acsnano",
+  "name": "ACS Nano",
+  "abbr": "ACS Nano",
+  "publisher": "ACS",
+  "discipline": "Materials & Polymers",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/ancac3/asap.xml"
+ },
+ {
+  "id": "nmat",
+  "name": "Nature Materials",
+  "abbr": "Nat. Mater.",
+  "publisher": "Springer Nature",
+  "discipline": "Materials & Polymers",
+  "kind": "rss",
+  "url": "https://www.nature.com/nmat.rss"
+ },
+ {
+  "id": "nnano",
+  "name": "Nature Nanotechnology",
+  "abbr": "Nat. Nanotechnol.",
+  "publisher": "Springer Nature",
+  "discipline": "Materials & Polymers",
+  "kind": "rss",
+  "url": "https://www.nature.com/nnano.rss"
+ },
+ {
+  "id": "nenergy",
+  "name": "Nature Energy",
+  "abbr": "Nat. Energy",
+  "publisher": "Springer Nature",
+  "discipline": "Materials & Polymers",
+  "kind": "rss",
+  "url": "https://www.nature.com/nenergy.rss"
+ },
+ {
+  "id": "natchemeng",
+  "name": "Nature Chemical Engineering",
+  "abbr": "Nat. Chem. Eng.",
+  "publisher": "Springer Nature",
+  "discipline": "Materials & Polymers",
+  "kind": "rss",
+  "url": "https://www.nature.com/natchemeng.rss"
+ },
+ {
+  "id": "chemmater",
+  "name": "Chemistry of Materials",
+  "abbr": "Chem. Mater.",
+  "publisher": "ACS",
+  "discipline": "Materials & Polymers",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/cmatex/asap.xml"
+ },
+ {
+  "id": "cgd",
+  "name": "Crystal Growth & Design",
+  "abbr": "CGD",
+  "publisher": "ACS",
+  "discipline": "Materials & Polymers",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/cgdefu/asap.xml"
+ },
+ {
+  "id": "nanolett",
+  "name": "Nano Letters",
+  "abbr": "Nano Lett.",
+  "publisher": "ACS",
+  "discipline": "Materials & Polymers",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/nalefd/asap.xml"
+ },
+ {
+  "id": "acsmacrolett",
+  "name": "ACS Macro Letters",
+  "abbr": "ACS Macro Lett.",
+  "publisher": "ACS",
+  "discipline": "Materials & Polymers",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/amlccd/asap.xml"
+ },
+ {
+  "id": "aggregate",
+  "name": "Aggregate",
+  "abbr": "Aggregate",
+  "publisher": "Wiley",
+  "discipline": "Materials & Polymers",
+  "kind": "rss",
+  "url": "https://onlinelibrary.wiley.com/feed/26924560/most-recent"
+ },
+ {
+  "id": "stam",
+  "name": "Science and Technology of Advanced Materials",
+  "abbr": "STAM",
+  "publisher": "Taylor & Francis",
+  "discipline": "Materials & Polymers",
+  "kind": "rss",
+  "url": "https://www.tandfonline.com/feed/rss/tsta20"
+ },
+ {
+  "id": "biomaterials",
+  "name": "Biomaterials",
+  "abbr": "Biomaterials",
+  "publisher": "Elsevier",
+  "discipline": "Materials & Polymers",
+  "kind": "rss",
+  "url": "https://rss.sciencedirect.com/publication/science/01429612"
+ },
+ {
+  "id": "advfunmat",
+  "name": "Advanced Functional Materials",
+  "abbr": "Adv. Funct. Mater.",
+  "publisher": "Wiley-VCH",
+  "discipline": "Materials & Polymers",
+  "kind": "rss",
+  "url": "https://advanced.onlinelibrary.wiley.com/feed/16163028/most-recent"
+ },
+ {
+  "id": "advhealthmat",
+  "name": "Advanced Healthcare Materials",
+  "abbr": "Adv. Healthcare Mater.",
+  "publisher": "Wiley-VCH",
+  "discipline": "Chemical Biology",
+  "kind": "rss",
+  "url": "https://advanced.onlinelibrary.wiley.com/feed/21922659/most-recent"
+ },
+ {
+  "id": "acsenergylett",
+  "name": "ACS Energy Letters",
+  "abbr": "ACS Energy Lett.",
+  "publisher": "ACS",
+  "discipline": "Materials & Polymers",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/aelccp/asap.xml"
+ },
+ {
+  "id": "small",
+  "name": "Small",
+  "abbr": "Small",
+  "publisher": "Wiley-VCH",
+  "discipline": "Materials & Polymers",
+  "kind": "rss",
+  "url": "https://advanced.onlinelibrary.wiley.com/feed/16136829/most-recent"
+ },
+ {
+  "id": "advenergymat",
+  "name": "Advanced Energy Materials",
+  "abbr": "Adv. Energy Mater.",
+  "publisher": "Wiley-VCH",
+  "discipline": "Materials & Polymers",
+  "kind": "rss",
+  "url": "https://advanced.onlinelibrary.wiley.com/feed/16146840/most-recent"
+ },
+ {
+  "id": "advoptmat",
+  "name": "Advanced Optical Materials",
+  "abbr": "Adv. Opt. Mater.",
+  "publisher": "Wiley-VCH",
+  "discipline": "Materials & Polymers",
+  "kind": "rss",
+  "url": "https://advanced.onlinelibrary.wiley.com/feed/21951071/most-recent"
+ },
+ {
+  "id": "advmatinter",
+  "name": "Advanced Materials Interfaces",
+  "abbr": "Adv. Mater. Interfaces",
+  "publisher": "Wiley-VCH",
+  "discipline": "Materials & Polymers",
+  "kind": "rss",
+  "url": "https://advanced.onlinelibrary.wiley.com/feed/21967350/most-recent"
+ },
+ {
+  "id": "advelectronmat",
+  "name": "Advanced Electronic Materials",
+  "abbr": "Adv. Electron. Mater.",
+  "publisher": "Wiley-VCH",
+  "discipline": "Materials & Polymers",
+  "kind": "rss",
+  "url": "https://advanced.onlinelibrary.wiley.com/feed/2199160X/most-recent"
+ },
+ {
+  "id": "advmattechnol",
+  "name": "Advanced Materials Technologies",
+  "abbr": "Adv. Mater. Technol.",
+  "publisher": "Wiley-VCH",
+  "discipline": "Materials & Polymers",
+  "kind": "rss",
+  "url": "https://advanced.onlinelibrary.wiley.com/feed/2365709X/most-recent"
+ },
+ {
+  "id": "advintellsys",
+  "name": "Advanced Intelligent Systems",
+  "abbr": "Adv. Intell. Syst.",
+  "publisher": "Wiley-VCH",
+  "discipline": "Materials & Polymers",
+  "kind": "rss",
+  "url": "https://advanced.onlinelibrary.wiley.com/feed/26404567/most-recent"
+ },
+ {
+  "id": "advsustsys",
+  "name": "Advanced Sustainable Systems",
+  "abbr": "Adv. Sustainable Syst.",
+  "publisher": "Wiley-VCH",
+  "discipline": "Materials & Polymers",
+  "kind": "rss",
+  "url": "https://advanced.onlinelibrary.wiley.com/feed/23667486/most-recent"
+ },
+ {
+  "id": "advtherap",
+  "name": "Advanced Therapeutics",
+  "abbr": "Adv. Therap.",
+  "publisher": "Wiley-VCH",
+  "discipline": "Chemical Biology",
+  "kind": "rss",
+  "url": "https://advanced.onlinelibrary.wiley.com/feed/23663987/most-recent"
+ },
+ {
+  "id": "advbiology",
+  "name": "Advanced Biology",
+  "abbr": "Adv. Biol.",
+  "publisher": "Wiley-VCH",
+  "discipline": "Chemical Biology",
+  "kind": "rss",
+  "url": "https://advanced.onlinelibrary.wiley.com/feed/27010198/most-recent"
+ },
+ {
+  "id": "advphotonres",
+  "name": "Advanced Photonics Research",
+  "abbr": "Adv. Photonics Res.",
+  "publisher": "Wiley-VCH",
+  "discipline": "Physical & Analytical",
+  "kind": "rss",
+  "url": "https://advanced.onlinelibrary.wiley.com/feed/26999293/most-recent"
+ },
+ {
+  "id": "advensustain",
+  "name": "Advanced Energy & Sustainability Research",
+  "abbr": "Adv. Energy Sustain. Res.",
+  "publisher": "Wiley-VCH",
+  "discipline": "Materials & Polymers",
+  "kind": "rss",
+  "url": "https://advanced.onlinelibrary.wiley.com/feed/26999412/most-recent"
+ },
+ {
+  "id": "advnanobiomed",
+  "name": "Advanced NanoBiomed Research",
+  "abbr": "Adv. NanoBiomed Res.",
+  "publisher": "Wiley-VCH",
+  "discipline": "Chemical Biology",
+  "kind": "rss",
+  "url": "https://advanced.onlinelibrary.wiley.com/feed/26999307/most-recent"
+ },
+ {
+  "id": "advphysres",
+  "name": "Advanced Physics Research",
+  "abbr": "Adv. Phys. Res.",
+  "publisher": "Wiley-VCH",
+  "discipline": "Physical & Analytical",
+  "kind": "rss",
+  "url": "https://advanced.onlinelibrary.wiley.com/feed/27511200/most-recent"
+ },
+ {
+  "id": "advsensorres",
+  "name": "Advanced Sensor Research",
+  "abbr": "Adv. Sensor Res.",
+  "publisher": "Wiley-VCH",
+  "discipline": "Physical & Analytical",
+  "kind": "rss",
+  "url": "https://advanced.onlinelibrary.wiley.com/feed/27511219/most-recent"
+ },
+ {
+  "id": "smallmethods",
+  "name": "Small Methods",
+  "abbr": "Small Methods",
+  "publisher": "Wiley-VCH",
+  "discipline": "Materials & Polymers",
+  "kind": "rss",
+  "url": "https://advanced.onlinelibrary.wiley.com/feed/23669608/most-recent"
+ },
+ {
+  "id": "smallstruct",
+  "name": "Small Structures",
+  "abbr": "Small Structures",
+  "publisher": "Wiley-VCH",
+  "discipline": "Materials & Polymers",
+  "kind": "rss",
+  "url": "https://advanced.onlinelibrary.wiley.com/feed/26884062/most-recent"
+ },
+ {
+  "id": "smallsci",
+  "name": "Small Science",
+  "abbr": "Small Science",
+  "publisher": "Wiley-VCH",
+  "discipline": "Materials & Polymers",
+  "kind": "rss",
+  "url": "https://advanced.onlinelibrary.wiley.com/feed/26884046/most-recent"
+ },
+ {
+  "id": "rsc-pc",
+  "name": "Polymer Chemistry",
+  "abbr": "Polym. Chem.",
+  "publisher": "RSC",
+  "discipline": "Materials & Polymers",
+  "kind": "crossref",
+  "issn": "1759-9954"
+ },
+ {
+  "id": "langmuir",
+  "name": "Langmuir",
+  "abbr": "Langmuir",
+  "publisher": "ACS",
+  "discipline": "Materials & Polymers",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/langd5/asap.xml"
+ },
+ {
+  "id": "acsami",
+  "name": "ACS Applied Materials & Interfaces",
+  "abbr": "ACS Appl. Mater. Interfaces",
+  "publisher": "ACS",
+  "discipline": "Materials & Polymers",
+  "kind": "rss",
+  "url": "https://pubs.acs.org/rss/aamick/asap.xml"
+ },
+ {
+  "id": "joule",
+  "name": "Joule",
+  "abbr": "Joule",
+  "publisher": "Cell Press",
+  "discipline": "Materials & Polymers",
+  "kind": "rss",
+  "url": "https://www.cell.com/joule/inpress.rss"
+ },
+ {
+  "id": "chemrxiv",
+  "name": "ChemRxiv — latest preprints",
+  "abbr": "ChemRxiv",
+  "publisher": "ChemRxiv",
+  "discipline": "Preprints",
+  "kind": "rss",
+  "url": "https://chemrxiv.org/action/showFeed?type=latest&format=rss"
+ },
+ {
+  "id": "biorxiv",
+  "name": "bioRxiv — chem-bio preprints",
+  "abbr": "bioRxiv",
+  "publisher": "bioRxiv",
+  "discipline": "Preprints",
+  "kind": "biorxiv"
+ }
+]

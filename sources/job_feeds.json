@@ -1,0 +1,5 @@
+[
+ {"id": "sciencecareers", "name": "Science Careers", "url": "https://jobs.sciencecareers.org/jobsrss/?keywords=chemistry", "pages": 5},
+ {"id": "naturecareers", "name": "Nature Careers", "url": "https://www.nature.com/naturecareers/jobsrss/?keywords=chemistry", "pages": 5},
+ {"id": "chronicle", "name": "The Chronicle of Higher Education", "url": "https://jobs.chronicle.com/jobsrss/?keywords=chemistry", "pages": 5}
+]
