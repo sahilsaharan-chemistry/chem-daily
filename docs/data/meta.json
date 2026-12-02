@@ -610,7 +610,7 @@
     {
      "id": "rsc-qo",
      "ok": true,
-     "count": 41
+     "count": 42
     },
     {
      "id": "rsc-sc",
@@ -683,11 +683,11 @@
      "count": 14
     }
    ],
-   "fetched": 6509,
+   "fetched": 6510,
    "new": 1,
    "ok": true,
-   "updatedAt": "2026-12-02T02:12:53+00:00",
-   "seconds": 160.8
+   "updatedAt": "2026-12-02T02:27:38+00:00",
+   "seconds": 154.1
   },
   "drugs": {
    "sources": [
@@ -705,8 +705,8 @@
     }
    ],
    "ok": true,
-   "updatedAt": "2026-12-02T02:12:55+00:00",
-   "seconds": 1.3
+   "updatedAt": "2026-12-02T02:27:39+00:00",
+   "seconds": 0.8
   },
   "jobs": {
    "sources": [
@@ -1421,8 +1421,8 @@
    ],
    "count": 1644,
    "ok": true,
-   "updatedAt": "2026-12-02T02:13:20+00:00",
-   "seconds": 24.9
+   "updatedAt": "2026-12-02T02:27:45+00:00",
+   "seconds": 6.7
   },
   "patents": {
    "sources": [
@@ -1435,9 +1435,9 @@
     }
    ],
    "ok": true,
-   "updatedAt": "2026-12-02T02:13:20+00:00",
+   "updatedAt": "2026-12-02T02:27:45+00:00",
    "seconds": 0.0
   }
  },
- "generatedAt": "2026-12-02T02:13:20+00:00"
+ "generatedAt": "2026-12-02T02:27:45+00:00"
 }
