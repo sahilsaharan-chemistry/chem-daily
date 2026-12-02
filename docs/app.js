@@ -302,53 +302,89 @@
     $("#fMore").hidden = list.length <= F.limit;
   }
 
-  /* ---------- patents ---------- */
-  const T = { data: null, limit: 80, started: false };
-  function patentCard(x) {
-    const key = "patent:" + x.id;
-    REG.set(key, { type: "patent", item: x });
+  /* ---------- internships & fellowships ---------- */
+  const I = { sub: "intern", limit: 80, started: false, fellows: null };
+  const VISA = {
+    blocked: ['US citizens / clearance only', "#dc2626"],
+    nosponsor: ["No visa sponsorship: ask about CPT", "#b45309"],
+    ok: ["Mentions CPT/OPT or international students", "var(--accent)"],
+    unstated: ["Visa not mentioned", ""],
+  };
+  function internCard(x) {
+    const key = "job:" + x.id;
+    REG.set(key, { type: "job", item: x });
+    const v = VISA[x.visa];
     return `<article class="card">
-      <div class="meta"><span class="jr">${esc(x.kind)}</span><span>${esc(x.number)}</span><span>${esc(fmtDate(x.date))}</span><span class="tag">${esc(x.area)}</span>${pill(recent(x.date, 7))}</div>
-      <h3><a href="${esc(okUrl(x.url) || okUrl(x.google))}" target="_blank" rel="noopener">${esc(x.title)}</a></h3>
-      <div class="who">${esc([x.applicant, x.inventor && "inventor " + x.inventor].filter(Boolean).join(" · "))}</div>
-      <div class="tags">${(x.cpc || []).map((c) => `<span class="tag">${esc(c)}</span>`).join("")}</div>
-      <div class="acts">${okUrl(x.url) ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">USPTO ↗</a>` : ""}${okUrl(x.google) ? `<a href="${esc(x.google)}" target="_blank" rel="noopener">Google Patents ↗</a>` : ""}${star(key)}</div>
+      <div class="meta"><span class="jr">${esc(x.employer || "")}</span><span>${esc(x.location)}</span>${x.remote ? '<span class="tag">Remote</span>' : ""}<span>${x.date ? "posted " + esc(fmtDate(x.date)) : ""}</span>${pill(recent(x.seen, 2))}</div>
+      <h3><a href="${esc(okUrl(x.url))}" target="_blank" rel="noopener">${esc(x.title)}</a></h3>
+      <div class="tags">${v ? `<span class="tag"${v[1] ? ` style="color:${v[1]};font-weight:600"` : ""}>${esc(v[0])}</span>` : ""}${x.phd ? '<span class="tag">PhD-level</span>' : ""}${x.field ? '<span class="tag" style="color:var(--accent);font-weight:600">My field</span>' : ""}</div>
+      <div class="acts"><a href="${esc(okUrl(x.url))}" target="_blank" rel="noopener">View posting ↗</a>${star(key)}</div>
     </article>`;
   }
-  async function startPatents() {
-    if (T.started) return;
-    T.started = true;
-    $("#tList").innerHTML = skeleton();
-    try {
-      T.data = await getJSON("patents.json");
-      const areas = [...new Set((T.data.items || []).map((x) => x.area))].sort();
-      $("#tArea").innerHTML = '<option value="">All areas</option>' + areas.map((a) => `<option>${esc(a)}</option>`).join("");
-      renderPatents();
-    } catch (e) { $("#tList").innerHTML = `<div class="empty">Could not load patents (${esc(e.message)}).</div>`; }
+  function fellowCard(f) {
+    const key = "fellow:" + f.id;
+    REG.set(key, { type: "fellow", item: f });
+    const intl = f.intl === "yes" ? ['Open to international students', "var(--accent)"] : ["Ask about eligibility", "#b45309"];
+    return `<article class="card">
+      <div class="meta"><span class="jr">${esc(f.sponsor)}</span><span>Deadline: ${esc(f.deadline)}</span></div>
+      <h3><a href="${esc(okUrl(f.url))}" target="_blank" rel="noopener">${esc(f.name)}</a></h3>
+      <div class="who"><b>${esc(f.amount)}</b> · ${esc(f.who)}</div>
+      <div class="tags"><span class="tag" style="color:${intl[1]};font-weight:600">${intl[0]}</span>${f.field ? '<span class="tag" style="color:var(--accent);font-weight:600">My field</span>' : ""}${f.women ? '<span class="tag">Women only</span>' : ""}</div>
+      <div class="ab open">${esc(f.intlNote || "")}</div>
+      <div class="acts"><a href="${esc(okUrl(f.url))}" target="_blank" rel="noopener">Official page ↗</a>${star(key)}</div>
+    </article>`;
   }
-  function renderPatents() {
-    if (!T.data) return;
-    if (!T.data.configured) {
-      $("#tNote").innerHTML = "";
-      $("#tList").innerHTML = `<div class="empty"><b>Patents are not switched on yet.</b><br>They come from the official USPTO Open Data Portal, which needs a free API key.
-        Once the key is saved in the GitHub repository as the secret <code>USPTO_API_KEY</code>, this tab fills in automatically at the next daily update.</div>`;
+  async function startIntern() {
+    if (!I.started) {
+      I.started = true;
+      $("#iList").innerHTML = skeleton();
+      try {
+        const [jobs, fellows] = await Promise.all([J.items ? null : getJSON("jobs.json"), getJSON("fellowships.json").catch(() => ({ items: [] }))]);
+        if (jobs) J.items = jobs.items || [];
+        I.fellows = fellows;
+      } catch (e) { $("#iList").innerHTML = `<div class="empty">Could not load internships (${esc(e.message)}).</div>`; return; }
+    }
+    renderIntern();
+  }
+  function renderIntern() {
+    if (!J.items || !I.fellows) return;
+    const ws = words($("#iSearch").value);
+    const interns = J.items.filter((x) => x.intern);
+    const fellows = I.fellows.items || [];
+    $("#iCountIntern").textContent = interns.filter((x) => x.us && x.visa !== "blocked").length || "";
+    $("#iCountFellow").textContent = fellows.length || "";
+    document.querySelectorAll("[data-isub]").forEach((b) => b.classList.toggle("on", b.dataset.isub === I.sub));
+    $("#iFilters").hidden = I.sub !== "intern";
+    if (I.sub === "fellow") {
+      const month = new Date().getMonth() + 1;
+      const until = (f) => (f.deadlineMonth ? (f.deadlineMonth - month + 12) % 12 : 99);   // next deadline first
+      const list = fellows.filter((f) => !ws.length || hit(`${f.name} ${f.sponsor} ${f.who} ${f.amount}`.toLowerCase(), ws))
+        .sort((x, y) => until(x) - until(y));
+      $("#iNote").innerHTML = `${esc(I.fellows.note || "")} Last checked ${esc(fmtDate(I.fellows.checked))}.`;
+      $("#iList").innerHTML = (list.map(fellowCard).join("") || '<div class="empty">No fellowships match.</div>') +
+        (I.fellows.not_eligible ? `<p class="note">Not open to international students (US citizens / permanent residents only): ${esc(I.fellows.not_eligible.join(", "))}.</p>` : "");
+      $("#iMore").hidden = true;
       return;
     }
-    const ws = words($("#tSearch").value), area = $("#tArea").value, kind = $("#tKind").value;
-    const list = (T.data.items || []).filter((x) => (!area || x.area === area) && (!kind || x.kind === kind) &&
-      (!ws.length || hit(`${x.title} ${x.applicant} ${x.inventor} ${(x.cpc || []).join(" ")} ${x.number}`.toLowerCase(), ws)));
-    $("#tNote").textContent = `${(T.data.items || []).length.toLocaleString()} US chemistry patent publications from the last 8 weeks (CPC classes for chemistry, medicinal chemistry, polymers, catalysis and batteries). Showing ${list.length.toLocaleString()}.`;
-    $("#tList").innerHTML = list.slice(0, T.limit).map(patentCard).join("") || '<div class="empty">No patents match.</div>';
-    $("#tMore").hidden = list.length <= T.limit;
+    const us = $("#iUS").checked, hideBlocked = $("#iVisa").checked, phd = $("#iPhd").checked, field = $("#iField").checked;
+    const list = interns.filter((x) => (!us || x.us) && (!hideBlocked || x.visa !== "blocked") && (!phd || x.phd) && (!field || x.field) &&
+      (!ws.length || hit(`${x.title} ${x.employer} ${x.location}`.toLowerCase(), ws)));
+    const blocked = interns.filter((x) => (!us || x.us) && x.visa === "blocked").length;
+    $("#iNote").textContent = `${list.length.toLocaleString()} chemistry-related industry internships and co-ops, newest first. ` +
+      `Each posting's text is checked for visa wording: ${blocked} that require US citizenship, a "US person" or a security clearance are ` +
+      `${hideBlocked ? "hidden" : "shown"}. F-1 students usually intern on CPT; "no sponsorship" usually refers to H-1B, so ask the recruiter.`;
+    $("#iList").innerHTML = list.slice(0, I.limit).map(internCard).join("") ||
+      '<div class="empty">No internships match these filters right now. New postings are checked twice a day; most summer internships open between August and January.</div>';
+    $("#iMore").hidden = list.length <= I.limit;
   }
 
   /* ---------- saved ---------- */
   async function renderSaved() {
     await loadJournals().catch(() => null);
     const items = Object.entries(saved).sort((a, b) => b[1].at - a[1].at);
-    const card = { paper: paperCard, drug: approvalCard, trial: trialCard, job: jobCard, patent: patentCard };
+    const card = { paper: paperCard, drug: approvalCard, trial: trialCard, job: jobCard, fellow: fellowCard };
     $("#sList").innerHTML = items.map(([, v]) => (card[v.type] ? card[v.type](v.item) : "")).join("") ||
-      '<div class="empty">Nothing saved yet. Tap ★ on any paper, drug, job or patent.</div>';
+      '<div class="empty">Nothing saved yet. Tap ★ on any paper, drug, job, internship or fellowship.</div>';
   }
 
   /* ---------- status ---------- */
@@ -368,7 +404,7 @@
   }
 
   /* ---------- routing & events ---------- */
-  const VIEWS = { papers: startPapers, drugs: startDrugs, jobs: startJobs, field: startField, patents: startPatents, saved: renderSaved, status: renderStatus };
+  const VIEWS = { papers: startPapers, drugs: startDrugs, jobs: startJobs, field: startField, intern: startIntern, saved: renderSaved, status: renderStatus };
   let current = "";
   function route() {
     const h = location.hash.slice(1);
@@ -401,6 +437,8 @@
       setExcluded(P.journals.filter((j) => g === "*" || j.discipline === g).map((j) => j.id), ga.dataset.gnone !== undefined);
       return;
     }
+    const isub = t.closest("[data-isub]");
+    if (isub) { I.sub = isub.dataset.isub; I.limit = 80; renderIntern(); return; }
     const fsub = t.closest("[data-fsub]");
     if (fsub) { F.sub = fsub.dataset.fsub; F.limit = 80; renderField(); return; }
     const sub = t.closest("[data-sub]");
@@ -422,9 +460,9 @@
   $("#fSearch").addEventListener("input", debounce(() => { F.limit = 80; renderField(); }));
   $("#fNew").addEventListener("change", () => { F.limit = 80; renderField(); });
   $("#fMore").addEventListener("click", () => { F.limit += 120; renderField(); });
-  $("#tSearch").addEventListener("input", debounce(() => { T.limit = 80; renderPatents(); }));
-  ["#tArea", "#tKind"].forEach((s) => $(s).addEventListener("change", () => { T.limit = 80; renderPatents(); }));
-  $("#tMore").addEventListener("click", () => { T.limit += 120; renderPatents(); });
+  $("#iSearch").addEventListener("input", debounce(() => { I.limit = 80; renderIntern(); }));
+  ["#iUS", "#iVisa", "#iPhd", "#iField"].forEach((s) => $(s).addEventListener("change", () => { I.limit = 80; renderIntern(); }));
+  $("#iMore").addEventListener("click", () => { I.limit += 120; renderIntern(); });
 
   updateSavedCount();
   route();

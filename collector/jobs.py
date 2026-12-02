@@ -44,6 +44,37 @@ ROLE_BAD = re.compile(
     r"|operator|production|buyer|facilit|\bEHS\b|safety|logistic|warehouse|sourcing|financ|account|sales|recruit", re.I)
 ACADEMIC_POSTDOC_RE = re.compile(r"research (?:fellow|associate)|research scientist", re.I)
 
+# internships: who can apply as an international (F-1) student is read from the posting text
+INTERN_RE = re.compile(r"\bintern(?:ship)?s?\b|\bco-?op\b|summer (?:student|associate|scholar|research|program)", re.I)
+PHD_RE = re.compile(r"\bph\.?\s?d\b|doctoral|graduate student|\bM\.?S\.?/Ph", re.I)
+VISA_BLOCK_RE = re.compile(
+    r"u\.?\s?s\.? citizens?(?:hip)?\b(?! status)|united states citizens?(?:hip)?\b(?! status)|citizenship (?:is )?required"
+    r"|\bu\.?\s?s\.? persons?\b|\bITAR\b|export[- ]control|security clearance|permanent residen|green card", re.I)
+NO_SPONSOR_RE = re.compile(
+    r"(?:not|unable to|will not|won't|cannot|does not|do not)\s+(?:be able to\s+)?(?:offer\s+|provide\s+)?(?:visa\s+|immigration\s+)?sponsor"
+    r"|without (?:the need for )?(?:current or future |now or in the future )?(?:visa |employer |immigration )?sponsorship"
+    r"|no (?:visa |immigration )?sponsorship", re.I)
+VISA_OK_RE = re.compile(r"\bCPT\b|\bOPT\b|curricular practical training|\bF-?1\b|international students"
+                        r"|visa sponsorship (?:is )?available|will sponsor|sponsorship (?:is )?available", re.I)
+US_STATES = ("AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA "
+             "RI SC SD TN TX UT VT VA WA WV WI WY DC").split()
+US_RE = re.compile(r"united states|\bUSA\b|\bU\.S\.|\bUS\b|, (?:" + "|".join(US_STATES) + r")\b|alabama|alaska|arizona|arkansas|california"
+                   r"|colorado|connecticut|delaware|florida|georgia(?!n)|hawaii|idaho|illinois|indiana|iowa|kansas|kentucky|louisiana"
+                   r"|maine|maryland|massachusetts|michigan|minnesota|mississippi|missouri|montana|nebraska|nevada|new hampshire"
+                   r"|new jersey|new mexico|new york|north carolina|north dakota|ohio|oklahoma|oregon|pennsylvania|rhode island"
+                   r"|south carolina|south dakota|tennessee|texas|utah|vermont|virginia|washington|wisconsin|wyoming", re.I)
+
+
+def _intern_flags(rec: dict, title: str, desc: str) -> None:
+    if not INTERN_RE.search(title):
+        return
+    rec["intern"] = True
+    if PHD_RE.search(title) or PHD_RE.search(desc or ""):
+        rec["phd"] = True
+    if desc:
+        rec["visa"] = ("blocked" if VISA_BLOCK_RE.search(desc) else "nosponsor" if NO_SPONSOR_RE.search(desc)
+                       else "ok" if VISA_OK_RE.search(desc) else "unstated")
+
 
 def _keep(title: str) -> bool:
     return (bool(INCLUDE.search(title)) or any(k in title.lower() for k in STRONG)) and not EXCLUDE.search(title)
@@ -68,6 +99,10 @@ def _job(src, native_id, title, employer, location, when, url, kind="Industry", 
         rec["field"] = True
     if POSTDOC_RE.search(title) or (kind != "Industry" and ACADEMIC_POSTDOC_RE.search(title)):
         rec["postdoc"] = True
+    if US_RE.search(rec["location"]):
+        rec["us"] = True
+    if kind == "Industry":
+        _intern_flags(rec, title, desc)
     return rec
 
 
@@ -111,10 +146,17 @@ def smartrecruiters(s, c):
         for j in d.get("content", []):
             if _keep(j.get("name", "")):
                 loc = j.get("location") or {}
+                desc = ""
+                if INTERN_RE.search(j.get("name", "")):
+                    try:
+                        ad = s.get(f"https://api.smartrecruiters.com/v1/companies/{c['slug']}/postings/{j['id']}", timeout=30).json()
+                        desc = " ".join(_text((sec or {}).get("text")) for sec in ((ad.get("jobAd") or {}).get("sections") or {}).values())
+                    except Exception as e:
+                        log.debug("smartrecruiters detail %s: %s", j["id"], e)
                 out.append(_job(f"sr:{c['slug']}", j["id"], j.get("name"), (j.get("company") or {}).get("name") or c["name"],
                                 loc.get("fullLocation") or ", ".join(x for x in (loc.get("city"), loc.get("country", "").upper()) if x),
                                 parse_date(j.get("releasedDate")), f"https://jobs.smartrecruiters.com/{c['slug']}/{j['id']}",
-                                remote=loc.get("remote")))
+                                remote=loc.get("remote"), desc=desc))
         offset += len(d.get("content", []))
         if not d.get("content") or offset >= int(d.get("totalFound") or 0):
             break
@@ -152,14 +194,58 @@ def madgex_rss(s, f):
     return out
 
 
-ATS = {"greenhouse": greenhouse, "lever": lever, "ashby": ashby, "smartrecruiters": smartrecruiters}
+WORKDAY_QUERIES = ("intern chemistry", "intern chemical", "intern materials", "intern electrochemistry", "chemist",
+                   "electrochemistry", "postdoctoral", "scientist")
+
+
+def _posted(text: str):
+    """Workday gives 'Posted Today', 'Posted Yesterday', 'Posted 3 Days Ago', 'Posted 30+ Days Ago'."""
+    t = (text or "").lower()
+    if "today" in t:
+        return now_utc()
+    if "yesterday" in t:
+        return now_utc() - dt.timedelta(days=1)
+    m = re.search(r"(\d+)\+?\s*day", t)
+    return now_utc() - dt.timedelta(days=int(m.group(1))) if m else None
+
+
+def workday(s, c):
+    """Workday's public job-search API: POST /wday/cxs/{tenant}/{site}/jobs."""
+    base = f"https://{c['host']}/wday/cxs/{c['tenant']}/{c['site']}"
+    found = {}
+    for q in WORKDAY_QUERIES:
+        for page in range(5):
+            r = s.post(f"{base}/jobs", json={"appliedFacets": {}, "limit": 20, "offset": page * 20, "searchText": q},
+                       headers={"Accept": "application/json", "Content-Type": "application/json"}, timeout=40)
+            r.raise_for_status()
+            posts = r.json().get("jobPostings") or []
+            for j in posts:
+                if j.get("externalPath") and _keep(j.get("title", "")):
+                    found.setdefault(j["externalPath"], j)
+            if len(posts) < 20:
+                break
+    out = []
+    for path, j in found.items():
+        desc = ""
+        if INTERN_RE.search(j.get("title", "")):        # read the full posting only for internships (visa / PhD wording)
+            try:
+                info = s.get(base + path, headers={"Accept": "application/json"}, timeout=30).json().get("jobPostingInfo") or {}
+                desc = _text(info.get("jobDescription"))
+            except Exception as e:
+                log.debug("workday detail %s: %s", path, e)
+        out.append(_job(f"wd:{c['tenant']}", path.rsplit("_", 1)[-1], j.get("title"), c["name"], j.get("locationsText"),
+                        _posted(j.get("postedOn")), f"https://{c['host']}/{c['site']}{path}", desc=desc))
+    return out
+
+
+ATS = {"greenhouse": greenhouse, "lever": lever, "ashby": ashby, "smartrecruiters": smartrecruiters, "workday": workday}
 
 
 def run(s) -> dict:
     companies = load_json(SOURCES / "companies.json", [])
     feeds = load_json(SOURCES / "job_feeds.json", [])
     prev = {j["id"]: j for j in (load_json(DATA / "jobs.json", {}) or {}).get("items", [])}
-    tasks = [(f"{c['ats']}:{c['slug']}", c["name"], ATS[c["ats"]], c) for c in companies if c["ats"] in ATS]
+    tasks = [(f"{c['ats']}:{c.get('slug') or c.get('tenant')}", c["name"], ATS[c["ats"]], c) for c in companies if c["ats"] in ATS]
     tasks += [(f"rss:{f['id']}", f["name"], madgex_rss, f) for f in feeds]
     names = {f["id"]: f["name"] for f in feeds}
     for b in FIELD.get("postdoc_boards", []):        # extra searches on the academic boards for the user's field
@@ -206,6 +292,9 @@ def run(s) -> dict:
     save_json(STATE / "jobs.json", {"seen": {k: v for k, v in seen.items() if k in jobs}})
     ok = sum(1 for x in status if x["ok"])
     nf = sum(1 for j in items if j.get("field"))
+    ni = [j for j in items if j.get("intern")]
+    log.info("jobs: %d internships (%d in the US, %d citizenship-restricted, %d PhD-level)", len(ni),
+             sum(1 for j in ni if j.get("us")), sum(1 for j in ni if j.get("visa") == "blocked"), sum(1 for j in ni if j.get("phd")))
     log.info("jobs: %d/%d boards ok, %d jobs, %d in your field (%d postdocs)", ok, len(status), len(items), nf,
              sum(1 for j in items if j.get("field") and j.get("postdoc")))
     return {"sources": sorted(status, key=lambda x: x["id"]), "count": len(items), "field": nf}

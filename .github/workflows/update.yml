@@ -37,9 +37,7 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Collect papers, drugs, jobs and patents
-        env:
-          USPTO_API_KEY: ${{ secrets.USPTO_API_KEY }}
+      - name: Collect papers, drugs, jobs, internships and fellowships
         run: python -m collector.build
 
       - name: Save the new data in the repository

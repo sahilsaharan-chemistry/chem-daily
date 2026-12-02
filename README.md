@@ -4,8 +4,9 @@ A free website that refreshes itself every day with:
 
 - **Papers:** new articles from 136 chemistry journals (ACS, Wiley, Nature, RSC, Elsevier, Cell, Science, Thieme, ChemRxiv, bioRxiv and more), with abstracts, graphical abstracts, journal filters and search.
 - **New drugs:** FDA novel approvals (last 12 months) and newly posted industry drug trials from ClinicalTrials.gov, with code-named candidates highlighted.
-- **Jobs:** chemistry-related openings from about 115 companies' career boards plus Science Careers, Nature Careers and the Chronicle job boards.
-- **Patents:** new US chemistry patent applications and grants from the USPTO (needs a free key, see below).
+- **Jobs:** chemistry-related openings from company career boards (Greenhouse, Lever, Ashby, SmartRecruiters, Workday) plus Science Careers, Nature Careers, the Chronicle and Chemistry World job boards.
+- **My field:** postdocs, industry jobs and faculty openings in electrochemistry & organometallics, matched on each posting's description (edit `sources/my_field.json` to change the field).
+- **Internships & fellowships:** chemistry industry internships, with postings that require US citizenship, a "US person" or a security clearance flagged for international (F-1) students; and a hand-checked list of US fellowships open to international PhD students (`sources/fellowships.json`).
 
 Everything comes straight from the original public sources, so the site doesn't depend on any other aggregator.
 A GitHub Action runs twice a day, collects the new items, commits them to `docs/data/` and republishes the site on GitHub Pages.
@@ -18,12 +19,6 @@ A GitHub Action runs twice a day, collects the new items, commits them to `docs/
    The first run takes about 5–10 minutes.
 4. **Open your site:** `https://<your-github-username>.github.io/<repository-name>/`. Bookmark it. It updates itself from then on.
 
-### Optional: switch on patents
-
-1. Get a free API key from the USPTO Open Data Portal: <https://data.uspto.gov/apis/getting-started> (requires a USPTO.gov account with identity verification).
-2. In the repository: **Settings → Secrets and variables → Actions → New repository secret**, name `USPTO_API_KEY`, paste the key.
-3. Run the workflow again (or wait for the next scheduled run).
-
 ## How it stays up to date
 
 - `.github/workflows/update.yml` runs at 05:23 and 17:23 UTC every day (GitHub may start scheduled runs a few minutes late).
@@ -34,8 +29,11 @@ A GitHub Action runs twice a day, collects the new items, commits them to `docs/
 ## Customizing
 
 - `sources/journals.json`: journals (RSS feed URL, or `"kind": "crossref"` with an ISSN). Add or remove entries freely.
-- `sources/companies.json`: company career boards (`greenhouse`, `lever`, `ashby` or `smartrecruiters` plus the board's slug).
+- `sources/companies.json`: company career boards (`greenhouse`, `lever`, `ashby`, `smartrecruiters` plus the board's slug, or `workday`).
 - `sources/job_feeds.json`: job-board RSS feeds.
+- `sources/my_field.json`: the terms that define "My field" and the extra academic-board searches.
+- `sources/fellowships.json`: the fellowship list (check eligibility and dates once a year).
+- Workday companies in `companies.json` need `host`, `tenant` and `site` (from the company's myworkdayjobs.com URL).
 - Job relevance rules are the `INCLUDE`/`EXCLUDE` patterns at the top of `collector/jobs.py`.
 
 ## Running it on your own computer

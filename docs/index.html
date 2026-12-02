@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Chem Daily</title>
-<meta name="description" content="Fresh chemistry every day: new papers from 130+ journals, new drugs and clinical candidates, chemistry jobs and patents. Updated automatically.">
+<meta name="description" content="Fresh chemistry every day: new papers from 130+ journals, new drugs and clinical candidates, chemistry jobs, internships and fellowships. Updated automatically.">
 <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14161a" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3 27 9.5v13L16 29 5 22.5v-13Z' fill='none' stroke='%230f766e' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%230f766e'/%3E%3C/svg%3E">
@@ -22,7 +22,7 @@
       <a href="#drugs" data-tab="drugs" role="tab">New drugs</a>
       <a href="#jobs" data-tab="jobs" role="tab">Jobs</a>
       <a href="#field" data-tab="field" role="tab">My field</a>
-      <a href="#patents" data-tab="patents" role="tab">Patents</a>
+      <a href="#intern" data-tab="intern" role="tab">Internships &amp; fellowships</a>
       <a href="#saved" data-tab="saved" role="tab" class="saved-tab">Saved <b id="savedCount"></b></a>
     </nav>
     <span class="updated" id="updated"></span>
@@ -83,15 +83,23 @@
     <div class="more"><button type="button" class="btn" id="fMore" hidden>Show more</button></div>
   </section>
 
-  <section id="view-patents" class="view" hidden>
+  <section id="view-intern" class="view" hidden>
     <div class="bar">
-      <input type="search" id="tSearch" placeholder="Search title, applicant, CPC…" aria-label="Search patents">
-      <select id="tArea" aria-label="Area"><option value="">All areas</option></select>
-      <select id="tKind" aria-label="Type"><option value="">Applications + grants</option><option>Application</option><option>Granted patent</option></select>
+      <div class="seg" role="tablist">
+        <button type="button" data-isub="intern" class="on">Summer internships <b id="iCountIntern"></b></button>
+        <button type="button" data-isub="fellow">US fellowships <b id="iCountFellow"></b></button>
+      </div>
+      <input type="search" id="iSearch" placeholder="Search company, title, city, fellowship…" aria-label="Search internships and fellowships">
     </div>
-    <p class="note" id="tNote"></p>
-    <div id="tList" class="list"></div>
-    <div class="more"><button type="button" class="btn" id="tMore" hidden>Show more</button></div>
+    <div class="bar" id="iFilters">
+      <label class="chk"><input type="checkbox" id="iUS" checked> In the US</label>
+      <label class="chk"><input type="checkbox" id="iVisa" checked> Hide US-citizen / clearance-only</label>
+      <label class="chk"><input type="checkbox" id="iPhd"> PhD-level only</label>
+      <label class="chk"><input type="checkbox" id="iField"> My field only</label>
+    </div>
+    <p class="note" id="iNote"></p>
+    <div id="iList" class="list"></div>
+    <div class="more"><button type="button" class="btn" id="iMore" hidden>Show more</button></div>
   </section>
 
   <section id="view-saved" class="view" hidden>
@@ -106,7 +114,7 @@
 </main>
 
 <footer class="foot">
-  <p>Chem Daily refreshes itself every day from public sources: publisher RSS feeds, Crossref, bioRxiv, openFDA, ClinicalTrials.gov, company career sites, academic job boards and the USPTO.
+  <p>Chem Daily refreshes itself every day from public sources: publisher RSS feeds, Crossref, bioRxiv, openFDA, ClinicalTrials.gov, company career sites and academic job boards.
   Links go to the original publisher. <a href="#status">Source status</a></p>
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>

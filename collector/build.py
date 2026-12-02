@@ -5,10 +5,10 @@ import logging
 import sys
 import time
 
-from . import drugs, jobs, papers, patents
+from . import drugs, jobs, papers
 from .common import DATA, SOURCES, Fetcher, load_json, now_utc, save_json
 
-SECTIONS = {"papers": papers.run, "drugs": drugs.run, "jobs": jobs.run, "patents": patents.run}
+SECTIONS = {"papers": papers.run, "drugs": drugs.run, "jobs": jobs.run}
 
 
 def main(argv: list[str]) -> int:
@@ -28,11 +28,14 @@ def main(argv: list[str]) -> int:
         result["updatedAt"] = now_utc().isoformat(timespec="seconds")
         result["seconds"] = round(time.time() - t0, 1)
         meta["sections"][name] = result
+    meta["sections"] = {k: v for k, v in meta["sections"].items() if k in SECTIONS}   # drop removed sections
     meta["generatedAt"] = now_utc().isoformat(timespec="seconds")
     save_json(DATA / "meta.json", meta, compact=False)
     # the list of journals the site can filter by
     save_json(DATA / "journals.json", [{k: j[k] for k in ("id", "name", "abbr", "publisher", "discipline")}
                                        for j in load_json(SOURCES / "journals.json", [])], compact=False)
+    # hand-checked list of US fellowships open to international PhD students
+    save_json(DATA / "fellowships.json", load_json(SOURCES / "fellowships.json", {}), compact=False)
     # fail the run only if every section failed, so one flaky source never blocks a daily update
     return 0 if any(v.get("ok") for k, v in meta["sections"].items() if k in wanted) else 1
 

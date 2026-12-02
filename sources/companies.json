@@ -1,5 +1,12 @@
 [
  {
+  "ats": "workday",
+  "host": "3m.wd1.myworkdayjobs.com",
+  "tenant": "3m",
+  "site": "Search",
+  "name": "3M"
+ },
+ {
   "ats": "smartrecruiters",
   "slug": "AbbVie",
   "name": "AbbVie"
@@ -20,9 +27,23 @@
   "name": "Air Company"
  },
  {
+  "ats": "workday",
+  "host": "airproducts.wd5.myworkdayjobs.com",
+  "tenant": "airproducts",
+  "site": "AP0001",
+  "name": "Air Products"
+ },
+ {
   "ats": "greenhouse",
   "slug": "akebiatherapeutics",
   "name": "Akebia Therapeutics"
+ },
+ {
+  "ats": "workday",
+  "host": "albemarle.wd5.myworkdayjobs.com",
+  "tenant": "albemarle",
+  "site": "Albemarle_Careers",
+  "name": "Albemarle"
  },
  {
   "ats": "greenhouse",
@@ -50,9 +71,23 @@
   "name": "Antora Energy"
  },
  {
+  "ats": "workday",
+  "host": "amat.wd1.myworkdayjobs.com",
+  "tenant": "amat",
+  "site": "External",
+  "name": "Applied Materials"
+ },
+ {
   "ats": "greenhouse",
   "slug": "arcinstitute",
   "name": "Arc Institute"
+ },
+ {
+  "ats": "workday",
+  "host": "argonne.wd1.myworkdayjobs.com",
+  "tenant": "argonne",
+  "site": "Argonne_Careers",
+  "name": "Argonne National Laboratory"
  },
  {
   "ats": "greenhouse",
@@ -110,6 +145,13 @@
   "name": "Brimstone"
  },
  {
+  "ats": "workday",
+  "host": "bristolmyerssquibb.wd5.myworkdayjobs.com",
+  "tenant": "bristolmyerssquibb",
+  "site": "BMS",
+  "name": "Bristol Myers Squibb"
+ },
+ {
   "ats": "greenhouse",
   "slug": "calicolabs",
   "name": "Calico"
@@ -133,6 +175,13 @@
   "ats": "lever",
   "slug": "convergentresearch",
   "name": "Convergent Research"
+ },
+ {
+  "ats": "workday",
+  "host": "corning.wd1.myworkdayjobs.com",
+  "tenant": "corning",
+  "site": "External",
+  "name": "Corning"
  },
  {
   "ats": "ashby",
@@ -160,6 +209,20 @@
   "name": "Dispatch Bio"
  },
  {
+  "ats": "workday",
+  "host": "dow.wd1.myworkdayjobs.com",
+  "tenant": "dow",
+  "site": "ExternalCareers",
+  "name": "Dow"
+ },
+ {
+  "ats": "workday",
+  "host": "dupont.wd5.myworkdayjobs.com",
+  "tenant": "dupont",
+  "site": "Jobs",
+  "name": "DuPont"
+ },
+ {
   "ats": "greenhouse",
   "slug": "dynetherapeutics",
   "name": "Dyne Therapeutics"
@@ -168,6 +231,13 @@
   "ats": "greenhouse",
   "slug": "electrasteel",
   "name": "Electra"
+ },
+ {
+  "ats": "workday",
+  "host": "lilly.wd5.myworkdayjobs.com",
+  "tenant": "lilly",
+  "site": "LLY",
+  "name": "Eli Lilly"
  },
  {
   "ats": "greenhouse",
@@ -230,9 +300,23 @@
   "name": "Genetix Biotherapeutics"
  },
  {
+  "ats": "workday",
+  "host": "gilead.wd1.myworkdayjobs.com",
+  "tenant": "gilead",
+  "site": "gileadcareers",
+  "name": "Gilead Sciences"
+ },
+ {
   "ats": "greenhouse",
   "slug": "ginkgobioworks",
   "name": "Ginkgo Bioworks"
+ },
+ {
+  "ats": "workday",
+  "host": "globalfoundries.wd1.myworkdayjobs.com",
+  "tenant": "globalfoundries",
+  "site": "External",
+  "name": "GlobalFoundries"
  },
  {
   "ats": "greenhouse",
@@ -250,6 +334,13 @@
   "name": "Group14 Technologies"
  },
  {
+  "ats": "workday",
+  "host": "gsk.wd5.myworkdayjobs.com",
+  "tenant": "gsk",
+  "site": "GSKCareers",
+  "name": "GSK"
+ },
+ {
   "ats": "ashby",
   "slug": "heirloomcarbon",
   "name": "Heirloom"
@@ -263,6 +354,13 @@
   "ats": "ashby",
   "slug": "hims-and-hers",
   "name": "Hims & Hers"
+ },
+ {
+  "ats": "workday",
+  "host": "honeywell.wd5.myworkdayjobs.com",
+  "tenant": "honeywell",
+  "site": "Honeywell",
+  "name": "Honeywell"
  },
  {
   "ats": "greenhouse",
@@ -290,6 +388,13 @@
   "name": "Integrated Biosciences"
  },
  {
+  "ats": "workday",
+  "host": "intel.wd1.myworkdayjobs.com",
+  "tenant": "intel",
+  "site": "External",
+  "name": "Intel"
+ },
+ {
   "ats": "lever",
   "slug": "invinity",
   "name": "Invinity Energy Systems"
@@ -315,9 +420,23 @@
   "name": "Kymera Therapeutics"
  },
  {
+  "ats": "workday",
+  "host": "lamresearch.wd1.myworkdayjobs.com",
+  "tenant": "lamresearch",
+  "site": "LAM",
+  "name": "Lam Research"
+ },
+ {
   "ats": "ashby",
   "slug": "latentlabs",
   "name": "Latent Labs"
+ },
+ {
+  "ats": "workday",
+  "host": "lbl.wd1.myworkdayjobs.com",
+  "tenant": "lbl",
+  "site": "LBL_Careers",
+  "name": "Lawrence Berkeley National Laboratory"
  },
  {
   "ats": "greenhouse",
@@ -365,6 +484,20 @@
   "name": "MBX Biosciences"
  },
  {
+  "ats": "workday",
+  "host": "msd.wd5.myworkdayjobs.com",
+  "tenant": "msd",
+  "site": "SearchJobs",
+  "name": "Merck & Co. (MSD)"
+ },
+ {
+  "ats": "workday",
+  "host": "micron.wd1.myworkdayjobs.com",
+  "tenant": "micron",
+  "site": "External",
+  "name": "Micron"
+ },
+ {
   "ats": "greenhouse",
   "slug": "mineralystherapeutics",
   "name": "Mineralys Therapeutics"
@@ -373,6 +506,13 @@
   "ats": "greenhouse",
   "slug": "mirumpharmaceuticals",
   "name": "Mirum Pharmaceuticals"
+ },
+ {
+  "ats": "workday",
+  "host": "modernatx.wd1.myworkdayjobs.com",
+  "tenant": "modernatx",
+  "site": "M_tx",
+  "name": "Moderna"
  },
  {
   "ats": "ashby",
@@ -400,6 +540,20 @@
   "name": "Noon Energy"
  },
  {
+  "ats": "workday",
+  "host": "novartis.wd3.myworkdayjobs.com",
+  "tenant": "novartis",
+  "site": "Novartis_Careers",
+  "name": "Novartis"
+ },
+ {
+  "ats": "workday",
+  "host": "nrel.wd5.myworkdayjobs.com",
+  "tenant": "nrel",
+  "site": "NREL",
+  "name": "NREL"
+ },
+ {
   "ats": "greenhouse",
   "slug": "nurix",
   "name": "Nurix Therapeutics"
@@ -415,6 +569,13 @@
   "name": "Ocular Therapeutix"
  },
  {
+  "ats": "workday",
+  "host": "pnnl.wd5.myworkdayjobs.com",
+  "tenant": "pnnl",
+  "site": "PNNL",
+  "name": "Pacific Northwest National Laboratory"
+ },
+ {
   "ats": "greenhouse",
   "slug": "parabilismed",
   "name": "Parabilis Medicines"
@@ -423,6 +584,13 @@
   "ats": "greenhouse",
   "slug": "peakenergy",
   "name": "Peak Energy"
+ },
+ {
+  "ats": "workday",
+  "host": "pfizer.wd1.myworkdayjobs.com",
+  "tenant": "pfizer",
+  "site": "PfizerCareers",
+  "name": "Pfizer"
  },
  {
   "ats": "greenhouse",
@@ -460,6 +628,13 @@
   "name": "Redwood Materials"
  },
  {
+  "ats": "workday",
+  "host": "regeneron.wd1.myworkdayjobs.com",
+  "tenant": "regeneron",
+  "site": "Careers",
+  "name": "Regeneron"
+ },
+ {
   "ats": "greenhouse",
   "slug": "relaytherapeutics",
   "name": "Relay Therapeutics"
@@ -480,6 +655,13 @@
   "name": "Rezo Therapeutics"
  },
  {
+  "ats": "workday",
+  "host": "roche.wd3.myworkdayjobs.com",
+  "tenant": "roche",
+  "site": "roche-ext",
+  "name": "Roche / Genentech"
+ },
+ {
   "ats": "greenhouse",
   "slug": "rocketlab",
   "name": "Rocket Lab"
@@ -488,6 +670,13 @@
   "ats": "greenhouse",
   "slug": "rondoenergy",
   "name": "Rondo Energy"
+ },
+ {
+  "ats": "workday",
+  "host": "sandia.wd1.myworkdayjobs.com",
+  "tenant": "sandia",
+  "site": "Sandia_External",
+  "name": "Sandia National Laboratories"
  },
  {
   "ats": "lever",
@@ -530,6 +719,13 @@
   "name": "Sila"
  },
  {
+  "ats": "workday",
+  "host": "slac.wd1.myworkdayjobs.com",
+  "tenant": "slac",
+  "site": "SLAC",
+  "name": "SLAC National Accelerator Laboratory"
+ },
+ {
   "ats": "greenhouse",
   "slug": "solidpower",
   "name": "Solid Power"
@@ -570,6 +766,13 @@
   "name": "Syndax Pharmaceuticals"
  },
  {
+  "ats": "workday",
+  "host": "takeda.wd3.myworkdayjobs.com",
+  "tenant": "takeda",
+  "site": "External",
+  "name": "Takeda"
+ },
+ {
   "ats": "greenhouse",
   "slug": "tangotherapeutics",
   "name": "Tango Therapeutics"
@@ -578,6 +781,13 @@
   "ats": "ashby",
   "slug": "terrestrialbio",
   "name": "Terrestrial Bio"
+ },
+ {
+  "ats": "workday",
+  "host": "thermofisher.wd5.myworkdayjobs.com",
+  "tenant": "thermofisher",
+  "site": "ThermoFisherCareers",
+  "name": "Thermo Fisher Scientific"
  },
  {
   "ats": "greenhouse",
