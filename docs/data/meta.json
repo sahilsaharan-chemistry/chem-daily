@@ -684,10 +684,10 @@
     }
    ],
    "fetched": 6510,
-   "new": 1,
+   "new": 0,
    "ok": true,
-   "updatedAt": "2026-12-02T02:27:38+00:00",
-   "seconds": 154.1
+   "updatedAt": "2026-12-02T02:34:04+00:00",
+   "seconds": 130.6
   },
   "drugs": {
    "sources": [
@@ -705,8 +705,8 @@
     }
    ],
    "ok": true,
-   "updatedAt": "2026-12-02T02:27:39+00:00",
-   "seconds": 0.8
+   "updatedAt": "2026-12-02T02:34:05+00:00",
+   "seconds": 0.9
   },
   "jobs": {
    "sources": [
@@ -729,6 +729,12 @@
      "count": 6
     },
     {
+     "id": "ashby:brimstone",
+     "label": "Brimstone",
+     "ok": true,
+     "count": 0
+    },
+    {
      "id": "ashby:chaidiscovery",
      "label": "Chai Discovery",
      "ok": true,
@@ -744,13 +750,19 @@
      "id": "ashby:formenergy",
      "label": "Form Energy",
      "ok": true,
-     "count": 26
+     "count": 31
+    },
+    {
+     "id": "ashby:heirloomcarbon",
+     "label": "Heirloom",
+     "ok": true,
+     "count": 0
     },
     {
      "id": "ashby:helion",
      "label": "Helion Energy",
      "ok": true,
-     "count": 7
+     "count": 13
     },
     {
      "id": "ashby:hims-and-hers",
@@ -775,6 +787,12 @@
      "label": "Latent Labs",
      "ok": true,
      "count": 1
+    },
+    {
+     "id": "ashby:malta",
+     "label": "Malta",
+     "ok": true,
+     "count": 0
     },
     {
      "id": "ashby:monarchcrops",
@@ -813,10 +831,208 @@
      "count": 6
     },
     {
+     "id": "field:chemistryworld:battery",
+     "label": "Chemistry World Jobs: battery",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "id": "field:chemistryworld:catalysis",
+     "label": "Chemistry World Jobs: catalysis",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "id": "field:chemistryworld:electrocatalysis",
+     "label": "Chemistry World Jobs: electrocatalysis",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "id": "field:chemistryworld:electrochemistry",
+     "label": "Chemistry World Jobs: electrochemistry",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "id": "field:chemistryworld:hydrogen",
+     "label": "Chemistry World Jobs: hydrogen",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "id": "field:chemistryworld:inorganic chemistry",
+     "label": "Chemistry World Jobs: inorganic chemistry",
+     "ok": true,
+     "count": 1
+    },
+    {
+     "id": "field:chemistryworld:organometallic",
+     "label": "Chemistry World Jobs: organometallic",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "id": "field:chemistryworld:postdoctoral chemistry",
+     "label": "Chemistry World Jobs: postdoctoral chemistry",
+     "ok": true,
+     "count": 2
+    },
+    {
+     "id": "field:chronicle:battery",
+     "label": "The Chronicle of Higher Education: battery",
+     "ok": true,
+     "count": 40
+    },
+    {
+     "id": "field:chronicle:catalysis",
+     "label": "The Chronicle of Higher Education: catalysis",
+     "ok": true,
+     "count": 30
+    },
+    {
+     "id": "field:chronicle:electrocatalysis",
+     "label": "The Chronicle of Higher Education: electrocatalysis",
+     "ok": true,
+     "count": 4
+    },
+    {
+     "id": "field:chronicle:electrochemistry",
+     "label": "The Chronicle of Higher Education: electrochemistry",
+     "ok": true,
+     "count": 24
+    },
+    {
+     "id": "field:chronicle:hydrogen",
+     "label": "The Chronicle of Higher Education: hydrogen",
+     "ok": true,
+     "count": 9
+    },
+    {
+     "id": "field:chronicle:inorganic chemistry",
+     "label": "The Chronicle of Higher Education: inorganic chemistry",
+     "ok": true,
+     "count": 40
+    },
+    {
+     "id": "field:chronicle:organometallic",
+     "label": "The Chronicle of Higher Education: organometallic",
+     "ok": true,
+     "count": 7
+    },
+    {
+     "id": "field:chronicle:postdoctoral chemistry",
+     "label": "The Chronicle of Higher Education: postdoctoral chemistry",
+     "ok": true,
+     "count": 40
+    },
+    {
+     "id": "field:naturecareers:battery",
+     "label": "Nature Careers: battery",
+     "ok": true,
+     "count": 20
+    },
+    {
+     "id": "field:naturecareers:catalysis",
+     "label": "Nature Careers: catalysis",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "id": "field:naturecareers:electrocatalysis",
+     "label": "Nature Careers: electrocatalysis",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "id": "field:naturecareers:electrochemistry",
+     "label": "Nature Careers: electrochemistry",
+     "ok": true,
+     "count": 7
+    },
+    {
+     "id": "field:naturecareers:hydrogen",
+     "label": "Nature Careers: hydrogen",
+     "ok": true,
+     "count": 7
+    },
+    {
+     "id": "field:naturecareers:inorganic chemistry",
+     "label": "Nature Careers: inorganic chemistry",
+     "ok": true,
+     "count": 9
+    },
+    {
+     "id": "field:naturecareers:organometallic",
+     "label": "Nature Careers: organometallic",
+     "ok": true,
+     "count": 1
+    },
+    {
+     "id": "field:naturecareers:postdoctoral chemistry",
+     "label": "Nature Careers: postdoctoral chemistry",
+     "ok": true,
+     "count": 40
+    },
+    {
+     "id": "field:sciencecareers:battery",
+     "label": "Science Careers: battery",
+     "ok": true,
+     "count": 6
+    },
+    {
+     "id": "field:sciencecareers:catalysis",
+     "label": "Science Careers: catalysis",
+     "ok": true,
+     "count": 4
+    },
+    {
+     "id": "field:sciencecareers:electrocatalysis",
+     "label": "Science Careers: electrocatalysis",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "id": "field:sciencecareers:electrochemistry",
+     "label": "Science Careers: electrochemistry",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "id": "field:sciencecareers:hydrogen",
+     "label": "Science Careers: hydrogen",
+     "ok": true,
+     "count": 2
+    },
+    {
+     "id": "field:sciencecareers:inorganic chemistry",
+     "label": "Science Careers: inorganic chemistry",
+     "ok": true,
+     "count": 3
+    },
+    {
+     "id": "field:sciencecareers:organometallic",
+     "label": "Science Careers: organometallic",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "id": "field:sciencecareers:postdoctoral chemistry",
+     "label": "Science Careers: postdoctoral chemistry",
+     "ok": true,
+     "count": 40
+    },
+    {
      "id": "greenhouse:abcellera",
      "label": "AbCellera",
      "ok": true,
      "count": 15
+    },
+    {
+     "id": "greenhouse:aircompany",
+     "label": "Air Company",
+     "ok": true,
+     "count": 0
     },
     {
      "id": "greenhouse:akebiatherapeutics",
@@ -909,6 +1125,12 @@
      "count": 12
     },
     {
+     "id": "greenhouse:captura",
+     "label": "Captura",
+     "ok": true,
+     "count": 2
+    },
+    {
      "id": "greenhouse:cogentbiosciences",
      "label": "Cogent Biosciences",
      "ok": true,
@@ -939,6 +1161,12 @@
      "count": 4
     },
     {
+     "id": "greenhouse:electrasteel",
+     "label": "Electra",
+     "ok": true,
+     "count": 0
+    },
+    {
      "id": "greenhouse:entradatherapeutics",
      "label": "Entrada Therapeutics",
      "ok": true,
@@ -954,7 +1182,7 @@
      "id": "greenhouse:factorialenergy",
      "label": "Factorial Energy",
      "ok": true,
-     "count": 1
+     "count": 2
     },
     {
      "id": "greenhouse:fervoenergy",
@@ -1003,6 +1231,12 @@
      "label": "Goodwin Procter",
      "ok": true,
      "count": 0
+    },
+    {
+     "id": "greenhouse:group14",
+     "label": "Group14 Technologies",
+     "ok": true,
+     "count": 1
     },
     {
      "id": "greenhouse:hydritechemicalco",
@@ -1056,7 +1290,13 @@
      "id": "greenhouse:lilasciences",
      "label": "Lila Sciences",
      "ok": true,
-     "count": 24
+     "count": 25
+    },
+    {
+     "id": "greenhouse:lucidmotors",
+     "label": "Lucid Motors",
+     "ok": true,
+     "count": 13
     },
     {
      "id": "greenhouse:magnetbiomedicine",
@@ -1107,6 +1347,12 @@
      "count": 1
     },
     {
+     "id": "greenhouse:noonenergy",
+     "label": "Noon Energy",
+     "ok": true,
+     "count": 0
+    },
+    {
      "id": "greenhouse:nurix",
      "label": "Nurix Therapeutics",
      "ok": true,
@@ -1129,6 +1375,12 @@
      "label": "Parabilis Medicines",
      "ok": true,
      "count": 7
+    },
+    {
+     "id": "greenhouse:peakenergy",
+     "label": "Peak Energy",
+     "ok": true,
+     "count": 0
     },
     {
      "id": "greenhouse:praxisprecisionmedicines",
@@ -1164,7 +1416,7 @@
      "id": "greenhouse:redwoodmaterials",
      "label": "Redwood Materials",
      "ok": true,
-     "count": 11
+     "count": 32
     },
     {
      "id": "greenhouse:relaytherapeutics",
@@ -1218,7 +1470,7 @@
      "id": "greenhouse:sesai",
      "label": "SES AI",
      "ok": true,
-     "count": 14
+     "count": 17
     },
     {
      "id": "greenhouse:shennonbiotechnologies",
@@ -1230,13 +1482,13 @@
      "id": "greenhouse:solidpower",
      "label": "Solid Power",
      "ok": true,
-     "count": 2
+     "count": 3
     },
     {
      "id": "greenhouse:spacex",
      "label": "SpaceX",
      "ok": true,
-     "count": 43
+     "count": 66
     },
     {
      "id": "greenhouse:stoketherapeutics",
@@ -1248,7 +1500,7 @@
      "id": "greenhouse:strandtherapeutics",
      "label": "Strand Therapeutics",
      "ok": true,
-     "count": 5
+     "count": 6
     },
     {
      "id": "greenhouse:stylusmedicine",
@@ -1338,6 +1590,12 @@
      "id": "lever:exowatt",
      "label": "Exowatt",
      "ok": true,
+     "count": 1
+    },
+    {
+     "id": "lever:invinity",
+     "label": "Invinity Energy Systems",
+     "ok": true,
      "count": 0
     },
     {
@@ -1375,6 +1633,12 @@
      "label": "Utility Global",
      "ok": true,
      "count": 0
+    },
+    {
+     "id": "rss:chemistryworld",
+     "label": "Chemistry World Jobs",
+     "ok": true,
+     "count": 13
     },
     {
      "id": "rss:chronicle",
@@ -1419,10 +1683,11 @@
      "count": 3
     }
    ],
-   "count": 1644,
+   "count": 1881,
+   "field": 109,
    "ok": true,
-   "updatedAt": "2026-12-02T02:27:45+00:00",
-   "seconds": 6.7
+   "updatedAt": "2026-12-02T02:34:23+00:00",
+   "seconds": 17.8
   },
   "patents": {
    "sources": [
@@ -1435,9 +1700,9 @@
     }
    ],
    "ok": true,
-   "updatedAt": "2026-12-02T02:27:45+00:00",
+   "updatedAt": "2026-12-02T02:34:23+00:00",
    "seconds": 0.0
   }
  },
- "generatedAt": "2026-12-02T02:27:45+00:00"
+ "generatedAt": "2026-12-02T02:34:23+00:00"
 }
