@@ -684,10 +684,10 @@
     }
    ],
    "fetched": 6510,
-   "new": 0,
+   "new": 1,
    "ok": true,
-   "updatedAt": "2026-12-02T02:34:04+00:00",
-   "seconds": 130.6
+   "updatedAt": "2026-12-02T02:40:30+00:00",
+   "seconds": 142.1
   },
   "drugs": {
    "sources": [
@@ -705,8 +705,8 @@
     }
    ],
    "ok": true,
-   "updatedAt": "2026-12-02T02:34:05+00:00",
-   "seconds": 0.9
+   "updatedAt": "2026-12-02T02:40:32+00:00",
+   "seconds": 1.5
   },
   "jobs": {
    "sources": [
@@ -1681,28 +1681,224 @@
      "label": "Lonza",
      "ok": true,
      "count": 3
+    },
+    {
+     "id": "workday:3m",
+     "label": "3M",
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='3m.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/3m/Search/jobs (Caused by ResponseError('too many 429 error responses'))"
+    },
+    {
+     "id": "workday:airproducts",
+     "label": "Air Products",
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='airproducts.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/airproducts/AP0001/jobs (Caused by ResponseError('too many 429 error responses'))"
+    },
+    {
+     "id": "workday:albemarle",
+     "label": "Albemarle",
+     "ok": false,
+     "count": 0,
+     "error": "404 Client Error: Not Found for url: https://albemarle.wd5.myworkdayjobs.com/wday/cxs/albemarle/Albemarle_Careers/jobs"
+    },
+    {
+     "id": "workday:amat",
+     "label": "Applied Materials",
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='amat.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/amat/External/jobs (Caused by ResponseError('too many 429 error responses'))"
+    },
+    {
+     "id": "workday:argonne",
+     "label": "Argonne National Laboratory",
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='argonne.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/argonne/Argonne_Careers/jobs (Caused by ResponseError('too many 429 error responses'))"
+    },
+    {
+     "id": "workday:bristolmyerssquibb",
+     "label": "Bristol Myers Squibb",
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='bristolmyerssquibb.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/bristolmyerssquibb/BMS/jobs (Caused by ResponseError('too many 429 error respon"
+    },
+    {
+     "id": "workday:corning",
+     "label": "Corning",
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='corning.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/corning/External/jobs (Caused by ResponseError('too many 429 error responses'))"
+    },
+    {
+     "id": "workday:dow",
+     "label": "Dow",
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='dow.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/dow/ExternalCareers/jobs (Caused by ResponseError('too many 429 error responses'))"
+    },
+    {
+     "id": "workday:dupont",
+     "label": "DuPont",
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='dupont.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/dupont/Jobs/jobs (Caused by ResponseError('too many 429 error responses'))"
+    },
+    {
+     "id": "workday:gilead",
+     "label": "Gilead Sciences",
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='gilead.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/gilead/gileadcareers/jobs (Caused by ResponseError('too many 429 error responses'))"
+    },
+    {
+     "id": "workday:globalfoundries",
+     "label": "GlobalFoundries",
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='globalfoundries.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/globalfoundries/External/jobs (Caused by ResponseError('too many 429 error respons"
+    },
+    {
+     "id": "workday:gsk",
+     "label": "GSK",
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='gsk.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/gsk/GSKCareers/jobs (Caused by ResponseError('too many 429 error responses'))"
+    },
+    {
+     "id": "workday:honeywell",
+     "label": "Honeywell",
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='honeywell.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/honeywell/Honeywell/jobs (Caused by ResponseError('too many 429 error responses'))"
+    },
+    {
+     "id": "workday:intel",
+     "label": "Intel",
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='intel.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/intel/External/jobs (Caused by ResponseError('too many 429 error responses'))"
+    },
+    {
+     "id": "workday:lamresearch",
+     "label": "Lam Research",
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='lamresearch.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/lamresearch/LAM/jobs (Caused by ResponseError('too many 429 error responses'))"
+    },
+    {
+     "id": "workday:lbl",
+     "label": "Lawrence Berkeley National Laboratory",
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='lbl.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/lbl/LBL_Careers/jobs (Caused by ResponseError('too many 429 error responses'))"
+    },
+    {
+     "id": "workday:lilly",
+     "label": "Eli Lilly",
+     "ok": false,
+     "count": 0,
+     "error": "422 Client Error: Unprocessable Entity for url: https://lilly.wd5.myworkdayjobs.com/wday/cxs/lilly/LLY/jobs"
+    },
+    {
+     "id": "workday:micron",
+     "label": "Micron",
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='micron.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/micron/External/jobs (Caused by ResponseError('too many 429 error responses'))"
+    },
+    {
+     "id": "workday:modernatx",
+     "label": "Moderna",
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='modernatx.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/modernatx/M_tx/jobs (Caused by ResponseError('too many 429 error responses'))"
+    },
+    {
+     "id": "workday:msd",
+     "label": "Merck & Co. (MSD)",
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='msd.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/msd/SearchJobs/jobs (Caused by ResponseError('too many 429 error responses'))"
+    },
+    {
+     "id": "workday:novartis",
+     "label": "Novartis",
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='novartis.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/novartis/Novartis_Careers/jobs (Caused by ResponseError('too many 429 error responses'))"
+    },
+    {
+     "id": "workday:nrel",
+     "label": "NREL",
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='nrel.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nrel/NREL/jobs (Caused by ResponseError('too many 429 error responses'))"
+    },
+    {
+     "id": "workday:pfizer",
+     "label": "Pfizer",
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='pfizer.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/pfizer/PfizerCareers/jobs (Caused by ResponseError('too many 429 error responses'))"
+    },
+    {
+     "id": "workday:pnnl",
+     "label": "Pacific Northwest National Laboratory",
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='pnnl.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/pnnl/PNNL/jobs (Caused by ResponseError('too many 429 error responses'))"
+    },
+    {
+     "id": "workday:regeneron",
+     "label": "Regeneron",
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='regeneron.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/regeneron/Careers/jobs (Caused by ResponseError('too many 429 error responses'))"
+    },
+    {
+     "id": "workday:roche",
+     "label": "Roche / Genentech",
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='roche.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/roche/roche-ext/jobs (Caused by ResponseError('too many 429 error responses'))"
+    },
+    {
+     "id": "workday:sandia",
+     "label": "Sandia National Laboratories",
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='sandia.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/sandia/Sandia_External/jobs (Caused by ResponseError('too many 429 error responses'))"
+    },
+    {
+     "id": "workday:slac",
+     "label": "SLAC National Accelerator Laboratory",
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='slac.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/slac/SLAC/jobs (Caused by ResponseError('too many 429 error responses'))"
+    },
+    {
+     "id": "workday:takeda",
+     "label": "Takeda",
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='takeda.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/takeda/External/jobs (Caused by ResponseError('too many 429 error responses'))"
+    },
+    {
+     "id": "workday:thermofisher",
+     "label": "Thermo Fisher Scientific",
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='thermofisher.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/thermofisher/ThermoFisherCareers/jobs (Caused by ResponseError('too many 429 error re"
     }
    ],
    "count": 1881,
    "field": 109,
    "ok": true,
-   "updatedAt": "2026-12-02T02:34:23+00:00",
-   "seconds": 17.8
-  },
-  "patents": {
-   "sources": [
-    {
-     "id": "uspto",
-     "label": "USPTO Open Data Portal",
-     "ok": false,
-     "count": 0,
-     "error": "not set up (add the USPTO_API_KEY secret)"
-    }
-   ],
-   "ok": true,
-   "updatedAt": "2026-12-02T02:34:23+00:00",
-   "seconds": 0.0
+   "updatedAt": "2026-12-02T02:40:45+00:00",
+   "seconds": 13.2
   }
  },
- "generatedAt": "2026-12-02T02:34:23+00:00"
+ "generatedAt": "2026-12-02T02:40:45+00:00"
 }
