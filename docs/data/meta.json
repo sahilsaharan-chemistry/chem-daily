@@ -684,10 +684,10 @@
     }
    ],
    "fetched": 6473,
-   "new": 152,
+   "new": 0,
    "ok": true,
-   "updatedAt": "2026-12-02T04:10:46+00:00",
-   "seconds": 85.2
+   "updatedAt": "2026-12-02T04:13:55+00:00",
+   "seconds": 75.2
   },
   "drugs": {
    "sources": [
@@ -705,8 +705,8 @@
     }
    ],
    "ok": true,
-   "updatedAt": "2026-12-02T04:11:04+00:00",
-   "seconds": 1.0
+   "updatedAt": "2026-12-02T04:14:17+00:00",
+   "seconds": 1.1
   },
   "jobs": {
    "sources": [
@@ -1718,18 +1718,18 @@
    "count": 1933,
    "field": 110,
    "ok": true,
-   "updatedAt": "2026-12-02T04:11:13+00:00",
-   "seconds": 8.6
+   "updatedAt": "2026-12-02T04:14:29+00:00",
+   "seconds": 12.4
   },
   "thumbs": {
-   "new": 2161,
+   "new": 1953,
    "tried": 2500,
-   "total": 2161,
+   "total": 4114,
    "sources": [],
    "ok": true,
-   "updatedAt": "2026-12-02T04:11:03+00:00",
-   "seconds": 17.4
+   "updatedAt": "2026-12-02T04:14:16+00:00",
+   "seconds": 21.1
   }
  },
- "generatedAt": "2026-12-02T04:11:13+00:00"
+ "generatedAt": "2026-12-02T04:14:29+00:00"
 }
