@@ -1,0 +1,1449 @@
+{
+ "sections": {
+  "papers": {
+   "sources": [
+    {
+     "id": "acr",
+     "ok": true,
+     "count": 2
+    },
+    {
+     "id": "acsagtech",
+     "ok": true,
+     "count": 2
+    },
+    {
+     "id": "acsami",
+     "ok": true,
+     "count": 43
+    },
+    {
+     "id": "acscatal",
+     "ok": true,
+     "count": 12
+    },
+    {
+     "id": "acscentsci",
+     "ok": true,
+     "count": 2
+    },
+    {
+     "id": "acschembio",
+     "ok": true,
+     "count": 2
+    },
+    {
+     "id": "acsenergylett",
+     "ok": true,
+     "count": 6
+    },
+    {
+     "id": "acsinfecdis",
+     "ok": true,
+     "count": 2
+    },
+    {
+     "id": "acsmacrolett",
+     "ok": true,
+     "count": 2
+    },
+    {
+     "id": "acsmedchemlett",
+     "ok": true,
+     "count": 2
+    },
+    {
+     "id": "acsnano",
+     "ok": true,
+     "count": 15
+    },
+    {
+     "id": "acsorginorgau",
+     "ok": true,
+     "count": 2
+    },
+    {
+     "id": "acssensors",
+     "ok": true,
+     "count": 6
+    },
+    {
+     "id": "advbiology",
+     "ok": true,
+     "count": 5
+    },
+    {
+     "id": "advelectronmat",
+     "ok": true,
+     "count": 94
+    },
+    {
+     "id": "advenergymat",
+     "ok": true,
+     "count": 204
+    },
+    {
+     "id": "advensustain",
+     "ok": true,
+     "count": 2
+    },
+    {
+     "id": "advfunmat",
+     "ok": true,
+     "count": 758
+    },
+    {
+     "id": "advhealthmat",
+     "ok": true,
+     "count": 183
+    },
+    {
+     "id": "advintellsys",
+     "ok": true,
+     "count": 84
+    },
+    {
+     "id": "advmat",
+     "ok": true,
+     "count": 539
+    },
+    {
+     "id": "advmatinter",
+     "ok": true,
+     "count": 67
+    },
+    {
+     "id": "advmattechnol",
+     "ok": true,
+     "count": 131
+    },
+    {
+     "id": "advnanobiomed",
+     "ok": true,
+     "count": 24
+    },
+    {
+     "id": "advoptmat",
+     "ok": true,
+     "count": 163
+    },
+    {
+     "id": "advphotonres",
+     "ok": true,
+     "count": 7
+    },
+    {
+     "id": "advphysres",
+     "ok": true,
+     "count": 31
+    },
+    {
+     "id": "advsci",
+     "ok": true,
+     "count": 594
+    },
+    {
+     "id": "advsensorres",
+     "ok": true,
+     "count": 6
+    },
+    {
+     "id": "advsustsys",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "id": "advsynthcatal",
+     "ok": true,
+     "count": 31
+    },
+    {
+     "id": "advtherap",
+     "ok": true,
+     "count": 1
+    },
+    {
+     "id": "aggregate",
+     "ok": true,
+     "count": 18
+    },
+    {
+     "id": "analchem",
+     "ok": true,
+     "count": 17
+    },
+    {
+     "id": "anie",
+     "ok": true,
+     "count": 163
+    },
+    {
+     "id": "batteries-supercaps",
+     "ok": true,
+     "count": 19
+    },
+    {
+     "id": "biochemistry",
+     "ok": true,
+     "count": 2
+    },
+    {
+     "id": "bioconjugate",
+     "ok": true,
+     "count": 4
+    },
+    {
+     "id": "biomacromolecules",
+     "ok": true,
+     "count": 3
+    },
+    {
+     "id": "biomaterials",
+     "ok": true,
+     "count": 71
+    },
+    {
+     "id": "biorxiv",
+     "ok": true,
+     "count": 78
+    },
+    {
+     "id": "casianj",
+     "ok": true,
+     "count": 5
+    },
+    {
+     "id": "ccr",
+     "ok": true,
+     "count": 48
+    },
+    {
+     "id": "ccschem",
+     "ok": true,
+     "count": 89
+    },
+    {
+     "id": "cellchembio",
+     "ok": true,
+     "count": 32
+    },
+    {
+     "id": "cgd",
+     "ok": true,
+     "count": 4
+    },
+    {
+     "id": "chem",
+     "ok": true,
+     "count": 52
+    },
+    {
+     "id": "chembiochem",
+     "ok": true,
+     "count": 9
+    },
+    {
+     "id": "chemcatalysis",
+     "ok": true,
+     "count": 23
+    },
+    {
+     "id": "chemcatchem",
+     "ok": true,
+     "count": 14
+    },
+    {
+     "id": "chemelectrochem",
+     "ok": true,
+     "count": 6
+    },
+    {
+     "id": "chemeurj",
+     "ok": true,
+     "count": 119
+    },
+    {
+     "id": "chemistryeurope",
+     "ok": true,
+     "count": 7
+    },
+    {
+     "id": "chemistrymethods",
+     "ok": true,
+     "count": 1
+    },
+    {
+     "id": "chemistryselect",
+     "ok": true,
+     "count": 93
+    },
+    {
+     "id": "chemmater",
+     "ok": true,
+     "count": 5
+    },
+    {
+     "id": "chemmedchem",
+     "ok": true,
+     "count": 7
+    },
+    {
+     "id": "chemphotochem",
+     "ok": true,
+     "count": 4
+    },
+    {
+     "id": "chemphyschem",
+     "ok": true,
+     "count": 3
+    },
+    {
+     "id": "chempluschem",
+     "ok": true,
+     "count": 2
+    },
+    {
+     "id": "chemrev",
+     "ok": true,
+     "count": 3
+    },
+    {
+     "id": "chemrxiv",
+     "ok": true,
+     "count": 100
+    },
+    {
+     "id": "chemsuschem",
+     "ok": true,
+     "count": 23
+    },
+    {
+     "id": "chemsystemschem",
+     "ok": true,
+     "count": 4
+    },
+    {
+     "id": "commschem",
+     "ok": true,
+     "count": 8
+    },
+    {
+     "id": "ddt",
+     "ok": true,
+     "count": 68
+    },
+    {
+     "id": "ejmedchem",
+     "ok": true,
+     "count": 98
+    },
+    {
+     "id": "est",
+     "ok": true,
+     "count": 9
+    },
+    {
+     "id": "eurjic",
+     "ok": true,
+     "count": 29
+    },
+    {
+     "id": "eurjoc",
+     "ok": true,
+     "count": 79
+    },
+    {
+     "id": "helvchimacta",
+     "ok": true,
+     "count": 7
+    },
+    {
+     "id": "inorgchem",
+     "ok": true,
+     "count": 8
+    },
+    {
+     "id": "jacs",
+     "ok": true,
+     "count": 13
+    },
+    {
+     "id": "jacsau",
+     "ok": true,
+     "count": 3
+    },
+    {
+     "id": "jcim",
+     "ok": true,
+     "count": 4
+    },
+    {
+     "id": "jcontrolrel",
+     "ok": true,
+     "count": 58
+    },
+    {
+     "id": "jctcce",
+     "ok": true,
+     "count": 8
+    },
+    {
+     "id": "jmedchem",
+     "ok": true,
+     "count": 12
+    },
+    {
+     "id": "jnp",
+     "ok": true,
+     "count": 2
+    },
+    {
+     "id": "joc",
+     "ok": true,
+     "count": 15
+    },
+    {
+     "id": "joule",
+     "ok": true,
+     "count": 73
+    },
+    {
+     "id": "jpcafh",
+     "ok": true,
+     "count": 2
+    },
+    {
+     "id": "jpcbfk",
+     "ok": true,
+     "count": 3
+    },
+    {
+     "id": "jpccck",
+     "ok": true,
+     "count": 7
+    },
+    {
+     "id": "jpclett",
+     "ok": true,
+     "count": 2
+    },
+    {
+     "id": "langmuir",
+     "ok": true,
+     "count": 14
+    },
+    {
+     "id": "macromolecules",
+     "ok": true,
+     "count": 11
+    },
+    {
+     "id": "metallomics",
+     "ok": true,
+     "count": 4
+    },
+    {
+     "id": "nanolett",
+     "ok": true,
+     "count": 4
+    },
+    {
+     "id": "natbiomedeng",
+     "ok": true,
+     "count": 8
+    },
+    {
+     "id": "natcatal",
+     "ok": true,
+     "count": 8
+    },
+    {
+     "id": "natchemeng",
+     "ok": true,
+     "count": 8
+    },
+    {
+     "id": "natrevchem",
+     "ok": true,
+     "count": 8
+    },
+    {
+     "id": "natsynth",
+     "ok": true,
+     "count": 8
+    },
+    {
+     "id": "nature",
+     "ok": true,
+     "count": 30
+    },
+    {
+     "id": "ncb",
+     "ok": true,
+     "count": 8
+    },
+    {
+     "id": "nchem",
+     "ok": true,
+     "count": 8
+    },
+    {
+     "id": "nchembio",
+     "ok": true,
+     "count": 8
+    },
+    {
+     "id": "ncomms",
+     "ok": true,
+     "count": 30
+    },
+    {
+     "id": "nenergy",
+     "ok": true,
+     "count": 8
+    },
+    {
+     "id": "nmat",
+     "ok": true,
+     "count": 8
+    },
+    {
+     "id": "nnano",
+     "ok": true,
+     "count": 8
+    },
+    {
+     "id": "nrd",
+     "ok": true,
+     "count": 8
+    },
+    {
+     "id": "nrmp",
+     "ok": true,
+     "count": 8
+    },
+    {
+     "id": "ol",
+     "ok": true,
+     "count": 4
+    },
+    {
+     "id": "oprd",
+     "ok": true,
+     "count": 4
+    },
+    {
+     "id": "organomet",
+     "ok": true,
+     "count": 2
+    },
+    {
+     "id": "pnas",
+     "ok": true,
+     "count": 105
+    },
+    {
+     "id": "precisionchem",
+     "ok": true,
+     "count": 1
+    },
+    {
+     "id": "rsc-cb",
+     "ok": true,
+     "count": 3
+    },
+    {
+     "id": "rsc-cc",
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='api.crossref.org', port=443): Max retries exceeded with url: /journals/1359-7345/works?filter=from-created-date%3A2026-11-18&sort=created&order=desc&rows=200&select=DOI%2Ctit"
+    },
+    {
+     "id": "rsc-cs",
+     "ok": true,
+     "count": 18
+    },
+    {
+     "id": "rsc-cy",
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='api.crossref.org', port=443): Max retries exceeded with url: /journals/2044-4753/works?filter=from-created-date%3A2026-11-18&sort=created&order=desc&rows=200&select=DOI%2Ctit"
+    },
+    {
+     "id": "rsc-dd",
+     "ok": true,
+     "count": 19
+    },
+    {
+     "id": "rsc-dt",
+     "ok": true,
+     "count": 51
+    },
+    {
+     "id": "rsc-gc",
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='api.crossref.org', port=443): Max retries exceeded with url: /journals/1463-9262/works?filter=from-created-date%3A2026-11-18&sort=created&order=desc&rows=200&select=DOI%2Ctit"
+    },
+    {
+     "id": "rsc-md",
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='api.crossref.org', port=443): Max retries exceeded with url: /journals/2632-8682/works?filter=from-created-date%3A2026-11-18&sort=created&order=desc&rows=200&select=DOI%2Ctit"
+    },
+    {
+     "id": "rsc-mr",
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='api.crossref.org', port=443): Max retries exceeded with url: /journals/2976-8683/works?filter=from-created-date%3A2026-11-18&sort=created&order=desc&rows=200&select=DOI%2Ctit"
+    },
+    {
+     "id": "rsc-np",
+     "ok": true,
+     "count": 3
+    },
+    {
+     "id": "rsc-ob",
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='api.crossref.org', port=443): Max retries exceeded with url: /journals/1477-0520/works?filter=from-created-date%3A2026-11-18&sort=created&order=desc&rows=200&select=DOI%2Ctit"
+    },
+    {
+     "id": "rsc-pc",
+     "ok": true,
+     "count": 13
+    },
+    {
+     "id": "rsc-qo",
+     "ok": true,
+     "count": 41
+    },
+    {
+     "id": "rsc-sc",
+     "ok": true,
+     "count": 51
+    },
+    {
+     "id": "sciadv",
+     "ok": true,
+     "count": 85
+    },
+    {
+     "id": "science",
+     "ok": true,
+     "count": 16
+    },
+    {
+     "id": "small",
+     "ok": true,
+     "count": 565
+    },
+    {
+     "id": "smallmethods",
+     "ok": true,
+     "count": 139
+    },
+    {
+     "id": "smallsci",
+     "ok": true,
+     "count": 3
+    },
+    {
+     "id": "smallstruct",
+     "ok": true,
+     "count": 5
+    },
+    {
+     "id": "stam",
+     "ok": true,
+     "count": 82
+    },
+    {
+     "id": "synlett",
+     "ok": true,
+     "count": 107
+    },
+    {
+     "id": "synopen",
+     "ok": true,
+     "count": 20
+    },
+    {
+     "id": "synthesis",
+     "ok": true,
+     "count": 57
+    },
+    {
+     "id": "tetlett",
+     "ok": true,
+     "count": 31
+    },
+    {
+     "id": "tetrahedron",
+     "ok": true,
+     "count": 55
+    },
+    {
+     "id": "trechem",
+     "ok": true,
+     "count": 14
+    }
+   ],
+   "fetched": 6259,
+   "new": 5739,
+   "ok": true,
+   "updatedAt": "2026-12-02T01:47:04+00:00",
+   "seconds": 90.2
+  },
+  "drugs": {
+   "sources": [
+    {
+     "id": "approvals",
+     "label": "FDA novel approvals",
+     "ok": true,
+     "count": 62
+    },
+    {
+     "id": "trials",
+     "label": "ClinicalTrials.gov new industry trials",
+     "ok": true,
+     "count": 534
+    }
+   ],
+   "ok": true,
+   "updatedAt": "2026-12-02T01:49:53+00:00",
+   "seconds": 169.0
+  },
+  "jobs": {
+   "sources": [
+    {
+     "id": "ashby:achira",
+     "label": "Achira",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "id": "ashby:atp",
+     "label": "AT Process Technologies",
+     "ok": true,
+     "count": 5
+    },
+    {
+     "id": "ashby:boltz",
+     "label": "Boltz",
+     "ok": true,
+     "count": 6
+    },
+    {
+     "id": "ashby:chaidiscovery",
+     "label": "Chai Discovery",
+     "ok": true,
+     "count": 5
+    },
+    {
+     "id": "ashby:cradlebio",
+     "label": "Cradle",
+     "ok": true,
+     "count": 1
+    },
+    {
+     "id": "ashby:formenergy",
+     "label": "Form Energy",
+     "ok": true,
+     "count": 26
+    },
+    {
+     "id": "ashby:helion",
+     "label": "Helion Energy",
+     "ok": true,
+     "count": 7
+    },
+    {
+     "id": "ashby:hims-and-hers",
+     "label": "Hims & Hers",
+     "ok": true,
+     "count": 17
+    },
+    {
+     "id": "ashby:iambic-therapeutics",
+     "label": "Iambic Therapeutics",
+     "ok": true,
+     "count": 11
+    },
+    {
+     "id": "ashby:insitro",
+     "label": "insitro",
+     "ok": true,
+     "count": 1
+    },
+    {
+     "id": "ashby:latentlabs",
+     "label": "Latent Labs",
+     "ok": true,
+     "count": 1
+    },
+    {
+     "id": "ashby:monarchcrops",
+     "label": "Monarch Crop",
+     "ok": true,
+     "count": 3
+    },
+    {
+     "id": "ashby:replimune",
+     "label": "Replimune",
+     "ok": true,
+     "count": 14
+    },
+    {
+     "id": "ashby:starpath.space",
+     "label": "Starpath Robotics",
+     "ok": true,
+     "count": 5
+    },
+    {
+     "id": "ashby:terrestrialbio",
+     "label": "Terrestrial Bio",
+     "ok": true,
+     "count": 7
+    },
+    {
+     "id": "ashby:twelve",
+     "label": "Twelve",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "id": "ashby:xenon",
+     "label": "Xenon Pharmaceuticals",
+     "ok": true,
+     "count": 6
+    },
+    {
+     "id": "greenhouse:abcellera",
+     "label": "AbCellera",
+     "ok": true,
+     "count": 15
+    },
+    {
+     "id": "greenhouse:akebiatherapeutics",
+     "label": "Akebia Therapeutics",
+     "ok": true,
+     "count": 1
+    },
+    {
+     "id": "greenhouse:alnylampharmaceuticals",
+     "label": "Alnylam Pharmaceuticals",
+     "ok": true,
+     "count": 14
+    },
+    {
+     "id": "greenhouse:altoslabs",
+     "label": "Altos Labs",
+     "ok": true,
+     "count": 8
+    },
+    {
+     "id": "greenhouse:alumis",
+     "label": "Alumis",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "id": "greenhouse:anthropic",
+     "label": "Anthropic",
+     "ok": true,
+     "count": 22
+    },
+    {
+     "id": "greenhouse:antora",
+     "label": "Antora Energy",
+     "ok": true,
+     "count": 5
+    },
+    {
+     "id": "greenhouse:arcinstitute",
+     "label": "Arc Institute",
+     "ok": true,
+     "count": 9
+    },
+    {
+     "id": "greenhouse:arvinas",
+     "label": "Arvinas",
+     "ok": true,
+     "count": 2
+    },
+    {
+     "id": "greenhouse:avalotherapeutics",
+     "label": "Avalo Therapeutics",
+     "ok": true,
+     "count": 2
+    },
+    {
+     "id": "greenhouse:axsometherapeutics",
+     "label": "Axsome Therapeutics",
+     "ok": true,
+     "count": 2
+    },
+    {
+     "id": "greenhouse:azuritypharmaceuticalsindia",
+     "label": "Azurity Pharmaceuticals",
+     "ok": true,
+     "count": 1
+    },
+    {
+     "id": "greenhouse:beamtherapeutics",
+     "label": "Beam Therapeutics",
+     "ok": true,
+     "count": 5
+    },
+    {
+     "id": "greenhouse:beelinemedicines",
+     "label": "Beeline Medicines",
+     "ok": true,
+     "count": 2
+    },
+    {
+     "id": "greenhouse:bridgebio",
+     "label": "BridgeBio",
+     "ok": true,
+     "count": 5
+    },
+    {
+     "id": "greenhouse:calicolabs",
+     "label": "Calico",
+     "ok": true,
+     "count": 12
+    },
+    {
+     "id": "greenhouse:cogentbiosciences",
+     "label": "Cogent Biosciences",
+     "ok": true,
+     "count": 2
+    },
+    {
+     "id": "greenhouse:debutbiotech25",
+     "label": "Debut Biotechnology",
+     "ok": true,
+     "count": 1
+    },
+    {
+     "id": "greenhouse:discmedicine",
+     "label": "Disc Medicine",
+     "ok": true,
+     "count": 2
+    },
+    {
+     "id": "greenhouse:dispatchbio",
+     "label": "Dispatch Bio",
+     "ok": true,
+     "count": 2
+    },
+    {
+     "id": "greenhouse:dynetherapeutics",
+     "label": "Dyne Therapeutics",
+     "ok": true,
+     "count": 4
+    },
+    {
+     "id": "greenhouse:entradatherapeutics",
+     "label": "Entrada Therapeutics",
+     "ok": true,
+     "count": 2
+    },
+    {
+     "id": "greenhouse:erasca",
+     "label": "Erasca",
+     "ok": true,
+     "count": 1
+    },
+    {
+     "id": "greenhouse:factorialenergy",
+     "label": "Factorial Energy",
+     "ok": true,
+     "count": 1
+    },
+    {
+     "id": "greenhouse:fervoenergy",
+     "label": "Fervo Energy",
+     "ok": true,
+     "count": 1
+    },
+    {
+     "id": "greenhouse:flagshippioneeringinc",
+     "label": "Flagship Pioneering",
+     "ok": true,
+     "count": 31
+    },
+    {
+     "id": "greenhouse:forgebiologics",
+     "label": "Forge Biologics",
+     "ok": true,
+     "count": 3
+    },
+    {
+     "id": "greenhouse:generatebiomedicines",
+     "label": "Generate:Biomedicines",
+     "ok": true,
+     "count": 8
+    },
+    {
+     "id": "greenhouse:genetixbiotherapeutics",
+     "label": "Genetix Biotherapeutics",
+     "ok": true,
+     "count": 1
+    },
+    {
+     "id": "greenhouse:ginkgobioworks",
+     "label": "Ginkgo Bioworks",
+     "ok": true,
+     "count": 4
+    },
+    {
+     "id": "greenhouse:glossier",
+     "label": "Glossier",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "id": "greenhouse:goodwin",
+     "label": "Goodwin Procter",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "id": "greenhouse:hydritechemicalco",
+     "label": "Hydrite Chemical",
+     "ok": true,
+     "count": 11
+    },
+    {
+     "id": "greenhouse:inceptive",
+     "label": "Inceptive",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "id": "greenhouse:integratedbiosciencesinc",
+     "label": "Integrated Biosciences",
+     "ok": true,
+     "count": 2
+    },
+    {
+     "id": "greenhouse:ionq",
+     "label": "IonQ",
+     "ok": true,
+     "count": 7
+    },
+    {
+     "id": "greenhouse:iovancebiotherapeutics",
+     "label": "Iovance Biotherapeutics",
+     "ok": true,
+     "count": 4
+    },
+    {
+     "id": "greenhouse:isomorphiclabs",
+     "label": "Isomorphic Labs",
+     "ok": true,
+     "count": 12
+    },
+    {
+     "id": "greenhouse:kymeratherapeutics",
+     "label": "Kymera Therapeutics",
+     "ok": true,
+     "count": 7
+    },
+    {
+     "id": "greenhouse:lightmatter",
+     "label": "Lightmatter",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "id": "greenhouse:lilasciences",
+     "label": "Lila Sciences",
+     "ok": true,
+     "count": 24
+    },
+    {
+     "id": "greenhouse:magnetbiomedicine",
+     "label": "Magnet Biomedicine",
+     "ok": true,
+     "count": 5
+    },
+    {
+     "id": "greenhouse:maravailifesciences",
+     "label": "Maravai LifeSciences",
+     "ok": true,
+     "count": 3
+    },
+    {
+     "id": "greenhouse:mbxbiosciences",
+     "label": "MBX Biosciences",
+     "ok": true,
+     "count": 4
+    },
+    {
+     "id": "greenhouse:mineralystherapeutics",
+     "label": "Mineralys Therapeutics",
+     "ok": true,
+     "count": 1
+    },
+    {
+     "id": "greenhouse:mirumpharmaceuticals",
+     "label": "Mirum Pharmaceuticals",
+     "ok": true,
+     "count": 2
+    },
+    {
+     "id": "greenhouse:natera",
+     "label": "Natera",
+     "ok": true,
+     "count": 50
+    },
+    {
+     "id": "greenhouse:newlimit",
+     "label": "NewLimit",
+     "ok": true,
+     "count": 12
+    },
+    {
+     "id": "greenhouse:nimbustherapeutics",
+     "label": "Nimbus Therapeutics",
+     "ok": true,
+     "count": 1
+    },
+    {
+     "id": "greenhouse:nurix",
+     "label": "Nurix Therapeutics",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "id": "greenhouse:obsidiantherapeutics",
+     "label": "Obsidian Therapeutics",
+     "ok": true,
+     "count": 2
+    },
+    {
+     "id": "greenhouse:oculartherapeutix",
+     "label": "Ocular Therapeutix",
+     "ok": true,
+     "count": 4
+    },
+    {
+     "id": "greenhouse:parabilismed",
+     "label": "Parabilis Medicines",
+     "ok": true,
+     "count": 7
+    },
+    {
+     "id": "greenhouse:praxisprecisionmedicines",
+     "label": "Praxis Precision Medicines",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "id": "greenhouse:primemedicine",
+     "label": "Prime Medicine",
+     "ok": true,
+     "count": 5
+    },
+    {
+     "id": "greenhouse:psiquantum",
+     "label": "PsiQuantum",
+     "ok": true,
+     "count": 11
+    },
+    {
+     "id": "greenhouse:pulsebiosciences",
+     "label": "Pulse Biosciences",
+     "ok": true,
+     "count": 2
+    },
+    {
+     "id": "greenhouse:recursionpharmaceuticals",
+     "label": "Recursion",
+     "ok": true,
+     "count": 4
+    },
+    {
+     "id": "greenhouse:redwoodmaterials",
+     "label": "Redwood Materials",
+     "ok": true,
+     "count": 11
+    },
+    {
+     "id": "greenhouse:relaytherapeutics",
+     "label": "Relay Therapeutics",
+     "ok": true,
+     "count": 4
+    },
+    {
+     "id": "greenhouse:revolutionmedicines",
+     "label": "Revolution Medicines",
+     "ok": true,
+     "count": 24
+    },
+    {
+     "id": "greenhouse:rocketlab",
+     "label": "Rocket Lab",
+     "ok": true,
+     "count": 11
+    },
+    {
+     "id": "greenhouse:rondoenergy",
+     "label": "Rondo Energy",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "id": "greenhouse:schrdinger",
+     "label": "Schrödinger",
+     "ok": true,
+     "count": 16
+    },
+    {
+     "id": "greenhouse:seaporttherapeutics",
+     "label": "Seaport Therapeutics",
+     "ok": true,
+     "count": 1
+    },
+    {
+     "id": "greenhouse:sendabiosciences",
+     "label": "Senda Biosciences",
+     "ok": true,
+     "count": 6
+    },
+    {
+     "id": "greenhouse:septerna",
+     "label": "Septerna",
+     "ok": true,
+     "count": 3
+    },
+    {
+     "id": "greenhouse:sesai",
+     "label": "SES AI",
+     "ok": true,
+     "count": 14
+    },
+    {
+     "id": "greenhouse:shennonbiotechnologies",
+     "label": "Shennon Biotechnologies",
+     "ok": true,
+     "count": 1
+    },
+    {
+     "id": "greenhouse:solidpower",
+     "label": "Solid Power",
+     "ok": true,
+     "count": 2
+    },
+    {
+     "id": "greenhouse:spacex",
+     "label": "SpaceX",
+     "ok": true,
+     "count": 43
+    },
+    {
+     "id": "greenhouse:stoketherapeutics",
+     "label": "Stoke Therapeutics",
+     "ok": true,
+     "count": 6
+    },
+    {
+     "id": "greenhouse:strandtherapeutics",
+     "label": "Strand Therapeutics",
+     "ok": true,
+     "count": 5
+    },
+    {
+     "id": "greenhouse:stylusmedicine",
+     "label": "Stylus Medicine",
+     "ok": true,
+     "count": 5
+    },
+    {
+     "id": "greenhouse:summittherapeutics",
+     "label": "Summit Therapeutics",
+     "ok": true,
+     "count": 12
+    },
+    {
+     "id": "greenhouse:syndaxpharmaceuticals",
+     "label": "Syndax Pharmaceuticals",
+     "ok": true,
+     "count": 1
+    },
+    {
+     "id": "greenhouse:tangotherapeutics",
+     "label": "Tango Therapeutics",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "id": "greenhouse:treelinebiosciences",
+     "label": "Treeline Biosciences",
+     "ok": true,
+     "count": 2
+    },
+    {
+     "id": "greenhouse:twistbioscience",
+     "label": "Twist Bioscience",
+     "ok": true,
+     "count": 9
+    },
+    {
+     "id": "greenhouse:vardaspace",
+     "label": "Varda Space Industries",
+     "ok": true,
+     "count": 10
+    },
+    {
+     "id": "greenhouse:vaxcyte",
+     "label": "Vaxcyte",
+     "ok": true,
+     "count": 11
+    },
+    {
+     "id": "greenhouse:verve",
+     "label": "Verve Therapeutics",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "id": "greenhouse:virbiotechnologyinc",
+     "label": "Vir Biotechnology",
+     "ok": true,
+     "count": 7
+    },
+    {
+     "id": "greenhouse:xairatherapeutics",
+     "label": "Xaira Therapeutics",
+     "ok": true,
+     "count": 11
+    },
+    {
+     "id": "lever:atrium-therapeutics",
+     "label": "Atrium Therapeutics",
+     "ok": true,
+     "count": 3
+    },
+    {
+     "id": "lever:convergentresearch",
+     "label": "Convergent Research",
+     "ok": true,
+     "count": 14
+    },
+    {
+     "id": "lever:enveda",
+     "label": "Enveda",
+     "ok": true,
+     "count": 4
+    },
+    {
+     "id": "lever:exowatt",
+     "label": "Exowatt",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "id": "lever:lumafield",
+     "label": "Lumafield",
+     "ok": true,
+     "count": 2
+    },
+    {
+     "id": "lever:psivant",
+     "label": "Psivant Therapeutics",
+     "ok": true,
+     "count": 1
+    },
+    {
+     "id": "lever:rezotx",
+     "label": "Rezo Therapeutics",
+     "ok": true,
+     "count": 2
+    },
+    {
+     "id": "lever:scholarrock",
+     "label": "Scholar Rock",
+     "ok": true,
+     "count": 5
+    },
+    {
+     "id": "lever:sila",
+     "label": "Sila",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "id": "lever:utilityglobal",
+     "label": "Utility Global",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "id": "rss:chronicle",
+     "label": "The Chronicle of Higher Education",
+     "ok": true,
+     "count": 100
+    },
+    {
+     "id": "rss:naturecareers",
+     "label": "Nature Careers",
+     "ok": true,
+     "count": 100
+    },
+    {
+     "id": "rss:sciencecareers",
+     "label": "Science Careers",
+     "ok": true,
+     "count": 86
+    },
+    {
+     "id": "smartrecruiters:AbbVie",
+     "label": "AbbVie",
+     "ok": true,
+     "count": 180
+    },
+    {
+     "id": "smartrecruiters:Delpharm",
+     "label": "Delpharm",
+     "ok": true,
+     "count": 0
+    },
+    {
+     "id": "smartrecruiters:Eurofins",
+     "label": "Eurofins",
+     "ok": true,
+     "count": 444
+    },
+    {
+     "id": "smartrecruiters:Lonza",
+     "label": "Lonza",
+     "ok": true,
+     "count": 3
+    }
+   ],
+   "count": 1642,
+   "ok": true,
+   "updatedAt": "2026-12-02T01:49:58+00:00",
+   "seconds": 5.2
+  },
+  "patents": {
+   "sources": [
+    {
+     "id": "uspto",
+     "label": "USPTO Open Data Portal",
+     "ok": false,
+     "count": 0,
+     "error": "not set up (add the USPTO_API_KEY secret)"
+    }
+   ],
+   "ok": true,
+   "updatedAt": "2026-12-02T01:49:58+00:00",
+   "seconds": 0.0
+  }
+ },
+ "generatedAt": "2026-12-02T01:49:58+00:00"
+}
