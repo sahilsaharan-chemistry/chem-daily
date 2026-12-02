@@ -118,7 +118,6 @@ def _authors(entry) -> str:
 
 
 PII_RE = re.compile(r"/(?:pii|fulltext)/(S[0-9X()\-]{15,25})", re.I)
-RSC_RE = re.compile(r"^10\.1039/(d(\d)[a-z]{2}\d{5}[a-z])$", re.I)
 NATURE_RE = re.compile(r"^https://www\.nature\.com/articles/[\w.-]+$")
 OG_IMAGE_RE = re.compile(r'<meta[^>]+property="og:image"[^>]+content="(https://[^"]+)"', re.I)
 NATURE_IMAGES_PER_RUN = 300
@@ -130,11 +129,8 @@ def _derived_image(link: str, doi: str | None) -> str | None:
     if m and ("sciencedirect.com" in link or "cell.com" in link):      # Elsevier and Cell Press
         pii = re.sub(r"[()\-]", "", m.group(1)).upper()
         return f"https://ars.els-cdn.com/content/image/1-s2.0-{pii}-ga1.jpg"
-    m = RSC_RE.match(doi or "")
-    if m:                                                                 # Royal Society of Chemistry
-        ms_id, year = m.group(1).upper(), 2020 + int(m.group(2))
-        return ("https://pubs.rsc.org/en/Image/Get?imageInfo.ImageType=GA&imageInfo.ImageIdentifier.ManuscriptID="
-                f"{ms_id}&imageInfo.ImageIdentifier.Year={year}")
+    # RSC graphical abstracts can't be used: pubs.rsc.org sends Cross-Origin-Resource-Policy: same-origin,
+    # so browsers refuse to show them on any other site.
     return None
 
 

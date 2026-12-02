@@ -40,6 +40,8 @@
     if (m < 48 * 60) return `${Math.round(m / 60)} h ago`;
     return `${Math.round(m / 1440)} days ago`;
   };
+  // a picture the publisher won't serve: drop it and give the text the full card width
+  window.noPic = (img) => { const c = img.closest(".card"); if (c) c.classList.remove("has-img", "has-struct"); img.parentNode.remove(); };
   const skeleton = (n = 4) => '<div class="skel"></div>'.repeat(n);
   const toast = (msg) => { const t = $("#toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove("show"), 1600); };
   const pill = (show) => (show ? '<span class="pill">New</span>' : "");
@@ -98,7 +100,7 @@
       ${it.a ? `<div class="who">${esc(shortAuthors(it.a))}</div>` : ""}
       ${it.ab ? `<div class="ab" data-ab title="Click to expand">${esc(it.ab)}</div>` : ""}
       <div class="acts"><a href="${esc(link)}" target="_blank" rel="noopener">Read article ↗</a>${star(key)}</div>
-      ${img ? `<div class="side"><img class="thumb" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="${esc(img)}" alt="Graphical abstract" title="Click to enlarge" onerror="this.parentNode.remove()"></div>` : ""}
+      ${img ? `<div class="side"><img class="thumb" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="${esc(img)}" alt="Graphical abstract" title="Click to enlarge" onerror="noPic(this)"></div>` : ""}
     </article>`;
   }
   const paperText = (it) => (it._t ||= `${plain(it.t)} ${it.a || ""} ${it.ab || ""} ${(P.jmap[it.j] || {}).name || ""} ${(P.jmap[it.j] || {}).abbr || ""} ${it.doi || ""}`.toLowerCase());
@@ -175,7 +177,7 @@
   /* ---------- drugs ---------- */
   const D = { data: null, sub: "approvals", started: false };
   const structImg = (x, name) => (x.img && /^struct\/\d+\.png$/.test(x.img)
-    ? `<div class="side"><img class="struct" loading="lazy" decoding="async" alt="Structure of ${esc(name)}" src="data/${esc(x.img)}" onerror="this.parentNode.remove()"></div>` : "");
+    ? `<div class="side"><img class="struct" loading="lazy" decoding="async" alt="Structure of ${esc(name)}" src="data/${esc(x.img)}" onerror="noPic(this)"></div>` : "");
   const pubchemLink = (x, name) => `<a href="${x.cid ? `https://pubchem.ncbi.nlm.nih.gov/compound/${encodeURIComponent(x.cid)}` : `https://pubchem.ncbi.nlm.nih.gov/#query=${encodeURIComponent(name)}`}" target="_blank" rel="noopener">PubChem ↗</a>`;
   function approvalCard(x) {
     const key = "drug:" + x.id;
