@@ -71,6 +71,12 @@ jobs:
             git push
           fi
 
+      - name: Stamp file versions so browsers load the new site at once
+        run: |
+          v="${GITHUB_SHA::7}-${GITHUB_RUN_NUMBER}"
+          sed -i "s#href=\"style.css\"#href=\"style.css?v=$v\"#; s#src=\"app.js\"#src=\"app.js?v=$v\"#" docs/index.html
+          grep -o 'app.js?v=[^"]*' docs/index.html
+
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v4
