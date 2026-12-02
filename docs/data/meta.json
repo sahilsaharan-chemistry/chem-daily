@@ -684,10 +684,10 @@
     }
    ],
    "fetched": 6508,
-   "new": 0,
+   "new": 5988,
    "ok": true,
-   "updatedAt": "2026-12-02T01:56:26+00:00",
-   "seconds": 78.2
+   "updatedAt": "2026-12-02T02:08:43+00:00",
+   "seconds": 141.1
   },
   "drugs": {
    "sources": [
@@ -705,8 +705,8 @@
     }
    ],
    "ok": true,
-   "updatedAt": "2026-12-02T01:56:27+00:00",
-   "seconds": 0.9
+   "updatedAt": "2026-12-02T02:08:44+00:00",
+   "seconds": 1.5
   },
   "jobs": {
    "sources": [
@@ -1419,10 +1419,10 @@
      "count": 3
     }
    ],
-   "count": 1642,
+   "count": 1644,
    "ok": true,
-   "updatedAt": "2026-12-02T01:56:34+00:00",
-   "seconds": 6.7
+   "updatedAt": "2026-12-02T02:08:50+00:00",
+   "seconds": 6.0
   },
   "patents": {
    "sources": [
@@ -1435,9 +1435,9 @@
     }
    ],
    "ok": true,
-   "updatedAt": "2026-12-02T01:56:34+00:00",
+   "updatedAt": "2026-12-02T02:08:50+00:00",
    "seconds": 0.0
   }
  },
- "generatedAt": "2026-12-02T01:56:34+00:00"
+ "generatedAt": "2026-12-02T02:08:50+00:00"
 }
