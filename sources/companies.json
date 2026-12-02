@@ -16,6 +16,11 @@
  },
  {
   "ats": "greenhouse",
+  "slug": "aircompany",
+  "name": "Air Company"
+ },
+ {
+  "ats": "greenhouse",
   "slug": "akebiatherapeutics",
   "name": "Akebia Therapeutics"
  },
@@ -100,9 +105,19 @@
   "name": "BridgeBio"
  },
  {
+  "ats": "ashby",
+  "slug": "brimstone",
+  "name": "Brimstone"
+ },
+ {
   "ats": "greenhouse",
   "slug": "calicolabs",
   "name": "Calico"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "captura",
+  "name": "Captura"
  },
  {
   "ats": "ashby",
@@ -148,6 +163,11 @@
   "ats": "greenhouse",
   "slug": "dynetherapeutics",
   "name": "Dyne Therapeutics"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "electrasteel",
+  "name": "Electra"
  },
  {
   "ats": "greenhouse",
@@ -225,6 +245,16 @@
   "name": "Goodwin Procter"
  },
  {
+  "ats": "greenhouse",
+  "slug": "group14",
+  "name": "Group14 Technologies"
+ },
+ {
+  "ats": "ashby",
+  "slug": "heirloomcarbon",
+  "name": "Heirloom"
+ },
+ {
   "ats": "ashby",
   "slug": "helion",
   "name": "Helion Energy"
@@ -258,6 +288,11 @@
   "ats": "greenhouse",
   "slug": "integratedbiosciencesinc",
   "name": "Integrated Biosciences"
+ },
+ {
+  "ats": "lever",
+  "slug": "invinity",
+  "name": "Invinity Energy Systems"
  },
  {
   "ats": "greenhouse",
@@ -300,6 +335,11 @@
   "name": "Lonza"
  },
  {
+  "ats": "greenhouse",
+  "slug": "lucidmotors",
+  "name": "Lucid Motors"
+ },
+ {
   "ats": "lever",
   "slug": "lumafield",
   "name": "Lumafield"
@@ -308,6 +348,11 @@
   "ats": "greenhouse",
   "slug": "magnetbiomedicine",
   "name": "Magnet Biomedicine"
+ },
+ {
+  "ats": "ashby",
+  "slug": "malta",
+  "name": "Malta"
  },
  {
   "ats": "greenhouse",
@@ -351,6 +396,11 @@
  },
  {
   "ats": "greenhouse",
+  "slug": "noonenergy",
+  "name": "Noon Energy"
+ },
+ {
+  "ats": "greenhouse",
   "slug": "nurix",
   "name": "Nurix Therapeutics"
  },
@@ -368,6 +418,11 @@
   "ats": "greenhouse",
   "slug": "parabilismed",
   "name": "Parabilis Medicines"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "peakenergy",
+  "name": "Peak Energy"
  },
  {
   "ats": "greenhouse",

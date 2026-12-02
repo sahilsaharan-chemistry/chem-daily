@@ -240,7 +240,7 @@
     return `<article class="card">
       <div class="meta"><span class="jr">${esc(x.employer || "")}</span><span>${esc(x.location)}</span>${x.remote ? '<span class="tag">Remote</span>' : ""}<span>${x.date ? "posted " + esc(fmtDate(x.date)) : ""}</span>${pill(recent(x.seen, 2))}</div>
       <h3><a href="${esc(okUrl(x.url))}" target="_blank" rel="noopener">${esc(x.title)}</a></h3>
-      <div class="acts"><a href="${esc(okUrl(x.url))}" target="_blank" rel="noopener">View posting ↗</a><span class="tag">${esc(x.kind)}</span>${star(key)}</div>
+      <div class="acts"><a href="${esc(okUrl(x.url))}" target="_blank" rel="noopener">View posting ↗</a><span class="tag">${esc(x.kind)}</span>${x.postdoc ? '<span class="tag">Postdoc</span>' : ""}${x.field ? '<span class="tag" style="color:var(--accent);font-weight:600">My field</span>' : ""}${star(key)}</div>
     </article>`;
   }
   async function startJobs() {
@@ -260,6 +260,46 @@
     $("#jNote").textContent = `${J.items.length.toLocaleString()} open chemistry-related jobs from ${employers.toLocaleString()} employers and academic boards. Showing ${list.length.toLocaleString()}, newest first.`;
     $("#jList").innerHTML = list.slice(0, J.limit).map(jobCard).join("") || '<div class="empty">No jobs match.</div>';
     $("#jMore").hidden = list.length <= J.limit;
+  }
+
+  /* ---------- my field (jobs matching sources/my_field.json) ---------- */
+  const F = { sub: "postdoc", limit: 80, started: false };
+  const FIELD_TITLE = "electrochemistry & organometallics";
+  const fieldPools = () => {
+    const all = (J.items || []).filter((x) => x.field);
+    return {
+      postdoc: all.filter((x) => x.postdoc),
+      industry: all.filter((x) => !x.postdoc && x.kind === "Industry"),
+      academic: all.filter((x) => !x.postdoc && x.kind !== "Industry"),
+    };
+  };
+  async function startField() {
+    if (!F.started) {
+      F.started = true;
+      $("#fList").innerHTML = skeleton();
+      if (!J.items) {
+        try { J.items = (await getJSON("jobs.json")).items || []; }
+        catch (e) { $("#fList").innerHTML = `<div class="empty">Could not load jobs (${esc(e.message)}).</div>`; return; }
+      }
+    }
+    renderField();
+  }
+  function renderField() {
+    if (!J.items) return;
+    const pools = fieldPools();
+    $("#fCountPostdoc").textContent = pools.postdoc.length || "";
+    $("#fCountIndustry").textContent = pools.industry.length || "";
+    $("#fCountAcademic").textContent = pools.academic.length || "";
+    document.querySelectorAll("[data-fsub]").forEach((b) => b.classList.toggle("on", b.dataset.fsub === F.sub));
+    const ws = words($("#fSearch").value), wk = $("#fNew").checked, since = addDays(utcToday(), -7);
+    const list = pools[F.sub].filter((x) => (!wk || (x.seen || "") >= since) &&
+      (!ws.length || hit(`${x.title} ${x.employer} ${x.location}`.toLowerCase(), ws)));
+    const what = { postdoc: "postdoc openings", industry: "industry jobs", academic: "faculty and other academic openings" }[F.sub];
+    $("#fNote").textContent = `${pools[F.sub].length.toLocaleString()} ${what} in ${FIELD_TITLE} (electrocatalysis, batteries, fuel cells, ` +
+      `electrolyzers, hydrogen, inorganic and organometallic chemistry), matched on each posting's title and description. Worldwide, newest first.`;
+    $("#fList").innerHTML = list.slice(0, F.limit).map(jobCard).join("") ||
+      `<div class="empty">No ${what} match right now. New postings are checked twice a day.</div>`;
+    $("#fMore").hidden = list.length <= F.limit;
   }
 
   /* ---------- patents ---------- */
@@ -328,7 +368,7 @@
   }
 
   /* ---------- routing & events ---------- */
-  const VIEWS = { papers: startPapers, drugs: startDrugs, jobs: startJobs, patents: startPatents, saved: renderSaved, status: renderStatus };
+  const VIEWS = { papers: startPapers, drugs: startDrugs, jobs: startJobs, field: startField, patents: startPatents, saved: renderSaved, status: renderStatus };
   let current = "";
   function route() {
     const h = location.hash.slice(1);
@@ -361,6 +401,8 @@
       setExcluded(P.journals.filter((j) => g === "*" || j.discipline === g).map((j) => j.id), ga.dataset.gnone !== undefined);
       return;
     }
+    const fsub = t.closest("[data-fsub]");
+    if (fsub) { F.sub = fsub.dataset.fsub; F.limit = 80; renderField(); return; }
     const sub = t.closest("[data-sub]");
     if (sub) { D.sub = sub.dataset.sub; renderDrugs(); }
   });
@@ -377,6 +419,9 @@
   $("#jSearch").addEventListener("input", debounce(() => { J.limit = 80; renderJobs(); }));
   ["#jKind", "#jRemote", "#jNew"].forEach((s) => $(s).addEventListener("change", () => { J.limit = 80; renderJobs(); }));
   $("#jMore").addEventListener("click", () => { J.limit += 120; renderJobs(); });
+  $("#fSearch").addEventListener("input", debounce(() => { F.limit = 80; renderField(); }));
+  $("#fNew").addEventListener("change", () => { F.limit = 80; renderField(); });
+  $("#fMore").addEventListener("click", () => { F.limit += 120; renderField(); });
   $("#tSearch").addEventListener("input", debounce(() => { T.limit = 80; renderPatents(); }));
   ["#tArea", "#tKind"].forEach((s) => $(s).addEventListener("change", () => { T.limit = 80; renderPatents(); }));
   $("#tMore").addEventListener("click", () => { T.limit += 120; renderPatents(); });

@@ -21,6 +21,7 @@
       <a href="#papers" data-tab="papers" role="tab">Papers</a>
       <a href="#drugs" data-tab="drugs" role="tab">New drugs</a>
       <a href="#jobs" data-tab="jobs" role="tab">Jobs</a>
+      <a href="#field" data-tab="field" role="tab">My field</a>
       <a href="#patents" data-tab="patents" role="tab">Patents</a>
       <a href="#saved" data-tab="saved" role="tab" class="saved-tab">Saved <b id="savedCount"></b></a>
     </nav>
@@ -65,6 +66,21 @@
     <p class="note" id="jNote"></p>
     <div id="jList" class="list"></div>
     <div class="more"><button type="button" class="btn" id="jMore" hidden>Show more</button></div>
+  </section>
+
+  <section id="view-field" class="view" hidden>
+    <div class="bar">
+      <div class="seg" role="tablist">
+        <button type="button" data-fsub="postdoc" class="on">Postdocs <b id="fCountPostdoc"></b></button>
+        <button type="button" data-fsub="industry">Industry <b id="fCountIndustry"></b></button>
+        <button type="button" data-fsub="academic">Faculty &amp; other <b id="fCountAcademic"></b></button>
+      </div>
+      <input type="search" id="fSearch" placeholder="Search title, employer, city…" aria-label="Search jobs in my field">
+      <label class="chk"><input type="checkbox" id="fNew"> New this week</label>
+    </div>
+    <p class="note" id="fNote"></p>
+    <div id="fList" class="list"></div>
+    <div class="more"><button type="button" class="btn" id="fMore" hidden>Show more</button></div>
   </section>
 
   <section id="view-patents" class="view" hidden>

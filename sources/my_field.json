@@ -1,0 +1,98 @@
+{
+ "title": "Electrochemistry & organometallics",
+ "about": "Jobs are matched on their title and description against these terms. postdoc_queries are searched on the academic job boards; true means every result of that search counts as your field, false means results still have to match the terms.",
+ "strong": [
+  "electrochem",
+  "electrocataly",
+  "electrosynth",
+  "electroorganic",
+  "electrolyz",
+  "electrolyser",
+  "electrolysis",
+  "electrode",
+  "electrolyte",
+  "voltammetr",
+  "potentiostat",
+  "impedance spectroscopy",
+  "organometallic",
+  "inorganic chem",
+  "coordination chem",
+  "homogeneous catal",
+  "molecular catal",
+  "transition metal",
+  "fuel cell",
+  "battery",
+  "batteries",
+  "energy storage",
+  "redox flow",
+  "co2 reduction",
+  "co2rr",
+  "carbon dioxide reduction",
+  "nitrogen reduction",
+  "ammonia synthesis",
+  "hydrogen evolution",
+  "oxygen evolution",
+  "water splitting",
+  "green hydrogen",
+  "metal hydride",
+  "hydricity",
+  "electroplating",
+  "corrosion",
+  "photoelectrochem",
+  "electrochemical sensor",
+  "lithium-ion",
+  "li-ion",
+  "sodium-ion",
+  "solid-state electrolyte",
+  "cathode material",
+  "anode material",
+  "electrowinning",
+  "electrodialysis"
+ ],
+ "weak": [
+  "catalys",
+  "catalyst",
+  "hydrogen",
+  "redox",
+  "lithium",
+  "carbon capture",
+  "decarboni",
+  "ammonia",
+  "co2",
+  "inorganic",
+  "spectroelectro",
+  "renewable",
+  "clean energy",
+  "synthesis",
+  "ligand",
+  "metal complex"
+ ],
+ "postdoc_queries": {
+  "electrochemistry": true,
+  "electrocatalysis": true,
+  "organometallic": true,
+  "inorganic chemistry": true,
+  "battery": true,
+  "catalysis": false,
+  "hydrogen": false,
+  "postdoctoral chemistry": false
+ },
+ "postdoc_boards": [
+  {
+   "id": "naturecareers",
+   "base": "https://www.nature.com/naturecareers/jobsrss/"
+  },
+  {
+   "id": "chronicle",
+   "base": "https://jobs.chronicle.com/jobsrss/"
+  },
+  {
+   "id": "sciencecareers",
+   "base": "https://jobs.sciencecareers.org/jobsrss/"
+  },
+  {
+   "id": "chemistryworld",
+   "base": "https://jobs.chemistryworld.com/jobsrss/"
+  }
+ ]
+}
