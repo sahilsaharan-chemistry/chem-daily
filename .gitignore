@@ -3,3 +3,5 @@ __pycache__/
 *.tmp
 .venv/
 venv/
+# local picture copies live in the Actions cache, not in git
+docs/thumbs/

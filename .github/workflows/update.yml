@@ -37,8 +37,26 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      - name: Restore picture cache
+        uses: actions/cache/restore@v4
+        with:
+          path: docs/thumbs
+          key: thumbs-${{ github.run_id }}
+          restore-keys: thumbs-
+
       - name: Collect papers, drugs, jobs, internships and fellowships
+        env:
+          ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
+          ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
+          JOOBLE_API_KEY: ${{ secrets.JOOBLE_API_KEY }}
         run: python -m collector.build
+
+      - name: Save picture cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: docs/thumbs
+          key: thumbs-${{ github.run_id }}
 
       - name: Save the new data in the repository
         run: |

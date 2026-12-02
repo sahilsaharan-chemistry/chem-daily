@@ -110,7 +110,7 @@ table.st td, table.st th { padding: 6px 10px; border-bottom: 1px solid var(--lin
   .top-in { gap: 8px 12px; }
   .updated { width: 100%; margin: 0; order: 3; font-size: 12px; }
   .card, .card.has-img, .card.has-struct { grid-template-columns: minmax(0, 1fr); }
-  .card > .side { grid-row: auto; grid-column: 1; }
+  .card > .side { grid-row: 3; grid-column: 1; }   /* picture right under the title */
   .thumb { width: 100%; max-height: 240px; }
   .struct { width: 100px; height: 100px; }
 }

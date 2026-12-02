@@ -5,13 +5,15 @@ from __future__ import annotations
 import concurrent.futures as cf
 import datetime as dt
 import html
+import os
 import re
+import time
 from urllib.parse import quote_plus
 
 import feedparser
 
 from .common import (DATA, SOURCES, STATE, iso, load_json, log, now_utc, parse_date, safe_url, save_json,
-                     strip_tags, today, truncate)
+                     short_hash, strip_tags, today, truncate)
 
 ACADEMIC_KEEP_DAYS = 60
 INCLUDE = re.compile(
@@ -65,15 +67,17 @@ US_RE = re.compile(r"united states|\bUSA\b|\bU\.S\.|\bUS\b|, (?:" + "|".join(US_
                    r"|south carolina|south dakota|tennessee|texas|utah|vermont|virginia|washington|wisconsin|wyoming", re.I)
 
 
-def _intern_flags(rec: dict, title: str, desc: str) -> None:
+def _intern_flags(rec: dict, title: str, desc: str, partial: bool = False) -> None:
     if not INTERN_RE.search(title):
         return
     rec["intern"] = True
     if PHD_RE.search(title) or PHD_RE.search(desc or ""):
         rec["phd"] = True
     if desc:
-        rec["visa"] = ("blocked" if VISA_BLOCK_RE.search(desc) else "nosponsor" if NO_SPONSOR_RE.search(desc)
-                       else "ok" if VISA_OK_RE.search(desc) else "unstated")
+        visa = ("blocked" if VISA_BLOCK_RE.search(desc) else "nosponsor" if NO_SPONSOR_RE.search(desc)
+                else "ok" if VISA_OK_RE.search(desc) else "unstated")
+        if not (partial and visa == "unstated"):     # a snippet that says nothing doesn't mean the posting says nothing
+            rec["visa"] = visa
 
 
 def _keep(title: str) -> bool:
@@ -86,7 +90,7 @@ def field_score(title: str, desc: str = "") -> int:
     return 3 * sum(k in t for k in STRONG) + min(4, sum(k in d for k in STRONG)) + sum(k in t for k in WEAK)
 
 
-def _job(src, native_id, title, employer, location, when, url, kind="Industry", remote=False, desc=""):
+def _job(src, native_id, title, employer, location, when, url, kind="Industry", remote=False, desc="", partial=False):
     url = safe_url(url)
     if not (title and url):
         return None
@@ -102,7 +106,7 @@ def _job(src, native_id, title, employer, location, when, url, kind="Industry", 
     if US_RE.search(rec["location"]):
         rec["us"] = True
     if kind == "Industry":
-        _intern_flags(rec, title, desc)
+        _intern_flags(rec, title, desc, partial)
     return rec
 
 
@@ -194,6 +198,63 @@ def madgex_rss(s, f):
     return out
 
 
+# --- job-search APIs (free keys; set as GitHub secrets). They collect postings from many company career sites. ---------
+APIS = load_json(SOURCES / "job_apis.json", {}) or {}
+ACADEMIC_EMPLOYER = re.compile(r"universit|college|institute of technology|national lab|laborator(?:y|ies)\b|school of|hospital", re.I)
+
+
+def _aggregated(src, native_id, title, company, location, when, url, desc):
+    title = strip_tags(title or "")
+    if not (_keep(title) or field_score(title, desc) >= 2):
+        return None
+    kind = "Academic & research" if ACADEMIC_EMPLOYER.search(company or "") else "Industry"
+    return _job(src, native_id or short_hash(url or title), title, company or "", location, when, url, kind=kind,
+                desc=desc, partial=True)
+
+
+def _keyed_request(s, method: str, url: str, **kw):
+    """Requests whose URL contains an API key: never let the URL (and so the key) into an error message,
+    because error messages end up in the public status file."""
+    try:
+        r = s.request(method, url, **kw)
+    except Exception as e:
+        raise RuntimeError(f"request failed ({type(e).__name__})") from None
+    if not r.ok:
+        raise RuntimeError(f"HTTP {r.status_code}")
+    try:
+        return r.json()
+    except ValueError:
+        raise RuntimeError("response was not JSON") from None
+
+
+def adzuna(s, cfg):
+    app_id, app_key = os.environ.get("ADZUNA_APP_ID", "").strip(), os.environ.get("ADZUNA_APP_KEY", "").strip()
+    out = []
+    for q in APIS.get("queries", []):
+        d = _keyed_request(s, "GET", "https://api.adzuna.com/v1/api/jobs/us/search/1", timeout=40, params={
+            "app_id": app_id, "app_key": app_key, "what": q, "results_per_page": 50, "sort_by": "date",
+            "max_days_old": APIS.get("max_days_old", 30), "content-type": "application/json"})
+        for j in d.get("results", []):
+            out.append(_aggregated("adzuna", j.get("id"), j.get("title"), (j.get("company") or {}).get("display_name"),
+                                   (j.get("location") or {}).get("display_name"), parse_date(j.get("created")),
+                                   j.get("redirect_url"), strip_tags(j.get("description"))))
+        time.sleep(1.5)                     # free tier: stay well under 25 calls a minute
+    return out
+
+
+def jooble(s, cfg):
+    key = os.environ.get("JOOBLE_API_KEY", "").strip()
+    out = []
+    for q in APIS.get("queries", []):
+        d = _keyed_request(s, "POST", f"https://jooble.org/api/{key}", json={"keywords": q, "location": "USA", "page": "1"},
+                           headers={"Content-Type": "application/json"}, timeout=40)
+        for j in d.get("jobs", []):
+            out.append(_aggregated("jooble", str(j.get("id") or ""), j.get("title"), j.get("company"), j.get("location"),
+                                   parse_date(j.get("updated")), j.get("link"), strip_tags(j.get("snippet"))))
+        time.sleep(1)
+    return out
+
+
 ATS = {"greenhouse": greenhouse, "lever": lever, "ashby": ashby, "smartrecruiters": smartrecruiters}
 
 
@@ -203,12 +264,23 @@ def run(s) -> dict:
     prev = {j["id"]: j for j in (load_json(DATA / "jobs.json", {}) or {}).get("items", [])}
     tasks = [(f"{c['ats']}:{c['slug']}", c["name"], ATS[c["ats"]], c) for c in companies if c["ats"] in ATS]
     tasks += [(f"rss:{f['id']}", f["name"], madgex_rss, f) for f in feeds]
+    api_status = []
+    if os.environ.get("ADZUNA_APP_ID") and os.environ.get("ADZUNA_APP_KEY"):
+        tasks.append(("api:adzuna", "Adzuna job search", adzuna, {}))
+    else:
+        api_status.append({"id": "api:adzuna", "label": "Adzuna job search", "ok": False, "count": 0,
+                           "error": "not set up (add ADZUNA_APP_ID and ADZUNA_APP_KEY secrets)"})
+    if os.environ.get("JOOBLE_API_KEY"):
+        tasks.append(("api:jooble", "Jooble job search", jooble, {}))
+    else:
+        api_status.append({"id": "api:jooble", "label": "Jooble job search", "ok": False, "count": 0,
+                           "error": "not set up (add the JOOBLE_API_KEY secret)"})
     names = {f["id"]: f["name"] for f in feeds}
     for b in FIELD.get("postdoc_boards", []):        # extra searches on the academic boards for the user's field
         for q, trusted in (FIELD.get("postdoc_queries") or {}).items():
             f = {"id": b["id"], "url": f"{b['base']}?keywords={quote_plus(q)}", "pages": 2, "trusted": trusted}
             tasks.append((f"field:{b['id']}:{q}", f"{names.get(b['id'], b['id'])}: {q}", madgex_rss, f))
-    jobs, status = {}, []
+    jobs, status = {}, api_status
     with cf.ThreadPoolExecutor(max_workers=12) as ex:
         futs = {ex.submit(fn, s, arg): (sid, name, arg) for sid, name, fn, arg in tasks}
         for fu in cf.as_completed(futs):
@@ -229,6 +301,16 @@ def run(s) -> dict:
                         if old.get(flag) or j.get(flag):
                             j[flag] = True
                 jobs[j["id"]] = j
+
+    norm = lambda t: re.sub(r"[^a-z0-9]+", " ", (t or "").lower()).strip()
+    direct = {(norm(j["title"]), norm(j["employer"])) for j in jobs.values() if j["source"] not in ("adzuna", "jooble")}
+    seen_pairs = set()
+    for jid in [k for k, j in jobs.items() if j["source"] in ("adzuna", "jooble")]:
+        pair = (norm(jobs[jid]["title"]), norm(jobs[jid]["employer"]))
+        if pair in direct or pair in seen_pairs:
+            del jobs[jid]
+        else:
+            seen_pairs.add(pair)
 
     # academic boards only show their newest postings: keep earlier ones until they are 60 days old
     cutoff = (today() - dt.timedelta(days=ACADEMIC_KEEP_DAYS)).isoformat()

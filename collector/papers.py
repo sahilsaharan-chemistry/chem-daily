@@ -117,6 +117,7 @@ def _authors(entry) -> str:
     return truncate(s, 400)
 
 
+RSC_RE = re.compile(r"^10\.1039/(d(\d)[a-z]{2}\d{5}[a-z])$", re.I)
 PII_RE = re.compile(r"/(?:pii|fulltext)/(S[0-9X()\-]{15,25})", re.I)
 NATURE_RE = re.compile(r"^https://www\.nature\.com/articles/[\w.-]+$")
 OG_IMAGE_RE = re.compile(r'<meta[^>]+property="og:image"[^>]+content="(https://[^"]+)"', re.I)
@@ -129,9 +130,17 @@ def _derived_image(link: str, doi: str | None) -> str | None:
     if m and ("sciencedirect.com" in link or "cell.com" in link):      # Elsevier and Cell Press
         pii = re.sub(r"[()\-]", "", m.group(1)).upper()
         return f"https://ars.els-cdn.com/content/image/1-s2.0-{pii}-ga1.jpg"
-    # RSC graphical abstracts can't be used: pubs.rsc.org sends Cross-Origin-Resource-Policy: same-origin,
-    # so browsers refuse to show them on any other site.
     return None
+
+
+def _server_only_image(doi: str | None) -> str | None:
+    """RSC graphical abstracts: browsers may not show them on other sites (Cross-Origin-Resource-Policy), but the
+    daily run can download them and serve a local copy (see thumbs.py)."""
+    m = RSC_RE.match(doi or "")
+    if not m:
+        return None
+    return ("https://pubs.rsc.org/en/Image/Get?imageInfo.ImageType=GA&imageInfo.ImageIdentifier.ManuscriptID="
+            f"{m.group(1).upper()}&imageInfo.ImageIdentifier.Year={2020 + int(m.group(2))}")
 
 
 def _add_nature_images(s, items: list[dict]) -> int:
@@ -159,7 +168,7 @@ def _record(journal_id, title_html, authors, when, link, doi, abstract, img):
     if when and when > now_utc() + dt.timedelta(hours=12):   # future issue dates (ScienceDirect) aren't real dates
         when = None
     rec = {"id": short_hash(key, 12), "j": journal_id, "t": title_html, "a": authors, "d": iso(when),
-           "l": link, "doi": doi, "ab": abstract, "img": img}
+           "l": link, "doi": doi, "ab": abstract, "img": img, "gx": None if img else _server_only_image(doi)}
     return {k: v for k, v in rec.items() if v}
 
 

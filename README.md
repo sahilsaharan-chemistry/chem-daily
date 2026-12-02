@@ -19,12 +19,24 @@ A GitHub Action runs twice a day, collects the new items, commits them to `docs/
    The first run takes about 5–10 minutes.
 4. **Open your site:** `https://<your-github-username>.github.io/<repository-name>/`. Bookmark it. It updates itself from then on.
 
+## Optional: more jobs and internships from Adzuna and Jooble
+
+Adzuna and Jooble collect postings from thousands of company career sites, including large chemical, pharma and
+semiconductor companies whose own career sites can't be read automatically. Both have free developer keys.
+
+1. **Adzuna:** sign up at <https://developer.adzuna.com/>, create an app, and copy its **Application ID** and **Application Key**.
+2. **Jooble:** request a key at <https://jooble.org/api/about>.
+3. In the repository: **Settings → Secrets and variables → Actions → New repository secret**, and add
+   `ADZUNA_APP_ID`, `ADZUNA_APP_KEY` and `JOOBLE_API_KEY` (either service works on its own).
+4. Run **Actions → Daily update → Run workflow**. The searches used are in `sources/job_apis.json`.
+
 ## How it stays up to date
 
 - `.github/workflows/update.yml` runs at 05:23 and 17:23 UTC every day (GitHub may start scheduled runs a few minutes late).
 - Each run commits the new data, which also keeps the repository "active". GitHub pauses scheduled workflows in repositories with no activity for 60 days, and the daily commit prevents that.
 - If one journal or job board fails, the rest still update. The **Source status** link at the bottom of the site shows what worked.
 - Papers are filed by the day they first appeared, and the site keeps the last 45 days. Your browser remembers your last visit and marks what's new.
+- Graphical abstracts are copied once, shrunk to ~20 KB and served from the site (`docs/thumbs`, kept between runs in the Actions cache, not in git).
 
 ## Customizing
 
@@ -33,6 +45,7 @@ A GitHub Action runs twice a day, collects the new items, commits them to `docs/
 - `sources/job_feeds.json`: job-board RSS feeds.
 - `sources/my_field.json`: the terms that define "My field" and the extra academic-board searches.
 - `sources/fellowships.json`: the fellowship list (check eligibility and dates once a year).
+- `sources/job_apis.json`: the searches sent to Adzuna and Jooble.
 - Job relevance rules are the `INCLUDE`/`EXCLUDE` patterns at the top of `collector/jobs.py`.
 
 ## Running it on your own computer

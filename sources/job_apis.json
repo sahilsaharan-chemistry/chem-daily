@@ -1,0 +1,22 @@
+{
+ "about": "Searches sent to the Adzuna and Jooble job-search APIs (US postings). Each search costs one API call per run.",
+ "queries": [
+  "chemistry intern",
+  "PhD intern chemistry",
+  "chemical engineering intern",
+  "electrochemistry",
+  "electrochemist",
+  "battery scientist",
+  "fuel cell scientist",
+  "electrolyzer engineer",
+  "postdoctoral chemistry",
+  "postdoctoral electrochemistry",
+  "organometallic",
+  "inorganic chemist",
+  "catalysis scientist",
+  "synthetic chemist",
+  "analytical chemist",
+  "materials scientist"
+ ],
+ "max_days_old": 30
+}

@@ -41,7 +41,10 @@
     return `${Math.round(m / 1440)} days ago`;
   };
   // a picture the publisher won't serve: drop it and give the text the full card width
-  window.noPic = (img) => { const c = img.closest(".card"); if (c) c.classList.remove("has-img", "has-struct"); img.parentNode.remove(); };
+  window.noPic = (img) => {
+    if (img.dataset.alt) { const alt = img.dataset.alt; delete img.dataset.alt; img.src = alt; return; }   // local copy missing: try the publisher's
+    const c = img.closest(".card"); if (c) c.classList.remove("has-img", "has-struct"); img.parentNode.remove();
+  };
   const skeleton = (n = 4) => '<div class="skel"></div>'.repeat(n);
   const toast = (msg) => { const t = $("#toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove("show"), 1600); };
   const pill = (show) => (show ? '<span class="pill">New</span>' : "");
@@ -79,7 +82,8 @@
   };
   const DISC_ORDER = ["General", "Organic", "Medicinal & Drug Discovery", "Chemical Biology", "Inorganic & Catalysis", "Physical & Analytical", "Materials & Polymers", "Preprints"];
   const EXCL_KEY = "chemdaily.excluded.v1", SEEN_KEY = "chemdaily.lastSeenDay";
-  const P = { journals: [], jmap: {}, days: [], loaded: [], excluded: new Set(store.get(EXCL_KEY, [])), prevSeen: store.get(SEEN_KEY, null), started: false, limit: {} };
+  const P = { journals: [], jmap: {}, days: [], loaded: [], excluded: new Set(store.get(EXCL_KEY, [])), prevSeen: store.get(SEEN_KEY, null), started: false, limit: {},
+    sort: store.get("chemdaily.sort", "pictures") };
   let journalsReady = null;
   const loadJournals = () => (journalsReady ||= getJSON("journals.json").then((js) => { P.journals = js; js.forEach((j) => (P.jmap[j.id] = j)); return js; }));
 
@@ -93,14 +97,16 @@
     const key = "paper:" + it.id;
     REG.set(key, { type: "paper", item: it });
     const link = okUrl(it.l) || (it.doi ? "https://doi.org/" + it.doi : "");
-    const img = okUrl(it.img);
+    const local = typeof it.th === "string" && /^thumbs\/[\w-]+\.webp$/.test(it.th) ? it.th : "";
+    const remote = okUrl(it.img);
+    const img = local || remote;
     return `<article class="card${img ? " has-img" : ""}" style="--jc:var(${DISC[j.discipline] || "--accent"})">
       <div class="meta"><span class="jr" title="${esc(j.name)}">${esc(j.abbr)}</span><span>${esc(fmtDate(it.d))}</span></div>
       <h3><a href="${esc(link)}" target="_blank" rel="noopener">${inline(it.t)}</a></h3>
       ${it.a ? `<div class="who">${esc(shortAuthors(it.a))}</div>` : ""}
       ${it.ab ? `<div class="ab" data-ab title="Click to expand">${esc(it.ab)}</div>` : ""}
       <div class="acts"><a href="${esc(link)}" target="_blank" rel="noopener">Read article ↗</a>${star(key)}</div>
-      ${img ? `<div class="side"><img class="thumb" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="${esc(img)}" alt="Graphical abstract" title="Click to enlarge" onerror="noPic(this)"></div>` : ""}
+      ${img ? `<div class="side"><img class="thumb" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="${esc(img)}"${local && remote ? ` data-alt="${esc(remote)}"` : ""} data-full="${esc(remote || local)}" alt="Graphical abstract" title="Click to enlarge" onerror="noPic(this)"></div>` : ""}
     </article>`;
   }
   const paperText = (it) => (it._t ||= `${plain(it.t)} ${it.a || ""} ${it.ab || ""} ${(P.jmap[it.j] || {}).name || ""} ${(P.jmap[it.j] || {}).abbr || ""} ${it.doi || ""}`.toLowerCase());
@@ -135,7 +141,8 @@
     for (const day of P.loaded) {
       const isNew = isNewDay(day.date);
       if (newOnly && !isNew) continue;
-      const items = day.items.filter((it) => !P.excluded.has(it.j) && (!ws.length || hit(paperText(it), ws)));
+      let items = day.items.filter((it) => !P.excluded.has(it.j) && (!ws.length || hit(paperText(it), ws)));
+      if (P.sort === "pictures") items = items.filter((it) => it.th || it.img).concat(items.filter((it) => !(it.th || it.img)));
       if (isNew) fresh += items.length;
       if (!items.length) continue;
       total += items.length;
@@ -422,7 +429,7 @@
     if (t.classList.contains("thumb")) {
       const z = document.createElement("div");
       z.className = "zoom";
-      z.innerHTML = `<img src="${esc(t.currentSrc || t.src)}" alt="Graphical abstract" referrerpolicy="no-referrer">`;
+      z.innerHTML = `<img src="${esc(t.dataset.full || t.currentSrc || t.src)}" alt="Graphical abstract" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='${esc(t.currentSrc || t.src)}'">`;
       z.addEventListener("click", () => z.remove());
       document.body.appendChild(z);
       return;
@@ -450,6 +457,8 @@
   });
   $("#pSearch").addEventListener("input", debounce(renderPapers));
   $("#pNewOnly").addEventListener("change", renderPapers);
+  $("#pSort").value = P.sort;
+  $("#pSort").addEventListener("change", () => { P.sort = $("#pSort").value; store.set("chemdaily.sort", P.sort); renderPapers(); });
   $("#pMore").addEventListener("click", () => loadMoreDays(3));
   $("#dSearch").addEventListener("input", debounce(renderDrugs));
   $("#dCandOnly").addEventListener("change", renderDrugs);
