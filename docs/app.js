@@ -83,7 +83,8 @@
   const DISC_ORDER = ["General", "Organic", "Medicinal & Drug Discovery", "Chemical Biology", "Inorganic & Catalysis", "Physical & Analytical", "Materials & Polymers", "Preprints"];
   const EXCL_KEY = "chemdaily.excluded.v1", SEEN_KEY = "chemdaily.lastSeenDay";
   const P = { journals: [], jmap: {}, days: [], loaded: [], excluded: new Set(store.get(EXCL_KEY, [])), prevSeen: store.get(SEEN_KEY, null), started: false, limit: {},
-    sort: store.get("chemdaily.sort", "pictures") };
+    sort: store.get("chemdaily.sort", "pictures"),
+    mode: store.get("chemdaily.pmode", "all"), tag: store.get("chemdaily.ptag", ""), field: null, fieldShown: 7 };
   let journalsReady = null;
   const loadJournals = () => (journalsReady ||= getJSON("journals.json").then((js) => { P.journals = js; js.forEach((j) => (P.jmap[j.id] = j)); return js; }));
 
@@ -121,11 +122,27 @@
       P.days = idx.days || [];
       buildJournalPanel();
       await loadMoreDays(3);
+      if (P.mode === "field") await loadField();
       if (P.days[0]) store.set(SEEN_KEY, P.days[0].date);
     } catch (e) {
       $("#pList").innerHTML = `<div class="empty">Could not load papers (${esc(e.message)}). The first daily update may not have run yet.</div>`;
     }
   }
+  async function loadField() {
+    if (!P.field) {
+      $("#pList").innerHTML = skeleton();
+      try { P.field = await getJSON("papers/field.json"); }
+      catch (e) { $("#pList").innerHTML = `<div class="empty">Could not load these papers (${esc(e.message)}).</div>`; return; }
+    }
+    renderPapers();
+  }
+  metaReady.then((m) => {
+    const f = m && m.sections && m.sections.field;
+    if (!f) return;
+    $("#pFieldCount").textContent = f.total ? f.total.toLocaleString() : "";
+    $("#pCountElectro").textContent = f.counts && f.counts.electro ? f.counts.electro.toLocaleString() : "";
+    $("#pCountOrganomet").textContent = f.counts && f.counts.organomet ? f.counts.organomet.toLocaleString() : "";
+  });
   async function loadMoreDays(n) {
     const next = P.days.slice(P.loaded.length, P.loaded.length + n);
     $("#pMore").disabled = true;
@@ -138,10 +155,13 @@
   function renderPapers() {
     const ws = words($("#pSearch").value), newOnly = $("#pNewOnly").checked;
     let html = "", total = 0, fresh = 0;
-    for (const day of P.loaded) {
+    const fieldMode = P.mode === "field";
+    const source = fieldMode ? ((P.field && P.field.days) || []).slice(0, P.fieldShown) : P.loaded;
+    for (const day of source) {
       const isNew = isNewDay(day.date);
       if (newOnly && !isNew) continue;
-      let items = day.items.filter((it) => !P.excluded.has(it.j) && (!ws.length || hit(paperText(it), ws)));
+      let items = day.items.filter((it) => !P.excluded.has(it.j) && (!fieldMode || !P.tag || (it.tags || []).includes(P.tag)) &&
+        (!ws.length || hit(paperText(it), ws)));
       if (P.sort === "pictures") items = items.filter((it) => it.th || it.img).concat(items.filter((it) => !(it.th || it.img)));
       if (isNew) fresh += items.length;
       if (!items.length) continue;
@@ -155,6 +175,17 @@
       html = `<div class="empty">${ws.length ? "No papers match your search in the days loaded so far. Try “Show earlier days”." : newOnly ? "Nothing new since your last visit yet. Check back after the next update." : "No papers for the selected journals."}</div>`;
     }
     $("#pList").innerHTML = html;
+    document.querySelectorAll("[data-pmode]").forEach((b) => b.classList.toggle("on", b.dataset.pmode === P.mode));
+    document.querySelectorAll("[data-ptag]").forEach((b) => b.classList.toggle("on", b.dataset.ptag === P.tag));
+    $("#pFieldTags").hidden = !fieldMode;
+    $("#pMore").hidden = fieldMode ? !P.field || P.fieldShown >= P.field.days.length : P.loaded.length >= P.days.length;
+    if (fieldMode) {
+      $("#pBanner").innerHTML = P.field ? `<p class="note">${P.field.total.toLocaleString()} papers from the last 45 days whose title or abstract is about ` +
+        `electrochemistry (electrocatalysis, CO₂/H₂/O₂ electrochemistry, voltammetry, batteries…) or organometallic chemistry ` +
+        `(metal complexes and hydrides, pincer and Cp* ligands, metal-catalyzed reactions…). <i>Organometallics</i>, <i>ChemElectroChem</i> ` +
+        `and <i>Batteries &amp; Supercaps</i> are included in full.</p>` : "";
+      return;
+    }
     $("#pBanner").innerHTML = P.prevSeen && fresh && !ws.length && !newOnly
       ? `<div class="banner"><b>${fresh.toLocaleString()}</b> new paper${fresh === 1 ? "" : "s"} since your last visit.</div>` : "";
   }
@@ -444,6 +475,10 @@
       setExcluded(P.journals.filter((j) => g === "*" || j.discipline === g).map((j) => j.id), ga.dataset.gnone !== undefined);
       return;
     }
+    const pm = t.closest("[data-pmode]");
+    if (pm) { P.mode = pm.dataset.pmode; store.set("chemdaily.pmode", P.mode); if (P.mode === "field") loadField(); else renderPapers(); return; }
+    const pt = t.closest("[data-ptag]");
+    if (pt) { P.tag = pt.dataset.ptag; store.set("chemdaily.ptag", P.tag); renderPapers(); return; }
     const isub = t.closest("[data-isub]");
     if (isub) { I.sub = isub.dataset.isub; I.limit = 80; renderIntern(); return; }
     const fsub = t.closest("[data-fsub]");
@@ -459,7 +494,9 @@
   $("#pNewOnly").addEventListener("change", renderPapers);
   $("#pSort").value = P.sort;
   $("#pSort").addEventListener("change", () => { P.sort = $("#pSort").value; store.set("chemdaily.sort", P.sort); renderPapers(); });
-  $("#pMore").addEventListener("click", () => loadMoreDays(3));
+  $("#pMore").addEventListener("click", () => {
+    if (P.mode === "field") { P.fieldShown += 7; renderPapers(); } else loadMoreDays(3);
+  });
   $("#dSearch").addEventListener("input", debounce(renderDrugs));
   $("#dCandOnly").addEventListener("change", renderDrugs);
   $("#dPhase").addEventListener("change", renderDrugs);

@@ -32,6 +32,17 @@
 <main id="main">
   <section id="view-papers" class="view" hidden>
     <div class="bar">
+      <div class="seg" role="tablist">
+        <button type="button" data-pmode="all" class="on">All papers</button>
+        <button type="button" data-pmode="field">Organometallics &amp; electrochemistry <b id="pFieldCount"></b></button>
+      </div>
+      <div class="seg" id="pFieldTags" role="tablist" hidden>
+        <button type="button" data-ptag="" class="on">Both</button>
+        <button type="button" data-ptag="electro">Electrochemistry <b id="pCountElectro"></b></button>
+        <button type="button" data-ptag="organomet">Organometallics <b id="pCountOrganomet"></b></button>
+      </div>
+    </div>
+    <div class="bar">
       <input type="search" id="pSearch" placeholder="Search papers, authors, journals…" aria-label="Search papers">
       <button type="button" class="btn" id="pJournalsBtn" aria-expanded="false">Journals <span id="pJournalCount"></span></button>
       <select id="pSort" aria-label="Order"><option value="pictures">Pictures first</option><option value="newest">Newest first</option></select>

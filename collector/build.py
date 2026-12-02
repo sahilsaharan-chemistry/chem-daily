@@ -5,10 +5,11 @@ import logging
 import sys
 import time
 
-from . import drugs, jobs, papers, thumbs
+from . import drugs, field_papers, jobs, papers, thumbs
 from .common import DATA, SOURCES, Fetcher, load_json, now_utc, save_json
 
-SECTIONS = {"papers": papers.run, "thumbs": thumbs.run, "drugs": drugs.run, "jobs": jobs.run}   # thumbs after papers
+SECTIONS = {"papers": papers.run, "thumbs": thumbs.run, "field": field_papers.run,   # thumbs, field after papers
+            "drugs": drugs.run, "jobs": jobs.run}
 
 
 def main(argv: list[str]) -> int:
