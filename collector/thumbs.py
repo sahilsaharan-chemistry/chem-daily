@@ -11,7 +11,9 @@ import concurrent.futures as cf
 import io
 from pathlib import Path
 
-from .common import DATA, DOCS, load_json, log, save_json
+import datetime as dt
+
+from .common import DATA, DOCS, STATE, load_json, log, save_json, today
 from .papers import _server_only_image
 
 THUMBS = DOCS / "thumbs"
@@ -52,7 +54,10 @@ def run(s) -> dict:
             src = it.get("img") or it.get("gx") or _server_only_image(it.get("doi"))
             if src:
                 wanted[it["id"]] = src
-    todo = [(pid, src) for pid, src in wanted.items() if not (THUMBS / f"{pid}.webp").exists()][:PER_RUN]
+    failed = load_json(STATE / "thumbs_failed.json", {}) or {}          # paper id -> date a download last failed
+    retry_after = (today() - dt.timedelta(days=7)).isoformat()
+    todo = [(pid, src) for pid, src in wanted.items()
+            if not (THUMBS / f"{pid}.webp").exists() and failed.get(pid, "") < retry_after][:PER_RUN]
 
     def one(job):
         pid, src = job
@@ -63,7 +68,15 @@ def run(s) -> dict:
             return None
 
     with cf.ThreadPoolExecutor(max_workers=8) as ex:
-        made = sum(1 for x in ex.map(one, todo) if x)
+        results = list(ex.map(one, todo))
+    made = sum(1 for x in results if x)
+    t = today().isoformat()
+    for (pid, _), ok in zip(todo, results):                             # don't hammer sources that refuse (e.g. RSC)
+        if ok:
+            failed.pop(pid, None)
+        else:
+            failed[pid] = t
+    save_json(STATE / "thumbs_failed.json", {k: v for k, v in failed.items() if k in wanted}, compact=False)
 
     have = {p.stem for p in THUMBS.glob("*.webp")}
     for p in THUMBS.glob("*.webp"):                              # drop pictures of papers no longer on the site
