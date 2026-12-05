@@ -90,12 +90,12 @@
     {
      "id": "advfunmat",
      "ok": true,
-     "count": 759
+     "count": 758
     },
     {
      "id": "advhealthmat",
      "ok": true,
-     "count": 182
+     "count": 88
     },
     {
      "id": "advintellsys",
@@ -105,7 +105,7 @@
     {
      "id": "advmat",
      "ok": true,
-     "count": 131
+     "count": 189
     },
     {
      "id": "advmatinter",
@@ -125,12 +125,12 @@
     {
      "id": "advoptmat",
      "ok": true,
-     "count": 163
+     "count": 87
     },
     {
      "id": "advphotonres",
      "ok": true,
-     "count": 8
+     "count": 12
     },
     {
      "id": "advphysres",
@@ -150,7 +150,7 @@
     {
      "id": "advsustsys",
      "ok": true,
-     "count": 11
+     "count": 17
     },
     {
      "id": "advsynthcatal",
@@ -180,7 +180,7 @@
     {
      "id": "batteries-supercaps",
      "ok": true,
-     "count": 20
+     "count": 21
     },
     {
      "id": "biochemistry",
@@ -200,12 +200,12 @@
     {
      "id": "biomaterials",
      "ok": true,
-     "count": 75
+     "count": 83
     },
     {
      "id": "biorxiv",
      "ok": true,
-     "count": 44
+     "count": 45
     },
     {
      "id": "casianj",
@@ -215,12 +215,12 @@
     {
      "id": "ccr",
      "ok": true,
-     "count": 42
+     "count": 46
     },
     {
      "id": "ccschem",
      "ok": true,
-     "count": 95
+     "count": 97
     },
     {
      "id": "cellchembio",
@@ -240,7 +240,7 @@
     {
      "id": "chembiochem",
      "ok": true,
-     "count": 10
+     "count": 12
     },
     {
      "id": "chemcatalysis",
@@ -250,7 +250,7 @@
     {
      "id": "chemcatchem",
      "ok": true,
-     "count": 19
+     "count": 20
     },
     {
      "id": "chemelectrochem",
@@ -260,7 +260,7 @@
     {
      "id": "chemeurj",
      "ok": true,
-     "count": 119
+     "count": 110
     },
     {
      "id": "chemistryeurope",
@@ -275,7 +275,7 @@
     {
      "id": "chemistryselect",
      "ok": true,
-     "count": 120
+     "count": 140
     },
     {
      "id": "chemmater",
@@ -335,7 +335,7 @@
     {
      "id": "ejmedchem",
      "ok": true,
-     "count": 64
+     "count": 67
     },
     {
      "id": "est",
@@ -380,7 +380,7 @@
     {
      "id": "jcontrolrel",
      "ok": true,
-     "count": 67
+     "count": 68
     },
     {
      "id": "jctcce",
@@ -555,7 +555,7 @@
     {
      "id": "rsc-cc",
      "ok": true,
-     "count": 108
+     "count": 109
     },
     {
      "id": "rsc-cs",
@@ -565,7 +565,7 @@
     {
      "id": "rsc-cy",
      "ok": true,
-     "count": 35
+     "count": 36
     },
     {
      "id": "rsc-dd",
@@ -575,7 +575,7 @@
     {
      "id": "rsc-dt",
      "ok": true,
-     "count": 49
+     "count": 50
     },
     {
      "id": "rsc-gc",
@@ -600,7 +600,7 @@
     {
      "id": "rsc-ob",
      "ok": true,
-     "count": 31
+     "count": 32
     },
     {
      "id": "rsc-pc",
@@ -610,12 +610,12 @@
     {
      "id": "rsc-qo",
      "ok": true,
-     "count": 33
+     "count": 34
     },
     {
      "id": "rsc-sc",
      "ok": true,
-     "count": 61
+     "count": 62
     },
     {
      "id": "sciadv",
@@ -630,7 +630,7 @@
     {
      "id": "small",
      "ok": true,
-     "count": 149
+     "count": 237
     },
     {
      "id": "smallmethods",
@@ -640,7 +640,7 @@
     {
      "id": "smallsci",
      "ok": true,
-     "count": 4
+     "count": 6
     },
     {
      "id": "smallstruct",
@@ -675,7 +675,7 @@
     {
      "id": "tetrahedron",
      "ok": true,
-     "count": 57
+     "count": 58
     },
     {
      "id": "trechem",
@@ -683,11 +683,11 @@
      "count": 14
     }
    ],
-   "fetched": 5084,
-   "new": 241,
+   "fetched": 5112,
+   "new": 328,
    "ok": true,
-   "updatedAt": "2026-12-05T06:19:45+00:00",
-   "seconds": 52.2
+   "updatedAt": "2026-12-05T18:08:54+00:00",
+   "seconds": 43.2
   },
   "drugs": {
    "sources": [
@@ -705,7 +705,7 @@
     }
    ],
    "ok": true,
-   "updatedAt": "2026-12-05T06:19:58+00:00",
+   "updatedAt": "2026-12-05T18:09:08+00:00",
    "seconds": 1.3
   },
   "jobs": {
@@ -914,7 +914,7 @@
      "id": "field:chronicle:electrochemistry",
      "label": "The Chronicle of Higher Education: electrochemistry",
      "ok": true,
-     "count": 21
+     "count": 20
     },
     {
      "id": "field:chronicle:hydrogen",
@@ -1058,7 +1058,7 @@
      "id": "greenhouse:alnylampharmaceuticals",
      "label": "Alnylam Pharmaceuticals",
      "ok": true,
-     "count": 13
+     "count": 14
     },
     {
      "id": "greenhouse:altoslabs",
@@ -1130,7 +1130,7 @@
      "id": "greenhouse:bridgebio",
      "label": "BridgeBio",
      "ok": true,
-     "count": 6
+     "count": 7
     },
     {
      "id": "greenhouse:calicolabs",
@@ -1688,7 +1688,7 @@
      "id": "smartrecruiters:BoschGroup",
      "label": "Bosch",
      "ok": true,
-     "count": 52
+     "count": 51
     },
     {
      "id": "smartrecruiters:Celanese",
@@ -1715,32 +1715,32 @@
      "count": 3
     }
    ],
-   "count": 1986,
+   "count": 1987,
    "field": 110,
    "ok": true,
-   "updatedAt": "2026-12-05T06:20:13+00:00",
-   "seconds": 15.4
+   "updatedAt": "2026-12-05T18:09:18+00:00",
+   "seconds": 9.6
   },
   "thumbs": {
-   "new": 149,
-   "tried": 187,
-   "total": 4969,
+   "new": 14,
+   "tried": 326,
+   "total": 4983,
    "sources": [],
    "ok": true,
-   "updatedAt": "2026-12-05T06:19:47+00:00",
-   "seconds": 2.0
+   "updatedAt": "2026-12-05T18:08:56+00:00",
+   "seconds": 2.1
   },
   "field": {
-   "total": 1583,
+   "total": 1657,
    "counts": {
-    "electro": 1371,
-    "organomet": 228
+    "electro": 1437,
+    "organomet": 237
    },
    "sources": [],
    "ok": true,
-   "updatedAt": "2026-12-05T06:19:57+00:00",
-   "seconds": 10.2
+   "updatedAt": "2026-12-05T18:09:07+00:00",
+   "seconds": 10.7
   }
  },
- "generatedAt": "2026-12-05T06:20:13+00:00"
+ "generatedAt": "2026-12-05T18:09:18+00:00"
 }
