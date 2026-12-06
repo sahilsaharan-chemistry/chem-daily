@@ -90,7 +90,7 @@
     {
      "id": "advfunmat",
      "ok": true,
-     "count": 758
+     "count": 134
     },
     {
      "id": "advhealthmat",
@@ -155,7 +155,7 @@
     {
      "id": "advsynthcatal",
      "ok": true,
-     "count": 12
+     "count": 17
     },
     {
      "id": "advtherap",
@@ -210,12 +210,12 @@
     {
      "id": "casianj",
      "ok": true,
-     "count": 5
+     "count": 15
     },
     {
      "id": "ccr",
      "ok": true,
-     "count": 46
+     "count": 48
     },
     {
      "id": "ccschem",
@@ -335,7 +335,7 @@
     {
      "id": "ejmedchem",
      "ok": true,
-     "count": 67
+     "count": 69
     },
     {
      "id": "est",
@@ -380,7 +380,7 @@
     {
      "id": "jcontrolrel",
      "ok": true,
-     "count": 68
+     "count": 75
     },
     {
      "id": "jctcce",
@@ -670,12 +670,12 @@
     {
      "id": "tetlett",
      "ok": true,
-     "count": 33
+     "count": 34
     },
     {
      "id": "tetrahedron",
      "ok": true,
-     "count": 58
+     "count": 60
     },
     {
      "id": "trechem",
@@ -683,11 +683,11 @@
      "count": 14
     }
    ],
-   "fetched": 4986,
-   "new": 65,
+   "fetched": 4391,
+   "new": 149,
    "ok": true,
-   "updatedAt": "2026-12-06T06:18:27+00:00",
-   "seconds": 42.4
+   "updatedAt": "2026-12-06T18:08:31+00:00",
+   "seconds": 29.7
   },
   "drugs": {
    "sources": [
@@ -705,8 +705,8 @@
     }
    ],
    "ok": true,
-   "updatedAt": "2026-12-06T06:18:36+00:00",
-   "seconds": 1.2
+   "updatedAt": "2026-12-06T18:08:45+00:00",
+   "seconds": 1.4
   },
   "jobs": {
    "sources": [
@@ -1310,7 +1310,7 @@
      "id": "greenhouse:lucidmotors",
      "label": "Lucid Motors",
      "ok": true,
-     "count": 13
+     "count": 14
     },
     {
      "id": "greenhouse:magnetbiomedicine",
@@ -1706,7 +1706,7 @@
      "id": "smartrecruiters:Eurofins",
      "label": "Eurofins",
      "ok": true,
-     "count": 450
+     "count": 451
     },
     {
      "id": "smartrecruiters:Lonza",
@@ -1715,32 +1715,32 @@
      "count": 3
     }
    ],
-   "count": 1981,
+   "count": 1983,
    "field": 109,
    "ok": true,
-   "updatedAt": "2026-12-06T06:18:46+00:00",
-   "seconds": 10.1
+   "updatedAt": "2026-12-06T18:08:55+00:00",
+   "seconds": 10.3
   },
   "thumbs": {
-   "new": 49,
-   "tried": 53,
-   "total": 5032,
+   "new": 13,
+   "tried": 145,
+   "total": 5045,
    "sources": [],
    "ok": true,
-   "updatedAt": "2026-12-06T06:18:27+00:00",
-   "seconds": 0.8
+   "updatedAt": "2026-12-06T18:08:32+00:00",
+   "seconds": 0.9
   },
   "field": {
-   "total": 1666,
+   "total": 1700,
    "counts": {
-    "electro": 1445,
-    "organomet": 238
+    "electro": 1476,
+    "organomet": 241
    },
    "sources": [],
    "ok": true,
-   "updatedAt": "2026-12-06T06:18:35+00:00",
-   "seconds": 7.5
+   "updatedAt": "2026-12-06T18:08:43+00:00",
+   "seconds": 10.9
   }
  },
- "generatedAt": "2026-12-06T06:18:46+00:00"
+ "generatedAt": "2026-12-06T18:08:55+00:00"
 }
