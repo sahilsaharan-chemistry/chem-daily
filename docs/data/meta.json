@@ -170,7 +170,7 @@
     {
      "id": "analchem",
      "ok": true,
-     "count": 13
+     "count": 7
     },
     {
      "id": "anie",
@@ -195,7 +195,7 @@
     {
      "id": "biomacromolecules",
      "ok": true,
-     "count": 6
+     "count": 3
     },
     {
      "id": "biomaterials",
@@ -205,7 +205,7 @@
     {
      "id": "biorxiv",
      "ok": true,
-     "count": 80
+     "count": 37
     },
     {
      "id": "casianj",
@@ -215,7 +215,7 @@
     {
      "id": "ccr",
      "ok": true,
-     "count": 31
+     "count": 39
     },
     {
      "id": "ccschem",
@@ -280,7 +280,7 @@
     {
      "id": "chemmater",
      "ok": true,
-     "count": 4
+     "count": 2
     },
     {
      "id": "chemmedchem",
@@ -370,7 +370,7 @@
     {
      "id": "jacsau",
      "ok": true,
-     "count": 3
+     "count": 2
     },
     {
      "id": "jcim",
@@ -390,7 +390,7 @@
     {
      "id": "jmedchem",
      "ok": true,
-     "count": 7
+     "count": 4
     },
     {
      "id": "jnp",
@@ -440,7 +440,7 @@
     {
      "id": "metallomics",
      "ok": true,
-     "count": 4
+     "count": 2
     },
     {
      "id": "nanolett",
@@ -615,7 +615,7 @@
     {
      "id": "rsc-sc",
      "ok": true,
-     "count": 60
+     "count": 61
     },
     {
      "id": "sciadv",
@@ -683,11 +683,11 @@
      "count": 3
     }
    ],
-   "fetched": 4969,
-   "new": 144,
+   "fetched": 4918,
+   "new": 26,
    "ok": true,
-   "updatedAt": "2026-12-12T18:21:52+00:00",
-   "seconds": 130.4
+   "updatedAt": "2026-12-13T07:22:56+00:00",
+   "seconds": 27.6
   },
   "drugs": {
    "sources": [
@@ -695,18 +695,18 @@
      "id": "approvals",
      "label": "FDA novel approvals",
      "ok": true,
-     "count": 63
+     "count": 60
     },
     {
      "id": "trials",
      "label": "ClinicalTrials.gov new industry trials",
      "ok": true,
-     "count": 551
+     "count": 534
     }
    ],
    "ok": true,
-   "updatedAt": "2026-12-12T18:22:05+00:00",
-   "seconds": 1.0
+   "updatedAt": "2026-12-13T07:23:08+00:00",
+   "seconds": 1.2
   },
   "jobs": {
    "sources": [
@@ -902,7 +902,7 @@
      "id": "field:chronicle:catalysis",
      "label": "The Chronicle of Higher Education: catalysis",
      "ok": true,
-     "count": 29
+     "count": 27
     },
     {
      "id": "field:chronicle:electrocatalysis",
@@ -944,7 +944,7 @@
      "id": "field:naturecareers:battery",
      "label": "Nature Careers: battery",
      "ok": true,
-     "count": 20
+     "count": 19
     },
     {
      "id": "field:naturecareers:catalysis",
@@ -1707,7 +1707,7 @@
      "id": "smartrecruiters:Eurofins",
      "label": "Eurofins",
      "ok": true,
-     "count": 465
+     "count": 466
     },
     {
      "id": "smartrecruiters:Lonza",
@@ -1716,32 +1716,32 @@
      "count": 3
     }
    ],
-   "count": 2074,
+   "count": 2072,
    "field": 106,
    "ok": true,
-   "updatedAt": "2026-12-12T18:22:14+00:00",
-   "seconds": 8.8
+   "updatedAt": "2026-12-13T07:23:22+00:00",
+   "seconds": 14.6
   },
   "thumbs": {
-   "new": 134,
-   "tried": 137,
-   "total": 6286,
+   "new": 21,
+   "tried": 375,
+   "total": 6307,
    "sources": [],
    "ok": true,
-   "updatedAt": "2026-12-12T18:21:54+00:00",
-   "seconds": 2.0
+   "updatedAt": "2026-12-13T07:22:58+00:00",
+   "seconds": 2.2
   },
   "field": {
-   "total": 2307,
+   "total": 2310,
    "counts": {
-    "electro": 1955,
-    "organomet": 376
+    "electro": 1957,
+    "organomet": 377
    },
    "sources": [],
    "ok": true,
-   "updatedAt": "2026-12-12T18:22:04+00:00",
-   "seconds": 9.7
+   "updatedAt": "2026-12-13T07:23:06+00:00",
+   "seconds": 8.2
   }
  },
- "generatedAt": "2026-12-12T18:22:14+00:00"
+ "generatedAt": "2026-12-13T07:23:22+00:00"
 }
