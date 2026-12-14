@@ -55,7 +55,7 @@
     {
      "id": "acsnano",
      "ok": true,
-     "count": 11
+     "count": 2
     },
     {
      "id": "acsorginorgau",
@@ -170,7 +170,7 @@
     {
      "id": "analchem",
      "ok": true,
-     "count": 7
+     "count": 5
     },
     {
      "id": "anie",
@@ -205,7 +205,7 @@
     {
      "id": "biorxiv",
      "ok": true,
-     "count": 55
+     "count": 26
     },
     {
      "id": "casianj",
@@ -215,7 +215,7 @@
     {
      "id": "ccr",
      "ok": true,
-     "count": 39
+     "count": 44
     },
     {
      "id": "ccschem",
@@ -230,7 +230,7 @@
     {
      "id": "cgd",
      "ok": true,
-     "count": 3
+     "count": 2
     },
     {
      "id": "chem",
@@ -340,7 +340,7 @@
     {
      "id": "est",
      "ok": true,
-     "count": 18
+     "count": 3
     },
     {
      "id": "eurjic",
@@ -365,7 +365,7 @@
     {
      "id": "jacs",
      "ok": true,
-     "count": 23
+     "count": 4
     },
     {
      "id": "jacsau",
@@ -375,7 +375,7 @@
     {
      "id": "jcim",
      "ok": true,
-     "count": 5
+     "count": 3
     },
     {
      "id": "jcontrolrel",
@@ -410,7 +410,7 @@
     {
      "id": "jpcafh",
      "ok": true,
-     "count": 5
+     "count": 2
     },
     {
      "id": "jpcbfk",
@@ -420,7 +420,7 @@
     {
      "id": "jpccck",
      "ok": true,
-     "count": 6
+     "count": 3
     },
     {
      "id": "jpclett",
@@ -605,7 +605,7 @@
     {
      "id": "rsc-pc",
      "ok": true,
-     "count": 10
+     "count": 9
     },
     {
      "id": "rsc-qo",
@@ -683,11 +683,11 @@
      "count": 3
     }
    ],
-   "fetched": 4942,
-   "new": 70,
+   "fetched": 4863,
+   "new": 77,
    "ok": true,
-   "updatedAt": "2026-12-13T18:19:52+00:00",
-   "seconds": 48.1
+   "updatedAt": "2026-12-14T07:25:01+00:00",
+   "seconds": 76.1
   },
   "drugs": {
    "sources": [
@@ -701,12 +701,12 @@
      "id": "trials",
      "label": "ClinicalTrials.gov new industry trials",
      "ok": true,
-     "count": 534
+     "count": 509
     }
    ],
    "ok": true,
-   "updatedAt": "2026-12-13T18:20:09+00:00",
-   "seconds": 1.2
+   "updatedAt": "2026-12-14T07:25:15+00:00",
+   "seconds": 1.4
   },
   "jobs": {
    "sources": [
@@ -1034,7 +1034,7 @@
      "id": "field:sciencecareers:postdoctoral chemistry",
      "label": "Science Careers: postdoctoral chemistry",
      "ok": true,
-     "count": 40
+     "count": 39
     },
     {
      "id": "greenhouse:abcellera",
@@ -1305,13 +1305,13 @@
      "id": "greenhouse:lilasciences",
      "label": "Lila Sciences",
      "ok": true,
-     "count": 22
+     "count": 21
     },
     {
      "id": "greenhouse:lucidmotors",
      "label": "Lucid Motors",
      "ok": true,
-     "count": 17
+     "count": 16
     },
     {
      "id": "greenhouse:magnetbiomedicine",
@@ -1425,7 +1425,7 @@
      "id": "greenhouse:recursionpharmaceuticals",
      "label": "Recursion",
      "ok": true,
-     "count": 5
+     "count": 7
     },
     {
      "id": "greenhouse:redwoodmaterials",
@@ -1502,8 +1502,9 @@
     {
      "id": "greenhouse:spacex",
      "label": "SpaceX",
-     "ok": true,
-     "count": 72
+     "ok": false,
+     "count": 72,
+     "error": "response larger than 40000000 bytes"
     },
     {
      "id": "greenhouse:stoketherapeutics",
@@ -1581,7 +1582,7 @@
      "id": "greenhouse:xairatherapeutics",
      "label": "Xaira Therapeutics",
      "ok": true,
-     "count": 9
+     "count": 8
     },
     {
      "id": "lever:atrium-therapeutics",
@@ -1677,19 +1678,19 @@
      "id": "rss:sciencecareers",
      "label": "Science Careers",
      "ok": true,
-     "count": 78
+     "count": 75
     },
     {
      "id": "smartrecruiters:AbbVie",
      "label": "AbbVie",
      "ok": true,
-     "count": 208
+     "count": 209
     },
     {
      "id": "smartrecruiters:BoschGroup",
      "label": "Bosch",
      "ok": true,
-     "count": 55
+     "count": 54
     },
     {
      "id": "smartrecruiters:Celanese",
@@ -1716,32 +1717,32 @@
      "count": 3
     }
    ],
-   "count": 2073,
+   "count": 2068,
    "field": 106,
    "ok": true,
-   "updatedAt": "2026-12-13T18:21:22+00:00",
-   "seconds": 72.2
+   "updatedAt": "2026-12-14T07:26:28+00:00",
+   "seconds": 73.8
   },
   "thumbs": {
-   "new": 5,
-   "tried": 49,
-   "total": 6312,
+   "new": 21,
+   "tried": 158,
+   "total": 6333,
    "sources": [],
    "ok": true,
-   "updatedAt": "2026-12-13T18:19:53+00:00",
-   "seconds": 0.8
+   "updatedAt": "2026-12-14T07:25:02+00:00",
+   "seconds": 1.0
   },
   "field": {
-   "total": 2318,
+   "total": 2329,
    "counts": {
-    "electro": 1964,
-    "organomet": 379
+    "electro": 1972,
+    "organomet": 382
    },
    "sources": [],
    "ok": true,
-   "updatedAt": "2026-12-13T18:20:08+00:00",
-   "seconds": 15.2
+   "updatedAt": "2026-12-14T07:25:13+00:00",
+   "seconds": 11.1
   }
  },
- "generatedAt": "2026-12-13T18:21:22+00:00"
+ "generatedAt": "2026-12-14T07:26:28+00:00"
 }
