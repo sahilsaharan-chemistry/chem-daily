@@ -95,7 +95,7 @@
     {
      "id": "advhealthmat",
      "ok": true,
-     "count": 111
+     "count": 112
     },
     {
      "id": "advintellsys",
@@ -120,7 +120,7 @@
     {
      "id": "advnanobiomed",
      "ok": true,
-     "count": 18
+     "count": 21
     },
     {
      "id": "advoptmat",
@@ -205,7 +205,7 @@
     {
      "id": "biorxiv",
      "ok": true,
-     "count": 90
+     "count": 103
     },
     {
      "id": "casianj",
@@ -215,7 +215,7 @@
     {
      "id": "ccr",
      "ok": true,
-     "count": 50
+     "count": 52
     },
     {
      "id": "ccschem",
@@ -225,7 +225,7 @@
     {
      "id": "cellchembio",
      "ok": true,
-     "count": 33
+     "count": 22
     },
     {
      "id": "cgd",
@@ -235,17 +235,17 @@
     {
      "id": "chem",
      "ok": true,
-     "count": 44
+     "count": 46
     },
     {
      "id": "chembiochem",
      "ok": true,
-     "count": 10
+     "count": 11
     },
     {
      "id": "chemcatalysis",
      "ok": true,
-     "count": 29
+     "count": 17
     },
     {
      "id": "chemcatchem",
@@ -260,7 +260,7 @@
     {
      "id": "chemeurj",
      "ok": true,
-     "count": 110
+     "count": 109
     },
     {
      "id": "chemistryeurope",
@@ -300,7 +300,7 @@
     {
      "id": "chempluschem",
      "ok": true,
-     "count": 13
+     "count": 15
     },
     {
      "id": "chemrev",
@@ -315,7 +315,7 @@
     {
      "id": "chemsuschem",
      "ok": true,
-     "count": 24
+     "count": 26
     },
     {
      "id": "chemsystemschem",
@@ -330,12 +330,12 @@
     {
      "id": "ddt",
      "ok": true,
-     "count": 83
+     "count": 85
     },
     {
      "id": "ejmedchem",
      "ok": true,
-     "count": 95
+     "count": 96
     },
     {
      "id": "est",
@@ -345,7 +345,7 @@
     {
      "id": "eurjic",
      "ok": true,
-     "count": 32
+     "count": 33
     },
     {
      "id": "eurjoc",
@@ -355,7 +355,7 @@
     {
      "id": "helvchimacta",
      "ok": true,
-     "count": 8
+     "count": 4
     },
     {
      "id": "inorgchem",
@@ -380,7 +380,7 @@
     {
      "id": "jcontrolrel",
      "ok": true,
-     "count": 67
+     "count": 72
     },
     {
      "id": "jctcce",
@@ -550,42 +550,42 @@
     {
      "id": "rsc-cb",
      "ok": true,
-     "count": 9
+     "count": 10
     },
     {
      "id": "rsc-cc",
      "ok": true,
-     "count": 109
+     "count": 114
     },
     {
      "id": "rsc-cs",
      "ok": true,
-     "count": 16
+     "count": 19
     },
     {
      "id": "rsc-cy",
      "ok": true,
-     "count": 31
+     "count": 32
     },
     {
      "id": "rsc-dd",
      "ok": true,
-     "count": 22
+     "count": 26
     },
     {
      "id": "rsc-dt",
      "ok": true,
-     "count": 57
+     "count": 60
     },
     {
      "id": "rsc-gc",
      "ok": true,
-     "count": 43
+     "count": 46
     },
     {
      "id": "rsc-md",
      "ok": true,
-     "count": 14
+     "count": 17
     },
     {
      "id": "rsc-mr",
@@ -600,22 +600,22 @@
     {
      "id": "rsc-ob",
      "ok": true,
-     "count": 21
+     "count": 23
     },
     {
      "id": "rsc-pc",
      "ok": true,
-     "count": 8
+     "count": 10
     },
     {
      "id": "rsc-qo",
      "ok": true,
-     "count": 41
+     "count": 42
     },
     {
      "id": "rsc-sc",
      "ok": true,
-     "count": 57
+     "count": 64
     },
     {
      "id": "sciadv",
@@ -675,7 +675,7 @@
     {
      "id": "tetrahedron",
      "ok": true,
-     "count": 70
+     "count": 71
     },
     {
      "id": "trechem",
@@ -683,11 +683,11 @@
      "count": 4
     }
    ],
-   "fetched": 5317,
-   "new": 307,
+   "fetched": 5360,
+   "new": 251,
    "ok": true,
-   "updatedAt": "2026-12-17T06:04:24+00:00",
-   "seconds": 289.5
+   "updatedAt": "2026-12-17T18:02:20+00:00",
+   "seconds": 332.1
   },
   "drugs": {
    "sources": [
@@ -701,12 +701,12 @@
      "id": "trials",
      "label": "ClinicalTrials.gov new industry trials",
      "ok": true,
-     "count": 544
+     "count": 565
     }
    ],
    "ok": true,
-   "updatedAt": "2026-12-17T06:04:41+00:00",
-   "seconds": 1.3
+   "updatedAt": "2026-12-17T18:02:37+00:00",
+   "seconds": 5.1
   },
   "jobs": {
    "sources": [
@@ -926,7 +926,7 @@
      "id": "field:chronicle:inorganic chemistry",
      "label": "The Chronicle of Higher Education: inorganic chemistry",
      "ok": true,
-     "count": 40
+     "count": 39
     },
     {
      "id": "field:chronicle:organometallic",
@@ -998,7 +998,7 @@
      "id": "field:sciencecareers:catalysis",
      "label": "Science Careers: catalysis",
      "ok": true,
-     "count": 4
+     "count": 5
     },
     {
      "id": "field:sciencecareers:electrocatalysis",
@@ -1010,7 +1010,7 @@
      "id": "field:sciencecareers:electrochemistry",
      "label": "Science Careers: electrochemistry",
      "ok": true,
-     "count": 1
+     "count": 2
     },
     {
      "id": "field:sciencecareers:hydrogen",
@@ -1022,7 +1022,7 @@
      "id": "field:sciencecareers:inorganic chemistry",
      "label": "Science Careers: inorganic chemistry",
      "ok": true,
-     "count": 4
+     "count": 5
     },
     {
      "id": "field:sciencecareers:organometallic",
@@ -1040,7 +1040,7 @@
      "id": "greenhouse:abcellera",
      "label": "AbCellera",
      "ok": true,
-     "count": 15
+     "count": 14
     },
     {
      "id": "greenhouse:aircompany",
@@ -1130,7 +1130,7 @@
      "id": "greenhouse:bridgebio",
      "label": "BridgeBio",
      "ok": true,
-     "count": 9
+     "count": 8
     },
     {
      "id": "greenhouse:calicolabs",
@@ -1172,7 +1172,7 @@
      "id": "greenhouse:dynetherapeutics",
      "label": "Dyne Therapeutics",
      "ok": true,
-     "count": 3
+     "count": 2
     },
     {
      "id": "greenhouse:electrasteel",
@@ -1208,7 +1208,7 @@
      "id": "greenhouse:flagshippioneeringinc",
      "label": "Flagship Pioneering",
      "ok": true,
-     "count": 38
+     "count": 37
     },
     {
      "id": "greenhouse:forgebiologics",
@@ -1287,7 +1287,7 @@
      "id": "greenhouse:isomorphiclabs",
      "label": "Isomorphic Labs",
      "ok": true,
-     "count": 11
+     "count": 10
     },
     {
      "id": "greenhouse:kymeratherapeutics",
@@ -1335,7 +1335,7 @@
      "id": "greenhouse:mineralystherapeutics",
      "label": "Mineralys Therapeutics",
      "ok": true,
-     "count": 1
+     "count": 0
     },
     {
      "id": "greenhouse:mirumpharmaceuticals",
@@ -1347,7 +1347,7 @@
      "id": "greenhouse:natera",
      "label": "Natera",
      "ok": true,
-     "count": 41
+     "count": 43
     },
     {
      "id": "greenhouse:newlimit",
@@ -1576,7 +1576,7 @@
      "id": "greenhouse:virbiotechnologyinc",
      "label": "Vir Biotechnology",
      "ok": true,
-     "count": 8
+     "count": 7
     },
     {
      "id": "greenhouse:xairatherapeutics",
@@ -1678,19 +1678,19 @@
      "id": "rss:sciencecareers",
      "label": "Science Careers",
      "ok": true,
-     "count": 81
+     "count": 83
     },
     {
      "id": "smartrecruiters:AbbVie",
      "label": "AbbVie",
      "ok": true,
-     "count": 221
+     "count": 223
     },
     {
      "id": "smartrecruiters:BoschGroup",
      "label": "Bosch",
      "ok": true,
-     "count": 65
+     "count": 64
     },
     {
      "id": "smartrecruiters:Celanese",
@@ -1708,7 +1708,7 @@
      "id": "smartrecruiters:Eurofins",
      "label": "Eurofins",
      "ok": true,
-     "count": 469
+     "count": 467
     },
     {
      "id": "smartrecruiters:Lonza",
@@ -1717,32 +1717,32 @@
      "count": 3
     }
    ],
-   "count": 2112,
-   "field": 115,
+   "count": 2111,
+   "field": 117,
    "ok": true,
-   "updatedAt": "2026-12-17T06:04:52+00:00",
-   "seconds": 11.8
+   "updatedAt": "2026-12-17T18:02:50+00:00",
+   "seconds": 13.5
   },
   "thumbs": {
-   "new": 185,
-   "tried": 420,
-   "total": 7188,
+   "new": 22,
+   "tried": 192,
+   "total": 7210,
    "sources": [],
    "ok": true,
-   "updatedAt": "2026-12-17T06:04:27+00:00",
-   "seconds": 3.6
+   "updatedAt": "2026-12-17T18:02:22+00:00",
+   "seconds": 1.8
   },
   "field": {
-   "total": 2684,
+   "total": 2727,
    "counts": {
-    "electro": 2259,
-    "organomet": 460
+    "electro": 2294,
+    "organomet": 469
    },
    "sources": [],
    "ok": true,
-   "updatedAt": "2026-12-17T06:04:39+00:00",
-   "seconds": 12.2
+   "updatedAt": "2026-12-17T18:02:32+00:00",
+   "seconds": 10.0
   }
  },
- "generatedAt": "2026-12-17T06:04:52+00:00"
+ "generatedAt": "2026-12-17T18:02:50+00:00"
 }
