@@ -85,12 +85,12 @@
     {
      "id": "advensustain",
      "ok": true,
-     "count": 6
+     "count": 7
     },
     {
      "id": "advfunmat",
      "ok": true,
-     "count": 291
+     "count": 370
     },
     {
      "id": "advhealthmat",
@@ -105,7 +105,7 @@
     {
      "id": "advmat",
      "ok": true,
-     "count": 297
+     "count": 345
     },
     {
      "id": "advmatinter",
@@ -140,7 +140,7 @@
     {
      "id": "advsci",
      "ok": true,
-     "count": 327
+     "count": 416
     },
     {
      "id": "advsensorres",
@@ -205,7 +205,7 @@
     {
      "id": "biorxiv",
      "ok": true,
-     "count": 47
+     "count": 55
     },
     {
      "id": "casianj",
@@ -215,7 +215,7 @@
     {
      "id": "ccr",
      "ok": true,
-     "count": 57
+     "count": 61
     },
     {
      "id": "ccschem",
@@ -275,7 +275,7 @@
     {
      "id": "chemistryselect",
      "ok": true,
-     "count": 283
+     "count": 286
     },
     {
      "id": "chemmater",
@@ -295,7 +295,7 @@
     {
      "id": "chemphyschem",
      "ok": true,
-     "count": 2
+     "count": 4
     },
     {
      "id": "chempluschem",
@@ -335,7 +335,7 @@
     {
      "id": "ejmedchem",
      "ok": true,
-     "count": 96
+     "count": 51
     },
     {
      "id": "est",
@@ -380,7 +380,7 @@
     {
      "id": "jcontrolrel",
      "ok": true,
-     "count": 76
+     "count": 80
     },
     {
      "id": "jctcce",
@@ -630,7 +630,7 @@
     {
      "id": "small",
      "ok": true,
-     "count": 397
+     "count": 472
     },
     {
      "id": "smallmethods",
@@ -670,12 +670,12 @@
     {
      "id": "tetlett",
      "ok": true,
-     "count": 46
+     "count": 49
     },
     {
      "id": "tetrahedron",
      "ok": true,
-     "count": 29
+     "count": 31
     },
     {
      "id": "trechem",
@@ -683,11 +683,11 @@
      "count": 5
     }
    ],
-   "fetched": 5359,
-   "new": 75,
+   "fetched": 5632,
+   "new": 359,
    "ok": true,
-   "updatedAt": "2026-12-20T05:54:22+00:00",
-   "seconds": 31.1
+   "updatedAt": "2026-12-20T18:04:23+00:00",
+   "seconds": 65.3
   },
   "drugs": {
    "sources": [
@@ -705,7 +705,7 @@
     }
    ],
    "ok": true,
-   "updatedAt": "2026-12-20T05:54:36+00:00",
+   "updatedAt": "2026-12-20T18:04:46+00:00",
    "seconds": 1.4
   },
   "jobs": {
@@ -1660,7 +1660,7 @@
      "id": "rss:chemistryworld",
      "label": "Chemistry World Jobs",
      "ok": true,
-     "count": 16
+     "count": 15
     },
     {
      "id": "rss:chronicle",
@@ -1690,7 +1690,7 @@
      "id": "smartrecruiters:BoschGroup",
      "label": "Bosch",
      "ok": true,
-     "count": 66
+     "count": 65
     },
     {
      "id": "smartrecruiters:Celanese",
@@ -1717,32 +1717,32 @@
      "count": 3
     }
    ],
-   "count": 2126,
+   "count": 2130,
    "field": 118,
    "ok": true,
-   "updatedAt": "2026-12-20T05:54:47+00:00",
-   "seconds": 10.8
+   "updatedAt": "2026-12-20T18:05:21+00:00",
+   "seconds": 35.5
   },
   "thumbs": {
-   "new": 57,
-   "tried": 478,
-   "total": 8398,
+   "new": 11,
+   "tried": 345,
+   "total": 8409,
    "sources": [],
    "ok": true,
-   "updatedAt": "2026-12-20T05:54:26+00:00",
-   "seconds": 3.1
+   "updatedAt": "2026-12-20T18:04:25+00:00",
+   "seconds": 1.7
   },
   "field": {
-   "total": 2758,
+   "total": 2828,
    "counts": {
-    "electro": 2311,
-    "organomet": 485
+    "electro": 2377,
+    "organomet": 489
    },
    "sources": [],
    "ok": true,
-   "updatedAt": "2026-12-20T05:54:35+00:00",
-   "seconds": 9.5
+   "updatedAt": "2026-12-20T18:04:45+00:00",
+   "seconds": 19.4
   }
  },
- "generatedAt": "2026-12-20T05:54:47+00:00"
+ "generatedAt": "2026-12-20T18:05:21+00:00"
 }
