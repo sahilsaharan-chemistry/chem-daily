@@ -35,7 +35,7 @@
     {
      "id": "acsenergylett",
      "ok": true,
-     "count": 7
+     "count": 3
     },
     {
      "id": "acsinfecdis",
@@ -55,7 +55,7 @@
     {
      "id": "acsnano",
      "ok": true,
-     "count": 7
+     "count": 3
     },
     {
      "id": "acsorginorgau",
@@ -170,7 +170,7 @@
     {
      "id": "analchem",
      "ok": true,
-     "count": 16
+     "count": 14
     },
     {
      "id": "anie",
@@ -205,7 +205,7 @@
     {
      "id": "biorxiv",
      "ok": true,
-     "count": 79
+     "count": 47
     },
     {
      "id": "casianj",
@@ -230,7 +230,7 @@
     {
      "id": "cgd",
      "ok": true,
-     "count": 4
+     "count": 5
     },
     {
      "id": "chem",
@@ -340,7 +340,7 @@
     {
      "id": "est",
      "ok": true,
-     "count": 6
+     "count": 3
     },
     {
      "id": "eurjic",
@@ -365,17 +365,17 @@
     {
      "id": "jacs",
      "ok": true,
-     "count": 12
+     "count": 6
     },
     {
      "id": "jacsau",
      "ok": true,
-     "count": 5
+     "count": 2
     },
     {
      "id": "jcim",
      "ok": true,
-     "count": 3
+     "count": 6
     },
     {
      "id": "jcontrolrel",
@@ -385,12 +385,12 @@
     {
      "id": "jctcce",
      "ok": true,
-     "count": 4
+     "count": 3
     },
     {
      "id": "jmedchem",
      "ok": true,
-     "count": 10
+     "count": 8
     },
     {
      "id": "jnp",
@@ -400,7 +400,7 @@
     {
      "id": "joc",
      "ok": true,
-     "count": 9
+     "count": 6
     },
     {
      "id": "joule",
@@ -420,17 +420,17 @@
     {
      "id": "jpccck",
      "ok": true,
-     "count": 6
+     "count": 5
     },
     {
      "id": "jpclett",
      "ok": true,
-     "count": 11
+     "count": 4
     },
     {
      "id": "langmuir",
      "ok": true,
-     "count": 11
+     "count": 5
     },
     {
      "id": "macromolecules",
@@ -445,7 +445,7 @@
     {
      "id": "nanolett",
      "ok": true,
-     "count": 9
+     "count": 2
     },
     {
      "id": "natbiomedeng",
@@ -525,7 +525,7 @@
     {
      "id": "ol",
      "ok": true,
-     "count": 8
+     "count": 5
     },
     {
      "id": "oprd",
@@ -555,7 +555,7 @@
     {
      "id": "rsc-cc",
      "ok": true,
-     "count": 95
+     "count": 94
     },
     {
      "id": "rsc-cs",
@@ -565,7 +565,7 @@
     {
      "id": "rsc-cy",
      "ok": true,
-     "count": 28
+     "count": 27
     },
     {
      "id": "rsc-dd",
@@ -575,7 +575,7 @@
     {
      "id": "rsc-dt",
      "ok": true,
-     "count": 52
+     "count": 51
     },
     {
      "id": "rsc-gc",
@@ -600,7 +600,7 @@
     {
      "id": "rsc-ob",
      "ok": true,
-     "count": 22
+     "count": 21
     },
     {
      "id": "rsc-pc",
@@ -610,12 +610,12 @@
     {
      "id": "rsc-qo",
      "ok": true,
-     "count": 40
+     "count": 38
     },
     {
      "id": "rsc-sc",
      "ok": true,
-     "count": 56
+     "count": 55
     },
     {
      "id": "sciadv",
@@ -683,11 +683,11 @@
      "count": 5
     }
    ],
-   "fetched": 5446,
-   "new": 113,
+   "fetched": 5359,
+   "new": 75,
    "ok": true,
-   "updatedAt": "2026-12-19T17:51:21+00:00",
-   "seconds": 50.6
+   "updatedAt": "2026-12-20T05:54:22+00:00",
+   "seconds": 31.1
   },
   "drugs": {
    "sources": [
@@ -695,18 +695,18 @@
      "id": "approvals",
      "label": "FDA novel approvals",
      "ok": true,
-     "count": 60
+     "count": 59
     },
     {
      "id": "trials",
      "label": "ClinicalTrials.gov new industry trials",
      "ok": true,
-     "count": 534
+     "count": 514
     }
    ],
    "ok": true,
-   "updatedAt": "2026-12-19T17:51:43+00:00",
-   "seconds": 1.3
+   "updatedAt": "2026-12-20T05:54:36+00:00",
+   "seconds": 1.4
   },
   "jobs": {
    "sources": [
@@ -962,13 +962,13 @@
      "id": "field:naturecareers:electrochemistry",
      "label": "Nature Careers: electrochemistry",
      "ok": true,
-     "count": 6
+     "count": 5
     },
     {
      "id": "field:naturecareers:hydrogen",
      "label": "Nature Careers: hydrogen",
      "ok": true,
-     "count": 8
+     "count": 7
     },
     {
      "id": "field:naturecareers:inorganic chemistry",
@@ -1717,32 +1717,32 @@
      "count": 3
     }
    ],
-   "count": 2129,
-   "field": 119,
+   "count": 2126,
+   "field": 118,
    "ok": true,
-   "updatedAt": "2026-12-19T17:51:53+00:00",
-   "seconds": 10.1
+   "updatedAt": "2026-12-20T05:54:47+00:00",
+   "seconds": 10.8
   },
   "thumbs": {
-   "new": 7,
-   "tried": 107,
-   "total": 8395,
+   "new": 57,
+   "tried": 478,
+   "total": 8398,
    "sources": [],
    "ok": true,
-   "updatedAt": "2026-12-19T17:51:21+00:00",
-   "seconds": 1.0
+   "updatedAt": "2026-12-20T05:54:26+00:00",
+   "seconds": 3.1
   },
   "field": {
-   "total": 2777,
+   "total": 2758,
    "counts": {
-    "electro": 2334,
-    "organomet": 481
+    "electro": 2311,
+    "organomet": 485
    },
    "sources": [],
    "ok": true,
-   "updatedAt": "2026-12-19T17:51:42+00:00",
-   "seconds": 20.4
+   "updatedAt": "2026-12-20T05:54:35+00:00",
+   "seconds": 9.5
   }
  },
- "generatedAt": "2026-12-19T17:51:53+00:00"
+ "generatedAt": "2026-12-20T05:54:47+00:00"
 }
