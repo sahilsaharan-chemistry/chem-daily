@@ -1,0 +1,17 @@
+{
+  "renderNullAs": "—",
+  "taskCompletionTracking": false,
+  "warnOnEmptyResult": true,
+  "refreshEnabled": true,
+  "refreshInterval": 2500,
+  "defaultDateFormat": "yyyy-MM-dd",
+  "defaultDateTimeFormat": "yyyy-MM-dd HH:mm",
+  "maxRecursiveRenderDepth": 4,
+  "tableIdColumnName": "File",
+  "tableGroupColumnName": "Group",
+  "showResultCount": true,
+  "enableDataviewJs": false,
+  "enableInlineDataviewJs": false,
+  "enableInlineDataview": true,
+  "prettyRenderInlineFields": true
+}

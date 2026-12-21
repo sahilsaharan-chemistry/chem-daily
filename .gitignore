@@ -5,3 +5,10 @@ __pycache__/
 venv/
 # local picture copies live in the Actions cache, not in git
 docs/thumbs/
+
+# lab notebook: per-user Obsidian state and plugin build tooling
+lab-notebook/.obsidian/workspace*.json
+lab-notebook/.obsidian/graph.json
+lab-notebook/.trash/
+notebook-plugin/node_modules/
+notebook-plugin/dist/

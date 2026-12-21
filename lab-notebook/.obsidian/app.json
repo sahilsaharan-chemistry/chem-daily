@@ -1,0 +1,10 @@
+{
+  "attachmentFolderPath": "Data",
+  "newFileLocation": "current",
+  "alwaysUpdateLinks": true,
+  "showLineNumber": false,
+  "propertiesInDocument": "visible",
+  "useMarkdownLinks": false,
+  "newLinkFormat": "shortest",
+  "showInlineTitle": false
+}

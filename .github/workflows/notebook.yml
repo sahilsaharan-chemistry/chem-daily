@@ -1,0 +1,45 @@
+name: Lab notebook
+
+on:
+  push:
+    paths: ["notebook-plugin/**", "lab-notebook/**", ".github/workflows/notebook.yml"]
+  pull_request:
+    paths: ["notebook-plugin/**", "lab-notebook/**", ".github/workflows/notebook.yml"]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: notebook-plugin
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: notebook-plugin/package-lock.json
+
+      - run: npm ci
+      - run: npm test
+      - run: npm run typecheck
+
+      - name: The committed plugin build matches the source
+        run: |
+          npm run build
+          git diff --exit-code -- ../lab-notebook/.obsidian/plugins/chem-notebook/
+
+      - name: Zip the vault
+        working-directory: .
+        run: zip -qr Chemistry-Lab-Notebook.zip lab-notebook -x 'lab-notebook/.obsidian/workspace*.json'
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Chemistry-Lab-Notebook
+          path: Chemistry-Lab-Notebook.zip

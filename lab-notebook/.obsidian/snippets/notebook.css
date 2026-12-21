@@ -1,0 +1,15 @@
+/* Lab notebook tweaks (Settings → Appearance → CSS snippets → notebook). */
+
+/* compact Dataview tables on dashboards */
+.markdown-rendered .dataview.table-view-table td,
+.markdown-rendered .dataview.table-view-table th {
+  padding: 3px 8px;
+}
+.markdown-rendered .dataview.table-view-table {
+  font-size: 0.95em;
+}
+
+/* the hazards callout stands out a little more */
+.callout[data-callout="warning"] {
+  --callout-color: 235, 120, 30;
+}

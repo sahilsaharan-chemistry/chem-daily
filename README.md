@@ -56,3 +56,22 @@ pip install -r requirements.txt
 python -m collector.build            # or: python -m collector.build papers jobs
 python -m http.server -d docs 8000   # then open http://localhost:8000
 ```
+
+## Lab notebook for Obsidian
+
+[`lab-notebook/`](lab-notebook) is an electronic lab notebook for synthetic and electrochemistry work, kept as
+Markdown files and opened in [Obsidian](https://obsidian.md) (free). Open the folder as a vault and choose
+**Trust author and enable plugins**; then read `Start here`.
+
+- **Experiments** get the next ID (EX-001, EX-002, … or your initials) and a template: synthesis, electrochemistry or general.
+- **Reagent tables** compute mmol, mass and volume from equivalents, mol%, density, molarity and purity, and the yield of the product.
+- **Formulas** with ligand abbreviations (`[Cp*IrCl2]2`, `Pd(PPh3)4`, `[nBu4N][PF6]`, solvates) give the molar mass, exact mass and "Anal. Calcd" text.
+- **HRMS** blocks give the calculated m/z for `[M+H]+`, `[M-Cl]+`, `[M]2+` and so on, the ppm error, and the SI sentence.
+- **Voltammograms** are plotted straight from CH Instruments, BioLogic, Gamry or CSV exports, referenced to Fc⁺/Fc, with Epa, Epc, E½ and ΔEp.
+- **Faradaic efficiencies** of each electrolysis product, from the charge passed.
+- **Dashboards** (Dataview) list running experiments, the characterization still to do, yields by project, electrochemistry runs and the compound inventory.
+- **Literature notes** from a DOI, with an ACS-style citation from Crossref.
+
+The vault ships with Dataview (MIT, © Michael Brenan) and the notebook's own plugin, whose source and tests are in
+[`notebook-plugin/`](notebook-plugin). An example project with three experiments shows how it all fits together;
+its data are made up or simulated, so delete it when you start.

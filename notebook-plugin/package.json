@@ -1,0 +1,19 @@
+{
+  "name": "chem-notebook-plugin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Obsidian plugin for the chemistry lab notebook vault: experiment IDs, reagent tables, HRMS, elemental analysis, voltammograms, Faradaic efficiency.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --experimental-strip-types --no-warnings --test test/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "example-data": "python3 scripts/make_example_cv.py"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "esbuild": "^0.25.0",
+    "obsidian": "^1.8.7",
+    "typescript": "^5.8.0"
+  }
+}
