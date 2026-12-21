@@ -20,7 +20,7 @@
     {
      "id": "acscatal",
      "ok": true,
-     "count": 9
+     "count": 5
     },
     {
      "id": "acscentsci",
@@ -65,7 +65,7 @@
     {
      "id": "acssensors",
      "ok": true,
-     "count": 9
+     "count": 5
     },
     {
      "id": "advbiology",
@@ -170,7 +170,7 @@
     {
      "id": "analchem",
      "ok": true,
-     "count": 14
+     "count": 11
     },
     {
      "id": "anie",
@@ -190,12 +190,12 @@
     {
      "id": "bioconjugate",
      "ok": true,
-     "count": 3
+     "count": 2
     },
     {
      "id": "biomacromolecules",
      "ok": true,
-     "count": 4
+     "count": 3
     },
     {
      "id": "biomaterials",
@@ -205,7 +205,7 @@
     {
      "id": "biorxiv",
      "ok": true,
-     "count": 55
+     "count": 17
     },
     {
      "id": "casianj",
@@ -390,7 +390,7 @@
     {
      "id": "jmedchem",
      "ok": true,
-     "count": 8
+     "count": 2
     },
     {
      "id": "jnp",
@@ -430,7 +430,7 @@
     {
      "id": "langmuir",
      "ok": true,
-     "count": 5
+     "count": 4
     },
     {
      "id": "macromolecules",
@@ -683,11 +683,11 @@
      "count": 5
     }
    ],
-   "fetched": 5632,
-   "new": 359,
+   "fetched": 5574,
+   "new": 56,
    "ok": true,
-   "updatedAt": "2026-12-20T18:04:23+00:00",
-   "seconds": 65.3
+   "updatedAt": "2026-12-21T06:20:28+00:00",
+   "seconds": 100.7
   },
   "drugs": {
    "sources": [
@@ -701,12 +701,12 @@
      "id": "trials",
      "label": "ClinicalTrials.gov new industry trials",
      "ok": true,
-     "count": 514
+     "count": 498
     }
    ],
    "ok": true,
-   "updatedAt": "2026-12-20T18:04:46+00:00",
-   "seconds": 1.4
+   "updatedAt": "2026-12-21T06:20:47+00:00",
+   "seconds": 0.6
   },
   "jobs": {
    "sources": [
@@ -944,7 +944,7 @@
      "id": "field:naturecareers:battery",
      "label": "Nature Careers: battery",
      "ok": true,
-     "count": 17
+     "count": 16
     },
     {
      "id": "field:naturecareers:catalysis",
@@ -974,7 +974,7 @@
      "id": "field:naturecareers:inorganic chemistry",
      "label": "Nature Careers: inorganic chemistry",
      "ok": true,
-     "count": 6
+     "count": 7
     },
     {
      "id": "field:naturecareers:organometallic",
@@ -1708,7 +1708,7 @@
      "id": "smartrecruiters:Eurofins",
      "label": "Eurofins",
      "ok": true,
-     "count": 469
+     "count": 468
     },
     {
      "id": "smartrecruiters:Lonza",
@@ -1717,32 +1717,32 @@
      "count": 3
     }
    ],
-   "count": 2130,
-   "field": 118,
+   "count": 2127,
+   "field": 117,
    "ok": true,
-   "updatedAt": "2026-12-20T18:05:21+00:00",
-   "seconds": 35.5
+   "updatedAt": "2026-12-21T06:21:09+00:00",
+   "seconds": 22.2
   },
   "thumbs": {
-   "new": 11,
-   "tried": 345,
-   "total": 8409,
+   "new": 368,
+   "tried": 419,
+   "total": 8690,
    "sources": [],
    "ok": true,
-   "updatedAt": "2026-12-20T18:04:25+00:00",
-   "seconds": 1.7
+   "updatedAt": "2026-12-21T06:20:34+00:00",
+   "seconds": 6.6
   },
   "field": {
-   "total": 2828,
+   "total": 2797,
    "counts": {
-    "electro": 2377,
+    "electro": 2346,
     "organomet": 489
    },
    "sources": [],
    "ok": true,
-   "updatedAt": "2026-12-20T18:04:45+00:00",
-   "seconds": 19.4
+   "updatedAt": "2026-12-21T06:20:47+00:00",
+   "seconds": 12.5
   }
  },
- "generatedAt": "2026-12-20T18:05:21+00:00"
+ "generatedAt": "2026-12-21T06:21:09+00:00"
 }
