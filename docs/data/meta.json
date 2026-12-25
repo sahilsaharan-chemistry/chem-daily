@@ -20,7 +20,7 @@
     {
      "id": "acscatal",
      "ok": true,
-     "count": 16
+     "count": 8
     },
     {
      "id": "acscentsci",
@@ -40,12 +40,12 @@
     {
      "id": "acsinfecdis",
      "ok": true,
-     "count": 4
+     "count": 2
     },
     {
      "id": "acsmacrolett",
      "ok": true,
-     "count": 4
+     "count": 2
     },
     {
      "id": "acsmedchemlett",
@@ -55,7 +55,7 @@
     {
      "id": "acsnano",
      "ok": true,
-     "count": 18
+     "count": 7
     },
     {
      "id": "acsorginorgau",
@@ -65,7 +65,7 @@
     {
      "id": "acssensors",
      "ok": true,
-     "count": 8
+     "count": 5
     },
     {
      "id": "advbiology",
@@ -195,7 +195,7 @@
     {
      "id": "biomacromolecules",
      "ok": true,
-     "count": 6
+     "count": 4
     },
     {
      "id": "biomaterials",
@@ -205,7 +205,7 @@
     {
      "id": "biorxiv",
      "ok": true,
-     "count": 38
+     "count": 17
     },
     {
      "id": "casianj",
@@ -230,7 +230,7 @@
     {
      "id": "cgd",
      "ok": true,
-     "count": 7
+     "count": 3
     },
     {
      "id": "chem",
@@ -280,7 +280,7 @@
     {
      "id": "chemmater",
      "ok": true,
-     "count": 6
+     "count": 9
     },
     {
      "id": "chemmedchem",
@@ -305,7 +305,7 @@
     {
      "id": "chemrev",
      "ok": true,
-     "count": 3
+     "count": 2
     },
     {
      "id": "chemrxiv",
@@ -324,8 +324,9 @@
     },
     {
      "id": "commschem",
-     "ok": true,
-     "count": 8
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='www.nature.com', port=443): Max retries exceeded with url: /commschem.rss (Caused by ResponseError('too many 503 error responses'))"
     },
     {
      "id": "ddt",
@@ -340,7 +341,7 @@
     {
      "id": "est",
      "ok": true,
-     "count": 9
+     "count": 3
     },
     {
      "id": "eurjic",
@@ -365,7 +366,7 @@
     {
      "id": "jacs",
      "ok": true,
-     "count": 25
+     "count": 11
     },
     {
      "id": "jacsau",
@@ -375,7 +376,7 @@
     {
      "id": "jcim",
      "ok": true,
-     "count": 6
+     "count": 4
     },
     {
      "id": "jcontrolrel",
@@ -385,7 +386,7 @@
     {
      "id": "jctcce",
      "ok": true,
-     "count": 8
+     "count": 6
     },
     {
      "id": "jmedchem",
@@ -395,7 +396,7 @@
     {
      "id": "jnp",
      "ok": true,
-     "count": 3
+     "count": 2
     },
     {
      "id": "joc",
@@ -410,12 +411,12 @@
     {
      "id": "jpcafh",
      "ok": true,
-     "count": 6
+     "count": 4
     },
     {
      "id": "jpcbfk",
      "ok": true,
-     "count": 11
+     "count": 4
     },
     {
      "id": "jpccck",
@@ -425,17 +426,17 @@
     {
      "id": "jpclett",
      "ok": true,
-     "count": 8
+     "count": 3
     },
     {
      "id": "langmuir",
      "ok": true,
-     "count": 14
+     "count": 6
     },
     {
      "id": "macromolecules",
      "ok": true,
-     "count": 7
+     "count": 8
     },
     {
      "id": "metallomics",
@@ -445,7 +446,7 @@
     {
      "id": "nanolett",
      "ok": true,
-     "count": 11
+     "count": 4
     },
     {
      "id": "natbiomedeng",
@@ -454,14 +455,14 @@
     },
     {
      "id": "natcatal",
-     "ok": true,
-     "count": 8
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='www.nature.com', port=443): Max retries exceeded with url: /natcatal.rss (Caused by ResponseError('too many 503 error responses'))"
     },
     {
      "id": "natchemeng",
-     "ok": false,
-     "count": 0,
-     "error": "HTTPSConnectionPool(host='www.nature.com', port=443): Max retries exceeded with url: /natchemeng.rss (Caused by ResponseError('too many 503 error responses'))"
+     "ok": true,
+     "count": 8
     },
     {
      "id": "natrevchem",
@@ -487,28 +488,33 @@
     },
     {
      "id": "nchem",
-     "ok": true,
-     "count": 8
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='www.nature.com', port=443): Max retries exceeded with url: /nchem.rss (Caused by ResponseError('too many 503 error responses'))"
     },
     {
      "id": "nchembio",
-     "ok": true,
-     "count": 8
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='www.nature.com', port=443): Max retries exceeded with url: /nchembio.rss (Caused by ResponseError('too many 503 error responses'))"
     },
     {
      "id": "ncomms",
-     "ok": true,
-     "count": 30
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='www.nature.com', port=443): Max retries exceeded with url: /subjects/chemistry/ncomms.rss (Caused by ResponseError('too many 503 error responses'))"
     },
     {
      "id": "nenergy",
-     "ok": true,
-     "count": 8
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='www.nature.com', port=443): Max retries exceeded with url: /nenergy.rss (Caused by ResponseError('too many 503 error responses'))"
     },
     {
      "id": "nmat",
-     "ok": true,
-     "count": 8
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='www.nature.com', port=443): Max retries exceeded with url: /nmat.rss (Caused by ResponseError('too many 503 error responses'))"
     },
     {
      "id": "nnano",
@@ -517,23 +523,25 @@
     },
     {
      "id": "nrd",
-     "ok": true,
-     "count": 8
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='www.nature.com', port=443): Max retries exceeded with url: /nrd.rss (Caused by ResponseError('too many 503 error responses'))"
     },
     {
      "id": "nrmp",
-     "ok": true,
-     "count": 8
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='www.nature.com', port=443): Max retries exceeded with url: /nrmp.rss (Caused by ResponseError('too many 503 error responses'))"
     },
     {
      "id": "ol",
      "ok": true,
-     "count": 8
+     "count": 5
     },
     {
      "id": "oprd",
      "ok": true,
-     "count": 3
+     "count": 2
     },
     {
      "id": "organomet",
@@ -553,37 +561,37 @@
     {
      "id": "rsc-cb",
      "ok": true,
-     "count": 10
+     "count": 8
     },
     {
      "id": "rsc-cc",
      "ok": true,
-     "count": 71
+     "count": 62
     },
     {
      "id": "rsc-cs",
      "ok": true,
-     "count": 22
+     "count": 21
     },
     {
      "id": "rsc-cy",
      "ok": true,
-     "count": 28
+     "count": 25
     },
     {
      "id": "rsc-dd",
      "ok": true,
-     "count": 23
+     "count": 22
     },
     {
      "id": "rsc-dt",
      "ok": true,
-     "count": 49
+     "count": 46
     },
     {
      "id": "rsc-gc",
      "ok": true,
-     "count": 52
+     "count": 47
     },
     {
      "id": "rsc-md",
@@ -603,22 +611,22 @@
     {
      "id": "rsc-ob",
      "ok": true,
-     "count": 29
+     "count": 28
     },
     {
      "id": "rsc-pc",
      "ok": true,
-     "count": 13
+     "count": 12
     },
     {
      "id": "rsc-qo",
      "ok": true,
-     "count": 33
+     "count": 31
     },
     {
      "id": "rsc-sc",
      "ok": true,
-     "count": 55
+     "count": 52
     },
     {
      "id": "sciadv",
@@ -628,7 +636,7 @@
     {
      "id": "science",
      "ok": true,
-     "count": 26
+     "count": 20
     },
     {
      "id": "small",
@@ -658,7 +666,7 @@
     {
      "id": "synlett",
      "ok": true,
-     "count": 107
+     "count": 109
     },
     {
      "id": "synopen",
@@ -668,7 +676,7 @@
     {
      "id": "synthesis",
      "ok": true,
-     "count": 48
+     "count": 51
     },
     {
      "id": "tetlett",
@@ -686,11 +694,11 @@
      "count": 7
     }
    ],
-   "fetched": 6029,
-   "new": 434,
+   "fetched": 5803,
+   "new": 109,
    "ok": true,
-   "updatedAt": "2026-12-24T18:03:02+00:00",
-   "seconds": 149.2
+   "updatedAt": "2026-12-25T06:15:27+00:00",
+   "seconds": 240.7
   },
   "drugs": {
    "sources": [
@@ -704,12 +712,12 @@
      "id": "trials",
      "label": "ClinicalTrials.gov new industry trials",
      "ok": true,
-     "count": 500
+     "count": 485
     }
    ],
    "ok": true,
-   "updatedAt": "2026-12-24T18:03:27+00:00",
-   "seconds": 1.4
+   "updatedAt": "2026-12-25T06:15:47+00:00",
+   "seconds": 1.2
   },
   "jobs": {
    "sources": [
@@ -911,7 +919,7 @@
      "id": "field:chronicle:electrocatalysis",
      "label": "The Chronicle of Higher Education: electrocatalysis",
      "ok": true,
-     "count": 3
+     "count": 4
     },
     {
      "id": "field:chronicle:electrochemistry",
@@ -1025,7 +1033,7 @@
      "id": "field:sciencecareers:inorganic chemistry",
      "label": "Science Careers: inorganic chemistry",
      "ok": true,
-     "count": 5
+     "count": 3
     },
     {
      "id": "field:sciencecareers:organometallic",
@@ -1434,7 +1442,7 @@
      "id": "greenhouse:redwoodmaterials",
      "label": "Redwood Materials",
      "ok": true,
-     "count": 22
+     "count": 21
     },
     {
      "id": "greenhouse:relaytherapeutics",
@@ -1681,13 +1689,13 @@
      "id": "rss:sciencecareers",
      "label": "Science Careers",
      "ok": true,
-     "count": 87
+     "count": 85
     },
     {
      "id": "smartrecruiters:AbbVie",
      "label": "AbbVie",
      "ok": true,
-     "count": 222
+     "count": 221
     },
     {
      "id": "smartrecruiters:BoschGroup",
@@ -1721,31 +1729,31 @@
     }
    ],
    "count": 2128,
-   "field": 118,
+   "field": 117,
    "ok": true,
-   "updatedAt": "2026-12-24T18:03:45+00:00",
-   "seconds": 17.8
+   "updatedAt": "2026-12-25T06:16:00+00:00",
+   "seconds": 12.8
   },
   "thumbs": {
-   "new": 10,
-   "tried": 359,
-   "total": 9153,
+   "new": 79,
+   "tried": 499,
+   "total": 9087,
    "sources": [],
    "ok": true,
-   "updatedAt": "2026-12-24T18:03:04+00:00",
-   "seconds": 1.7
+   "updatedAt": "2026-12-25T06:15:34+00:00",
+   "seconds": 6.7
   },
   "field": {
-   "total": 3100,
+   "total": 3093,
    "counts": {
-    "electro": 2579,
-    "organomet": 564
+    "electro": 2570,
+    "organomet": 567
    },
    "sources": [],
    "ok": true,
-   "updatedAt": "2026-12-24T18:03:26+00:00",
-   "seconds": 21.7
+   "updatedAt": "2026-12-25T06:15:46+00:00",
+   "seconds": 11.7
   }
  },
- "generatedAt": "2026-12-24T18:03:45+00:00"
+ "generatedAt": "2026-12-25T06:16:00+00:00"
 }
