@@ -70,7 +70,7 @@
     {
      "id": "advbiology",
      "ok": true,
-     "count": 9
+     "count": 10
     },
     {
      "id": "advelectronmat",
@@ -80,7 +80,7 @@
     {
      "id": "advenergymat",
      "ok": true,
-     "count": 170
+     "count": 205
     },
     {
      "id": "advensustain",
@@ -90,7 +90,7 @@
     {
      "id": "advfunmat",
      "ok": true,
-     "count": 368
+     "count": 446
     },
     {
      "id": "advhealthmat",
@@ -215,12 +215,12 @@
     {
      "id": "ccr",
      "ok": true,
-     "count": 42
+     "count": 49
     },
     {
      "id": "ccschem",
      "ok": true,
-     "count": 123
+     "count": 125
     },
     {
      "id": "cellchembio",
@@ -240,7 +240,7 @@
     {
      "id": "chembiochem",
      "ok": true,
-     "count": 18
+     "count": 19
     },
     {
      "id": "chemcatalysis",
@@ -275,7 +275,7 @@
     {
      "id": "chemistryselect",
      "ok": true,
-     "count": 341
+     "count": 19
     },
     {
      "id": "chemmater",
@@ -315,7 +315,7 @@
     {
      "id": "chemsuschem",
      "ok": true,
-     "count": 35
+     "count": 36
     },
     {
      "id": "chemsystemschem",
@@ -336,7 +336,7 @@
     {
      "id": "ejmedchem",
      "ok": true,
-     "count": 65
+     "count": 68
     },
     {
      "id": "est",
@@ -346,7 +346,7 @@
     {
      "id": "eurjic",
      "ok": true,
-     "count": 28
+     "count": 23
     },
     {
      "id": "eurjoc",
@@ -381,7 +381,7 @@
     {
      "id": "jcontrolrel",
      "ok": true,
-     "count": 88
+     "count": 89
     },
     {
      "id": "jctcce",
@@ -450,8 +450,9 @@
     },
     {
      "id": "natbiomedeng",
-     "ok": true,
-     "count": 8
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='www.nature.com', port=443): Max retries exceeded with url: /natbiomedeng.rss (Caused by ResponseError('too many 503 error responses'))"
     },
     {
      "id": "natcatal",
@@ -461,13 +462,15 @@
     },
     {
      "id": "natchemeng",
-     "ok": true,
-     "count": 8
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='www.nature.com', port=443): Max retries exceeded with url: /natchemeng.rss (Caused by ResponseError('too many 503 error responses'))"
     },
     {
      "id": "natrevchem",
-     "ok": true,
-     "count": 8
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='www.nature.com', port=443): Max retries exceeded with url: /natrevchem.rss (Caused by ResponseError('too many 503 error responses'))"
     },
     {
      "id": "natsynth",
@@ -483,8 +486,9 @@
     },
     {
      "id": "ncb",
-     "ok": true,
-     "count": 8
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='www.nature.com', port=443): Max retries exceeded with url: /ncb.rss (Caused by ResponseError('too many 503 error responses'))"
     },
     {
      "id": "nchem",
@@ -518,8 +522,9 @@
     },
     {
      "id": "nnano",
-     "ok": true,
-     "count": 8
+     "ok": false,
+     "count": 0,
+     "error": "HTTPSConnectionPool(host='www.nature.com', port=443): Max retries exceeded with url: /nnano.rss (Caused by ResponseError('too many 503 error responses'))"
     },
     {
      "id": "nrd",
@@ -566,7 +571,7 @@
     {
      "id": "rsc-cc",
      "ok": true,
-     "count": 62
+     "count": 63
     },
     {
      "id": "rsc-cs",
@@ -686,7 +691,7 @@
     {
      "id": "tetrahedron",
      "ok": true,
-     "count": 34
+     "count": 35
     },
     {
      "id": "trechem",
@@ -694,11 +699,11 @@
      "count": 7
     }
    ],
-   "fetched": 5803,
-   "new": 109,
+   "fetched": 5567,
+   "new": 241,
    "ok": true,
-   "updatedAt": "2026-12-25T06:15:27+00:00",
-   "seconds": 240.7
+   "updatedAt": "2026-12-25T17:58:15+00:00",
+   "seconds": 104.3
   },
   "drugs": {
    "sources": [
@@ -716,8 +721,8 @@
     }
    ],
    "ok": true,
-   "updatedAt": "2026-12-25T06:15:47+00:00",
-   "seconds": 1.2
+   "updatedAt": "2026-12-25T17:58:33+00:00",
+   "seconds": 0.6
   },
   "jobs": {
    "sources": [
@@ -1701,7 +1706,7 @@
      "id": "smartrecruiters:BoschGroup",
      "label": "Bosch",
      "ok": true,
-     "count": 60
+     "count": 56
     },
     {
      "id": "smartrecruiters:Celanese",
@@ -1728,32 +1733,32 @@
      "count": 3
     }
    ],
-   "count": 2128,
+   "count": 2125,
    "field": 117,
    "ok": true,
-   "updatedAt": "2026-12-25T06:16:00+00:00",
-   "seconds": 12.8
+   "updatedAt": "2026-12-25T17:58:44+00:00",
+   "seconds": 10.9
   },
   "thumbs": {
-   "new": 79,
-   "tried": 499,
-   "total": 9087,
+   "new": 231,
+   "tried": 234,
+   "total": 9318,
    "sources": [],
    "ok": true,
-   "updatedAt": "2026-12-25T06:15:34+00:00",
-   "seconds": 6.7
+   "updatedAt": "2026-12-25T17:58:18+00:00",
+   "seconds": 2.9
   },
   "field": {
-   "total": 3093,
+   "total": 3159,
    "counts": {
-    "electro": 2570,
-    "organomet": 567
+    "electro": 2631,
+    "organomet": 574
    },
    "sources": [],
    "ok": true,
-   "updatedAt": "2026-12-25T06:15:46+00:00",
-   "seconds": 11.7
+   "updatedAt": "2026-12-25T17:58:32+00:00",
+   "seconds": 14.1
   }
  },
- "generatedAt": "2026-12-25T06:16:00+00:00"
+ "generatedAt": "2026-12-25T17:58:44+00:00"
 }
