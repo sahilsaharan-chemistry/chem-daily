@@ -90,7 +90,7 @@
     {
      "id": "advfunmat",
      "ok": true,
-     "count": 446
+     "count": 524
     },
     {
      "id": "advhealthmat",
@@ -105,7 +105,7 @@
     {
      "id": "advmat",
      "ok": true,
-     "count": 374
+     "count": 376
     },
     {
      "id": "advmatinter",
@@ -120,7 +120,7 @@
     {
      "id": "advnanobiomed",
      "ok": true,
-     "count": 22
+     "count": 25
     },
     {
      "id": "advoptmat",
@@ -150,7 +150,7 @@
     {
      "id": "advsustsys",
      "ok": true,
-     "count": 35
+     "count": 1
     },
     {
      "id": "advsynthcatal",
@@ -200,7 +200,7 @@
     {
      "id": "biomaterials",
      "ok": true,
-     "count": 85
+     "count": 87
     },
     {
      "id": "biorxiv",
@@ -215,7 +215,7 @@
     {
      "id": "ccr",
      "ok": true,
-     "count": 49
+     "count": 53
     },
     {
      "id": "ccschem",
@@ -240,7 +240,7 @@
     {
      "id": "chembiochem",
      "ok": true,
-     "count": 19
+     "count": 21
     },
     {
      "id": "chemcatalysis",
@@ -285,7 +285,7 @@
     {
      "id": "chemmedchem",
      "ok": true,
-     "count": 12
+     "count": 16
     },
     {
      "id": "chemphotochem",
@@ -381,7 +381,7 @@
     {
      "id": "jcontrolrel",
      "ok": true,
-     "count": 89
+     "count": 91
     },
     {
      "id": "jctcce",
@@ -699,11 +699,11 @@
      "count": 7
     }
    ],
-   "fetched": 5487,
-   "new": 131,
+   "fetched": 5550,
+   "new": 162,
    "ok": true,
-   "updatedAt": "2026-12-26T06:02:24+00:00",
-   "seconds": 205.8
+   "updatedAt": "2026-12-26T17:55:22+00:00",
+   "seconds": 151.4
   },
   "drugs": {
    "sources": [
@@ -721,8 +721,8 @@
     }
    ],
    "ok": true,
-   "updatedAt": "2026-12-26T06:02:54+00:00",
-   "seconds": 1.4
+   "updatedAt": "2026-12-26T17:55:36+00:00",
+   "seconds": 1.1
   },
   "jobs": {
    "sources": [
@@ -1050,7 +1050,7 @@
      "id": "field:sciencecareers:postdoctoral chemistry",
      "label": "Science Careers: postdoctoral chemistry",
      "ok": true,
-     "count": 39
+     "count": 35
     },
     {
      "id": "greenhouse:abcellera",
@@ -1733,32 +1733,32 @@
      "count": 3
     }
    ],
-   "count": 2123,
+   "count": 2125,
    "field": 117,
    "ok": true,
-   "updatedAt": "2026-12-26T06:03:16+00:00",
-   "seconds": 22.3
+   "updatedAt": "2026-12-26T17:55:45+00:00",
+   "seconds": 9.1
   },
   "thumbs": {
-   "new": 105,
-   "tried": 1064,
-   "total": 9318,
+   "new": 8,
+   "tried": 161,
+   "total": 9326,
    "sources": [],
    "ok": true,
-   "updatedAt": "2026-12-26T06:02:34+00:00",
-   "seconds": 10.1
+   "updatedAt": "2026-12-26T17:55:23+00:00",
+   "seconds": 1.2
   },
   "field": {
-   "total": 3162,
+   "total": 3196,
    "counts": {
-    "electro": 2627,
-    "organomet": 581
+    "electro": 2659,
+    "organomet": 584
    },
    "sources": [],
    "ok": true,
-   "updatedAt": "2026-12-26T06:02:52+00:00",
-   "seconds": 18.4
+   "updatedAt": "2026-12-26T17:55:35+00:00",
+   "seconds": 11.7
   }
  },
- "generatedAt": "2026-12-26T06:03:16+00:00"
+ "generatedAt": "2026-12-26T17:55:45+00:00"
 }
