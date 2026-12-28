@@ -20,7 +20,7 @@
     {
      "id": "acscatal",
      "ok": true,
-     "count": 3
+     "count": 5
     },
     {
      "id": "acscentsci",
@@ -55,7 +55,7 @@
     {
      "id": "acsnano",
      "ok": true,
-     "count": 4
+     "count": 2
     },
     {
      "id": "acsorginorgau",
@@ -170,7 +170,7 @@
     {
      "id": "analchem",
      "ok": true,
-     "count": 8
+     "count": 3
     },
     {
      "id": "anie",
@@ -200,12 +200,12 @@
     {
      "id": "biomaterials",
      "ok": true,
-     "count": 87
+     "count": 88
     },
     {
      "id": "biorxiv",
      "ok": true,
-     "count": 7
+     "count": 6
     },
     {
      "id": "casianj",
@@ -341,7 +341,7 @@
     {
      "id": "est",
      "ok": true,
-     "count": 4
+     "count": 2
     },
     {
      "id": "eurjic",
@@ -421,7 +421,7 @@
     {
      "id": "jpccck",
      "ok": true,
-     "count": 4
+     "count": 2
     },
     {
      "id": "jpclett",
@@ -431,7 +431,7 @@
     {
      "id": "langmuir",
      "ok": true,
-     "count": 8
+     "count": 2
     },
     {
      "id": "macromolecules",
@@ -691,19 +691,19 @@
     {
      "id": "tetrahedron",
      "ok": true,
-     "count": 36
+     "count": 38
     },
     {
      "id": "trechem",
      "ok": true,
-     "count": 7
+     "count": 8
     }
    ],
-   "fetched": 5501,
-   "new": 64,
+   "fetched": 5489,
+   "new": 31,
    "ok": true,
-   "updatedAt": "2026-12-27T17:55:20+00:00",
-   "seconds": 115.1
+   "updatedAt": "2026-12-28T06:23:40+00:00",
+   "seconds": 191.9
   },
   "drugs": {
    "sources": [
@@ -717,11 +717,11 @@
      "id": "trials",
      "label": "ClinicalTrials.gov new industry trials",
      "ok": true,
-     "count": 465
+     "count": 427
     }
    ],
    "ok": true,
-   "updatedAt": "2026-12-27T17:55:41+00:00",
+   "updatedAt": "2026-12-28T06:24:02+00:00",
    "seconds": 1.4
   },
   "jobs": {
@@ -960,7 +960,7 @@
      "id": "field:naturecareers:battery",
      "label": "Nature Careers: battery",
      "ok": true,
-     "count": 20
+     "count": 19
     },
     {
      "id": "field:naturecareers:catalysis",
@@ -1375,7 +1375,7 @@
      "id": "greenhouse:nimbustherapeutics",
      "label": "Nimbus Therapeutics",
      "ok": true,
-     "count": 1
+     "count": 2
     },
     {
      "id": "greenhouse:noonenergy",
@@ -1706,7 +1706,7 @@
      "id": "smartrecruiters:BoschGroup",
      "label": "Bosch",
      "ok": true,
-     "count": 56
+     "count": 57
     },
     {
      "id": "smartrecruiters:Celanese",
@@ -1724,7 +1724,7 @@
      "id": "smartrecruiters:Eurofins",
      "label": "Eurofins",
      "ok": true,
-     "count": 458
+     "count": 460
     },
     {
      "id": "smartrecruiters:Lonza",
@@ -1733,32 +1733,32 @@
      "count": 3
     }
    ],
-   "count": 2119,
-   "field": 115,
+   "count": 2124,
+   "field": 116,
    "ok": true,
-   "updatedAt": "2026-12-27T17:55:51+00:00",
-   "seconds": 9.4
+   "updatedAt": "2026-12-28T06:24:22+00:00",
+   "seconds": 19.7
   },
   "thumbs": {
-   "new": 2,
-   "tried": 63,
-   "total": 9324,
+   "new": 14,
+   "tried": 771,
+   "total": 8988,
    "sources": [],
    "ok": true,
-   "updatedAt": "2026-12-27T17:55:21+00:00",
-   "seconds": 0.7
+   "updatedAt": "2026-12-28T06:23:45+00:00",
+   "seconds": 5.5
   },
   "field": {
-   "total": 3195,
+   "total": 3126,
    "counts": {
-    "electro": 2654,
-    "organomet": 587
+    "electro": 2586,
+    "organomet": 586
    },
    "sources": [],
    "ok": true,
-   "updatedAt": "2026-12-27T17:55:40+00:00",
-   "seconds": 18.8
+   "updatedAt": "2026-12-28T06:24:00+00:00",
+   "seconds": 15.3
   }
  },
- "generatedAt": "2026-12-27T17:55:51+00:00"
+ "generatedAt": "2026-12-28T06:24:22+00:00"
 }
